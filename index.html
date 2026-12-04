@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 行业全量情报雷达 · 语义归类 + 多源洞察</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --muted: #64748b;
+      --primary: #2563eb;
+      --primary-soft: #eff6ff;
+      --insight: #7c3aed;
+      --insight-soft: #f5f3ff;
+      --news: #0284c7;
+      --news-soft: #f0f9ff;
+      --warn: #b45309;
+      --warn-soft: #fef3c7;
+      --hf: #047857;
+      --hf-soft: #ecfdf5;
+      --radius: 10px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    /* 顶部深色时间与状态栏 */
+    .top-bar {
+      background: #0f172a;
+      color: #f8fafc;
+      padding: 12px 20px;
+      border-bottom: 1px solid #1e293b;
+    }
+    .container { max-width: 1480px; margin: 0 auto; }
+    .top-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .brand h1 { font-size: 17px; font-weight: 700; letter-spacing: -0.2px; }
+    .brand-pill {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      background: rgba(59, 130, 246, 0.22);
+      color: #93c5fd;
+      border: 1px solid rgba(59, 130, 246, 0.35);
+    }
+    .meta-status { font-size: 12px; color: #94a3b8; }
+
+    .time-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .date-range-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 4px 10px;
+    }
+    .date-range-box label { font-size: 12px; color: #94a3b8; }
+    .date-input {
+      background: transparent;
+      border: none;
+      color: #f8fafc;
+      font-size: 12.5px;
+      font-family: inherit;
+      outline: none;
+      cursor: pointer;
+    }
+    .date-input::-webkit-calendar-picker-indicator { filter: invert(1); cursor: pointer; }
+    .preset-btn {
+      background: #1e293b;
+      color: #cbd5e1;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      padding: 5px 9px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .preset-btn:hover { background: #334155; color: #fff; }
+    .preset-btn.active { background: var(--primary); border-color: #3b82f6; color: #fff; }
+
+    /* 吸顶多维筛选区 */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 20px;
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 8px;
+    }
+    .filter-row:last-child { margin-bottom: 0; }
+    .filter-label { font-size: 12px; font-weight: 700; color: var(--muted); margin-right: 2px; }
+    .divider { width: 1px; height: 15px; background: var(--border-strong); margin: 0 4px; }
+    .chip {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: #334155;
+      padding: 3.5px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+    .chip:hover { border-color: #94a3b8; background: #f8fafc; }
+    .chip.active { background: var(--text); color: #fff; border-color: var(--text); }
+    .chip .cnt { font-size: 11px; opacity: 0.72; }
+
+    .right-tools {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .search-box {
+      padding: 5px 11px;
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      font-size: 12.5px;
+      width: 230px;
+      outline: none;
+    }
+    .search-box:focus { border-color: var(--primary); }
+    .view-switch {
+      display: inline-flex;
+      background: #f1f5f9;
+      border-radius: 7px;
+      padding: 2px;
+    }
+    .view-btn {
+      border: none;
+      background: transparent;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .view-btn.active { background: #fff; color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,0.08); }
+
+    /* 主内容区 */
+    main { max-width: 1480px; margin: 18px auto 60px; padding: 0 20px; }
+    .company-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: 18px;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+    .company-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 18px;
+      background: #f8fafc;
+      border-bottom: 1px solid var(--border);
+    }
+    .company-title { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+    .company-stats { font-size: 12px; color: var(--muted); display: flex; gap: 14px; }
+    .company-stats b { color: var(--text); }
+
+    .split-grid { display: grid; grid-template-columns: 1fr 1fr; }
+    .split-col { padding: 12px 18px 14px; }
+    .split-col:first-child { border-right: 1px solid var(--border); }
+    .col-heading {
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #f1f5f9;
+      display: flex;
+      justify-content: space-between;
+    }
+    .col-heading.news { color: var(--news); }
+    .col-heading.insight { color: var(--insight); }
+
+    .item-card { padding: 10px 0; border-bottom: 1px dashed #e2e8f0; }
+    .item-card:last-child { border-bottom: none; padding-bottom: 2px; }
+    .item-card:first-of-type { padding-top: 2px; }
+    .item-title {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 650;
+      color: var(--text);
+      text-decoration: none;
+      margin-bottom: 4px;
+      line-height: 1.4;
+    }
+    .item-title:hover { color: var(--primary); text-decoration: underline; }
+    .item-summary { font-size: 13px; color: var(--text-secondary); margin-bottom: 6px; line-height: 1.55; }
+    .item-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 11.5px; color: var(--muted); }
+    .badge { padding: 1px 6px; border-radius: 4px; font-weight: 600; font-size: 11px; }
+    .badge-source { background: #f1f5f9; color: #334155; }
+    .badge-source.hot { background: var(--warn-soft); color: var(--warn); }
+    .badge-source.hf { background: var(--hf-soft); color: var(--hf); }
+    .badge-cat { background: var(--primary-soft); color: var(--primary); }
+    .badge-company { background: #0f172a; color: #fff; }
+    .badge-type-insight { background: var(--insight-soft); color: var(--insight); }
+    .badge-type-news { background: var(--news-soft); color: var(--news); }
+
+    .expand-btn {
+      margin-top: 8px;
+      width: 100%;
+      padding: 6px;
+      background: #f8fafc;
+      border: 1px dashed var(--border-strong);
+      border-radius: 6px;
+      color: var(--text-secondary);
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .expand-btn:hover { background: #f1f5f9; color: var(--text); }
+
+    .feed-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 6px 20px;
+    }
+    .empty-box {
+      text-align: center;
+      padding: 52px 24px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      line-height: 1.8;
+    }
+    .col-empty { font-size: 12px; color: #94a3b8; padding: 12px 0; }
+
+    @media (max-width: 960px) {
+      .split-grid { grid-template-columns: 1fr; }
+      .split-col:first-child { border-right: none; border-bottom: 1px solid var(--border); }
+      .right-tools { margin-left: 0; width: 100%; }
+      .search-box { flex: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-inner">
+      <div class="brand">
+        <h1>AI 行业全量情报雷达</h1>
+        <span class="brand-pill">全量信源 + AI语义归类 · 无关键词盲区</span>
+        <span class="meta-status" id="metaStatus">正在加载数据...</span>
+      </div>
+      <div class="time-controls">
+        <div class="date-range-box">
+          <label>时段</label>
+          <input type="date" id="startDate" class="date-input" />
+          <span style="color:#64748b;">至</span>
+          <input type="date" id="endDate" class="date-input" />
+        </div>
+        <button class="preset-btn" data-preset="1">24小时</button>
+        <button class="preset-btn active" data-preset="7">近7天</button>
+        <button class="preset-btn" data-preset="14">近14天</button>
+        <button class="preset-btn" data-preset="30">近30天</button>
+        <button class="preset-btn" data-preset="90">近90天</button>
+        <button class="preset-btn" data-preset="all">全部</button>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container">
+      <div class="filter-row">
+        <span class="filter-label">维度</span>
+        <button class="chip active" data-cat="全部">全部</button>
+        <button class="chip" data-cat="模型变更">模型变更</button>
+        <button class="chip" data-cat="产品动态">产品动态</button>
+        <button class="chip" data-cat="公司组织变动">公司组织变动</button>
+        <button class="chip" data-cat="商业新闻">商业新闻</button>
+
+        <span class="divider"></span>
+        <span class="filter-label">类型</span>
+        <button class="chip active" data-type="全部">全部</button>
+        <button class="chip" data-type="重要新闻">重要新闻</button>
+        <button class="chip" data-type="深度洞察">深度洞察</button>
+
+        <span class="divider"></span>
+        <span class="filter-label">信源</span>
+        <button class="chip active" data-source="全部">全部</button>
+        <button class="chip" data-source="新智元">新智元</button>
+        <button class="chip" data-source="智东西">智东西</button>
+        <button class="chip" data-source="36kr">36kr</button>
+        <button class="chip" data-source="虎嗅">虎嗅</button>
+        <button class="chip" data-source="APPSO">APPSO</button>
+        <button class="chip" data-source="知乎">知乎</button>
+        <button class="chip" data-source="开源一手">开源一手</button>
+        <button class="chip" data-source="海外信源">海外信源</button>
+        <button class="chip" data-source="其他媒体">其他媒体</button>
+
+        <div class="right-tools">
+          <input type="text" id="searchInput" class="search-box" placeholder="搜索标题、摘要、模型名、高管或媒体..." />
+          <div class="view-switch">
+            <button class="view-btn active" data-view="company">公司专题板块</button>
+            <button class="view-btn" data-view="timeline">全量时间轴</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-row" id="companyFilters"></div>
+    </div>
+  </header>
+
+  <main id="contentArea"></main>
+
+  <script>
+    const COMPANIES = [
+      "谷歌", "OpenAI", "Meta", "Grok", "Anthropic",
+      "字节", "阿里", "腾讯", "DeepSeek", "小米",
+      "MiniMax", "月之暗面", "阶跃星辰"
+    ];
+    const HOT_SOURCES = new Set(["知乎", "虎嗅", "36kr", "智东西", "APPSO", "新智元"]);
+    const KNOWN_SOURCES = new Set(["知乎", "虎嗅", "36kr", "智东西", "APPSO", "新智元", "开源一手", "海外信源"]);
+
+    const state = {
+      items: [],
+      updatedAt: null,
+      channelsCount: 0,
+      preset: "7",
+      category: "全部",
+      type: "全部",
+      source: "全部",
+      company: "全部",
+      search: "",
+      view: "company",
+      expandedCols: {}
+    };
+
+    function esc(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function fmtInputDate(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function fmtDate(iso) {
+      const d = new Date(iso);
+      if (isNaN(d)) return "";
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      const h = String(d.getHours()).padStart(2, "0");
+      const min = String(d.getMinutes()).padStart(2, "0");
+      return `${y}-${m}-${day} ${h}:${min}`;
+    }
+
+    function applyPreset(preset) {
+      state.preset = preset;
+      const now = new Date();
+      const startInput = document.getElementById("startDate");
+      const endInput = document.getElementById("endDate");
+      if (preset === "all") {
+        startInput.value = "";
+        endInput.value = "";
+      } else {
+        const s = new Date();
+        s.setDate(now.getDate() - Number(preset));
+        startInput.value = fmtInputDate(s);
+        endInput.value = fmtInputDate(now);
+      }
+      document.querySelectorAll("[data-preset]").forEach(b => {
+        b.classList.toggle("active", b.dataset.preset === preset);
+      });
+    }
+
+    function getFilteredBase(ignoreCompany = false) {
+      const startStr = document.getElementById("startDate").value;
+      const endStr = document.getElementById("endDate").value;
+      const startTs = startStr ? new Date(startStr + "T00:00:00").getTime() : 0;
+      const endTs = endStr ? new Date(endStr + "T23:59:59.999").getTime() : Infinity;
+      const kw = state.search.trim().toLowerCase();
+
+      return state.items.filter(item => {
+        const ts = new Date(item.published_at).getTime();
+        if (ts < startTs || ts > endTs) return false;
+        if (state.category !== "全部" && !(item.categories || []).includes(state.category)) return false;
+        if (state.type !== "全部" && item.content_type !== state.type) return false;
+        if (state.source !== "全部") {
+          if (state.source === "其他媒体") {
+            if (KNOWN_SOURCES.has(item.source)) return false;
+          } else if (item.source !== state.source) {
+            return false;
+          }
+        }
+        if (!ignoreCompany && state.company !== "全部" && !(item.companies || []).includes(state.company)) return false;
+        if (kw) {
+          const hay = `${item.title} ${item.summary} ${item.source} ${(item.companies || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(kw)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderCompanyBar() {
+      const base = getFilteredBase(true);
+      const counts = {};
+      COMPANIES.forEach(c => counts[c] = 0);
+      base.forEach(item => (item.companies || []).forEach(c => {
+        if (counts[c] !== undefined) counts[c]++;
+      }));
+
+      const container = document.getElementById("companyFilters");
+      let html = `<span class="filter-label">公司</span>`;
+      html += `<button class="chip ${state.company === "全部" ? "active" : ""}" data-company="全部">全部 <span class="cnt">${base.length}</span></button>`;
+      COMPANIES.forEach(c => {
+        html += `<button class="chip ${state.company === c ? "active" : ""}" data-company="${c}">${c} <span class="cnt">${counts[c]}</span></button>`;
+      });
+      container.innerHTML = html;
+
+      container.querySelectorAll("[data-company]").forEach(btn => {
+        btn.onclick = () => {
+          state.company = btn.dataset.company;
+          render();
+        };
+      });
+    }
+
+    function renderCard(item, showCompanyBadge = false) {
+      const isHot = HOT_SOURCES.has(item.source);
+      const isHf = item.source === "开源一手";
+      const srcCls = isHf ? "hf" : (isHot ? "hot" : "");
+      const catsHtml = (item.categories || []).map(c => `<span class="badge badge-cat">${esc(c)}</span>`).join("");
+      const compHtml = showCompanyBadge
+        ? (item.companies || []).map(c => `<span class="badge badge-company">${esc(c)}</span>`).join("")
+        : "";
+      const typeBadge = showCompanyBadge
+        ? `<span class="badge ${item.content_type === "深度洞察" ? "badge-type-insight" : "badge-type-news"}">${esc(item.content_type)}</span>`
+        : "";
+
+      return `
+        <article class="item-card">
+          <a class="item-title" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">${esc(item.title)}</a>
+          <p class="item-summary">${esc(item.summary)}</p>
+          <div class="item-meta">
+            ${compHtml}
+            ${typeBadge}
+            <span class="badge badge-source ${srcCls}">${esc(item.source)}</span>
+            ${catsHtml}
+            <span>${fmtDate(item.published_at)}</span>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderColumn(list, colKey) {
+      if (!list.length) return `<div class="col-empty">当前时段暂无条目</div>`;
+      const LIMIT = 10;
+      const expanded = !!state.expandedCols[colKey];
+      const visible = expanded ? list : list.slice(0, LIMIT);
+      let html = visible.map(i => renderCard(i, false)).join("");
+      if (list.length > LIMIT) {
+        html += `<button class="expand-btn" data-expand="${esc(colKey)}">${expanded ? "收起部分内容" : `展开剩余 ${list.length - LIMIT} 条（共 ${list.length} 条）`}</button>`;
+      }
+      return html;
+    }
+
+    function render() {
+      renderCompanyBar();
+      const filtered = getFilteredBase(false);
+      const area = document.getElementById("contentArea");
+
+      const updatedStr = state.updatedAt ? `最近自动抓取：${fmtDate(state.updatedAt)}` : "等待首次抓取";
+      const chStr = state.channelsCount ? ` · 监控 ${state.channelsCount} 路信源` : "";
+      document.getElementById("metaStatus").textContent =
+        `${updatedStr}${chStr} · 当前命中 ${filtered.length} 条（库内共 ${state.items.length} 条）`;
+
+      if (!filtered.length) {
+        area.innerHTML = `<div class="empty-box">当前筛选条件下暂无情报。可尝试放宽上方日期范围或点击「全部」。</div>`;
+        return;
+      }
+
+      if (state.view === "timeline") {
+        area.innerHTML = `<div class="feed-list">${filtered.map(i => renderCard(i, true)).join("")}</div>`;
+        return;
+      }
+
+      const targetCompanies = state.company === "全部" ? COMPANIES : [state.company];
+      let html = "";
+
+      targetCompanies.forEach(comp => {
+        const compItems = filtered.filter(i => (i.companies || []).includes(comp));
+        if (!compItems.length) return;
+
+        const newsList = compItems.filter(i => i.content_type !== "深度洞察");
+        const insightList = compItems.filter(i => i.content_type === "深度洞察");
+
+        html += `
+          <section class="company-section">
+            <div class="company-header">
+              <div class="company-title">${esc(comp)}</div>
+              <div class="company-stats">
+                <span>重要新闻 <b>${newsList.length}</b></span>
+                <span>多源洞察 <b>${insightList.length}</b></span>
+              </div>
+            </div>
+            <div class="split-grid">
+              <div class="split-col">
+                <div class="col-heading news">
+                  <span>重要新闻 · 中文编译 & 开源一手</span>
+                  <span>${newsList.length} 条</span>
+                </div>
+                ${renderColumn(newsList, `${comp}_news`)}
+              </div>
+              <div class="split-col">
+                <div class="col-heading insight">
+                  <span>多源洞察 · 知乎 / 虎嗅 / 36kr / 智东西 / APPSO / 新智元等</span>
+                  <span>${insightList.length} 条</span>
+                </div>
+                ${renderColumn(insightList, `${comp}_insight`)}
+              </div>
+            </div>
+          </section>
+        `;
+      });
+
+      area.innerHTML = html || `<div class="empty-box">暂无匹配数据</div>`;
+
+      area.querySelectorAll("[data-expand]").forEach(btn => {
+        btn.onclick = () => {
+          const key = btn.dataset.expand;
+          state.expandedCols[key] = !state.expandedCols[key];
+          render();
+        };
+      });
+    }
+
+    function bindEvents() {
+      document.querySelectorAll("[data-preset]").forEach(btn => {
+        btn.onclick = () => {
+          applyPreset(btn.dataset.preset);
+          render();
+        };
+      });
+      ["startDate", "endDate"].forEach(id => {
+        document.getElementById(id).addEventListener("change", () => {
+          state.preset = "custom";
+          document.querySelectorAll("[data-preset]").forEach(b => b.classList.remove("active"));
+          render();
+        });
+      });
+      document.querySelectorAll("[data-cat]").forEach(btn => {
+        btn.onclick = () => {
+          document.querySelectorAll("[data-cat]").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.category = btn.dataset.cat;
+          render();
+        };
+      });
+      document.querySelectorAll("[data-type]").forEach(btn => {
+        btn.onclick = () => {
+          document.querySelectorAll("[data-type]").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.type = btn.dataset.type;
+          render();
+        };
+      });
+      document.querySelectorAll("[data-source]").forEach(btn => {
+        btn.onclick = () => {
+          document.querySelectorAll("[data-source]").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.source = btn.dataset.source;
+          render();
+        };
+      });
+      document.querySelectorAll("[data-view]").forEach(btn => {
+        btn.onclick = () => {
+          document.querySelectorAll("[data-view]").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.view = btn.dataset.view;
+          render();
+        };
+      });
+      document.getElementById("searchInput").addEventListener("input", e => {
+        state.search = e.target.value;
+        render();
+      });
+    }
+
+    async function init() {
+      applyPreset("7");
+      bindEvents();
+      try {
+        const res = await fetch(`./data/news.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("尚未生成数据文件");
+        const data = await res.json();
+        state.items = data.items || [];
+        state.updatedAt = data.updated_at || null;
+        state.channelsCount = data.channels_count || 0;
+        if (getFilteredBase(true).length < 15 && state.items.length > 0) {
+          applyPreset("30");
+        }
+        render();
+      } catch (e) {
+        document.getElementById("metaStatus").textContent = "等待 GitHub Actions 完成首次抓取";
+        document.getElementById("contentArea").innerHTML = `
+          <div class="empty-box">
+            尚未检测到 <code>data/news.json</code>。<br/>
+            请前往仓库 <strong>Actions → Update AI News (Semantic Pro) → Run workflow</strong> 触发首次抓取（可自定义回溯天数），约 2 分钟后刷新本页即可看到全量中文情报。
+          </div>
+        `;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
