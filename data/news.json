@@ -1,6 +1,2410 @@
 {
-  "updated_at": "2026-12-04T06:24:23.008304+00:00",
-  "total": 0,
+  "updated_at": "2026-12-04T06:46:52.181113+00:00",
+  "total": 154,
   "channels_count": 58,
-  "items": []
+  "items": [
+    {
+      "id": "58fe2e96c3a86b9f",
+      "title": "Claude攻克难倒冯·诺依曼的数学难题，数学家称可写进教材",
+      "summary": "智东西报道，Anthropic的Claude模型成功解决了一道曾难倒冯·诺依曼的数学难题，数学家评价该成果可写入教材。这展示了Claude在复杂数学推理上的突破，可能推动AI在科研辅助领域的应用。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1SY0o0S1M5UDNHQzZ2WWlQYW15RDhXOXdab3JmdlJjVjlaa3BNQjBBWkZ0NHFKaHBtVTZkX3lYTWxmRXN1UEYzQw?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "智东西",
+      "published_at": "2026-12-04T05:58:23+00:00"
+    },
+    {
+      "id": "6972f5237a0d8394",
+      "title": "MiniMax发布开源旗舰M4，高端算力受限下逼近海外前沿",
+      "summary": "MiniMax发布开源旗舰模型M4，在高端算力受限背景下，通过架构与训练优化逼近海外前沿水平。该模型开源权重，为国产大模型生态提供新选择，并可能影响端侧AI部署。",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kajF3cnRTejRURnZ2enRjYm5lN2s5SzBFazJvVXBrc1djbkpyR2RTQW1DMHpqY1dFUzByaHc2d2R1MmJ0VktXUFpFNXZxcnNUWlBZbHNLT2x0Zw?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "上观新闻",
+      "published_at": "2026-12-04T05:00:00+00:00"
+    },
+    {
+      "id": "942ddc69d06da017",
+      "title": "GPT-6.2未能延续销售高增长，OpenAI年化营收增速停滞不及预期",
+      "summary": "ThePaper报道，OpenAI的GPT-6.2未能延续销售高增长，年化营收增速被曝停滞且不及预期。这反映大模型商业化面临挑战，可能影响其后续产品定价与市场策略。",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kRk1hdi12dE5tVkdQbktINHFmX3JNSEFhRGpFT2xEVk1fZWs2aTB4MU8ydjFqT3VCZnVyZnhDYk0wZnRSaXVURWxaRWVycEUyRVZic19FTHNTdlYtWDhZNQ?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-04T04:55:57+00:00"
+    },
+    {
+      "id": "bca7079d9aa5062b",
+      "title": "阶跃星辰发布StepThesis科研助力计划，国产大模型加速进入科研一线",
+      "summary": "阶跃星辰发布StepThesis科研助力计划，推动国产大模型进入科研一线。该计划可能提供模型API或工具支持，加速AI在学术研究中的落地，提升模型在专业领域的应用深度。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRk13WVg1Q1RqWk9NZEdiT210UjBHQU1wSmViOFZmMVBhRkw5WXRXc3NNR09vNlp3T3lMTE42NWlXaHBod0dPRF9DZXV4WWE0aDh3T3hRVE1IYVdEa3dqckxnb2xDalQwbV9pSG9ERGNGVFAtMjNzd2UwcG9KV1FDMlRFTmNFM3VC?oc=5",
+      "companies": [
+        "阶跃星辰"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "Sohu",
+      "published_at": "2026-12-04T04:55:00+00:00"
+    },
+    {
+      "id": "0a80605599c9fc99",
+      "title": "外部利空，OpenAI营收不及预期",
+      "summary": "证券之星报道，受外部利空影响，OpenAI营收不及预期。这与GPT-6.2销售增长乏力相呼应，显示其商业化进程遇阻，可能引发市场对AI行业增长前景的担忧。",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yNjhaZ1pCRlJEblJpaEc0UUllbVIyanBncEVNY3h5c3VRUVo0djltOXFCZXp3Q3BhZlhfUFNodHFvME8wNjN4MzBwcERaVnIzc1M1Y2szS2dsRU1aeHJRdw?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "证券之星",
+      "published_at": "2026-12-04T04:28:00+00:00"
+    },
+    {
+      "id": "19cf9b7cc806e29c",
+      "title": "阿里开源Qwen4-35B-A3B-FP8多模态模型",
+      "summary": "阿里在Hugging Face发布Qwen4-35B-A3B-FP8开源模型，任务类型为image-text-to-text，采用MoE架构，Apache-2.0许可。该模型支持多模态输入，量化版本降低部署门槛，利于端侧及云端应用。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "companies": [
+        "阿里"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "开源一手",
+      "published_at": "2026-12-04T04:11:19+00:00"
+    },
+    {
+      "id": "38f92d287a352e21",
+      "title": "OpenAI营收突踩刹车，AI交易受冲击金银遭抛售",
+      "summary": "Sohu报道，OpenAI营收增长突然放缓，引发AI交易受冲击，金银同步遭抛售。市场担忧AI商业化不及预期，可能影响相关资产估值和行业投资情绪。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdmlqMm1xbnFCV1otd19XVnZsMDNtZXREWE16dVRNSFQ0YUc5VDlmSlBLTkMyeGVick1naFNKY3k2MU00Mnl2U3lTZDdhdWVIa0JpZE15RkZ2b2lnbVdVcENUYUtQb3R5c3pRYi1JTU90bmo4QlRNb3ZwalRqSDlYLVpQY25KRE01?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "Sohu",
+      "published_at": "2026-12-04T04:05:26+00:00"
+    },
+    {
+      "id": "491fe54c471c0c47",
+      "title": "Dario与Altman呼吁对前沿AI限速，RSI竞赛与监管博弈引发囚徒困境",
+      "summary": "虎嗅报道，Anthropic的Dario与OpenAI的Altman共同呼吁对前沿AI限速，但RSI竞赛与监管博弈使双方陷入囚徒困境。这反映行业领袖对AI安全风险的担忧与竞争压力间的矛盾。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFbnUwczducnhGRVRXVnN0M3hwWjZ1TU1POGtqdUg5OF9aV08xVmxTTlpPZUtSd1RpcEhKMDBFVmJPcUNvYjJFTmZUNEJkd0JOQ1M4Ng?oc=5",
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "虎嗅",
+      "published_at": "2026-12-04T04:00:00+00:00"
+    },
+    {
+      "id": "8ff1c4c91790ccb8",
+      "title": "Anthropic的AI福祉实践与梵蒂冈教皇通谕就机器意识发生分歧",
+      "summary": "虎嗅报道，Anthropic的AI福祉实践与梵蒂冈教皇通谕在机器意识问题上产生分歧。这涉及AI伦理与宗教哲学的交锋，凸显Anthropic在AI安全与道德层面的探索引发广泛讨论。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51c2ZsakViSHNpZ2FjTGJNTlk4eWgwVnNWMlJZNC1vbF9BelpieE5YbnNGdE1vNHRjTFNsWFNCSG5VYjhmNDhiMG42OXhQd2pQVXNQXw?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "深度洞察",
+      "source": "虎嗅",
+      "published_at": "2026-12-04T03:45:25+00:00"
+    },
+    {
+      "id": "c7982aed78fb4f1e",
+      "title": "新旗舰发布引爆MiniMax股价，国产算力生态再获关键验证",
+      "summary": "东方财富报道，MiniMax新旗舰模型发布后股价大涨，国产算力生态再获关键验证。这显示市场对国产大模型在受限算力下实现突破的认可，并带动产业链信心。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5S3o3dlktTHlrU2U2Qkpab2U3N2NXQ3RveFRMOUxhLU1OZUVaZ2tPOWlSbmI3SUVmREZxUHNiY2lIQW5Ed0YySWpSZXlzVm1oR3NrS0dKV180clo0dnUwdEhJOA?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "商业新闻",
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "东方财富",
+      "published_at": "2026-12-04T03:35:58+00:00"
+    },
+    {
+      "id": "d6117076f79460c5",
+      "title": "MiniMax发布2.74万亿参数M4旗舰大模型，股价飙涨超38%",
+      "summary": "MiniMax发布M4旗舰大模型，参数规模达2.74万亿，推动港股通信息技术ETF汇添富指数大涨超2%，公司股价单日飙升超38%。该模型为迄今参数最大的国产大模型之一，市场反应强烈，反映资本对国产大模型技术突破的积极预期。",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBmNXFJOUpRckM2ZVZvbXRGWGZkR0ZvVE83TjFUc2txWWlkTXN5c01MMVNXU1hrT255QWE5bkZwSlJsRFdRSVpYQWZVYUozR3lWNWpad0wtTXBmRTZSN3NpZVBqZ04yOGFMa3NOM0I4NHhhcHM?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "新浪网",
+      "published_at": "2026-12-04T03:21:20+00:00"
+    },
+    {
+      "id": "63386e4cb4cb26d4",
+      "title": "谷歌Gemini 4发布，0.39秒响应反超OpenAI",
+      "summary": "谷歌推出全新Gemini 4模型，宣称响应速度仅0.39秒，在交互延迟上反超OpenAI。该版本重点优化推理效率与实时响应能力，被视为谷歌在AI模型竞赛中夺回主动权的关键一步，具体评测细节尚未完全公开。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpaG1IUTN3M0NnaUFGMW43T05CWUUwZWlBY2FhLXNONHFXZjNEZjVoVkdCT3Bjbm5CdEZ1Sm8yZkh5WTJzNFViSg?oc=5",
+      "companies": [
+        "谷歌",
+        "OpenAI"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "智源社区",
+      "published_at": "2026-12-04T03:20:00+00:00"
+    },
+    {
+      "id": "d367933429fc70f5",
+      "title": "MiniMax发布3T级开源旗舰M4，国产芯片实现高效推理",
+      "summary": "MiniMax正式发布3T级开源旗舰模型M4，并宣布在国产芯片上实现高效推理部署。该模型参数规模达万亿级，开源策略结合国产算力适配，有望降低对英伟达硬件的依赖，推动国产AI软硬件生态协同发展。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PY1lBVmd4cUVEaXF6YnlZV2wwYndmS0VPbGdTWENsNjNUNGlvNE4taFVDdlQ5eXVHcXZkUXVCWjBXSFNGZ1Q1dA?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "财联社",
+      "published_at": "2026-12-04T03:20:00+00:00"
+    },
+    {
+      "id": "bb25fb430f90d8b9",
+      "title": "MiniMax发布新模型M4，股价大涨超35%",
+      "summary": "MiniMax发布新一代模型M4后，公司股价单日大涨超35%。市场对M4的万亿级参数规模及国产芯片推理能力给予积极反馈，显示投资者对国产大模型技术突破和商业化前景信心增强。",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtWUdYbmpaWnNwZDdKSDl3dVlXaXY1NTdyTEZ6ZmZaampFdmFVTFN3S0pxWUpxa3FmdnZnMXBLelJvNjFMdFhuLWhjR0s2VVJNbnNVa0c4ZHZ5c01vRE9fRnNEMW4yOGduMlRB?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "联合早报",
+      "published_at": "2026-12-04T03:16:25+00:00"
+    },
+    {
+      "id": "820d57b5e43ed59f",
+      "title": "Anthropic报告：使用Claude半年后部分用户自感认知能力下降",
+      "summary": "Anthropic发布重磅研究报告，基于用户使用Claude半年的追踪数据，发现部分用户自感认知能力下降，引发对AI助手长期依赖效应的讨论。报告未披露具体样本量与评测方法，但触及AI对人类思维影响的敏感议题。",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KOExVa1dOQWhTbFhPdld4UHNlRml4cjdzUENCVjhwMlhOUFFJUFl6d3NsUzJQRmx6UkZmZ2ZvTG04czhMM3NEVWoyWTh4TjZKUTMtY1FJclBZUXFueDRDRW9aeTFBRjVtVTJTWGN2R0hLZw?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "新浪网",
+      "published_at": "2026-12-04T03:07:54+00:00"
+    },
+    {
+      "id": "afa046b60e2a42bd",
+      "title": "DeepSeek改写开源规则：并非所有模型都适合开源",
+      "summary": "DeepSeek发布新观点，指出并非所有AI模型都适合开源，暗示将对先进模型采取更审慎的开源策略。此举可能改变国产大模型开源生态的惯例，引发行业对开源边界与安全责任的重新审视。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE05al85VXlQMFFib1h5U2Z5SmRVa1Q0ZEp2T2xxUjUwc1NtaEVLLVdia0loYzlXQmNLWU1Zb2Y3SVprdHR3VG5WVA?oc=5",
+      "companies": [
+        "DeepSeek"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "智东西",
+      "published_at": "2026-12-04T03:06:46+00:00"
+    },
+    {
+      "id": "b5281c1102351a5f",
+      "title": "Claude Code“不再询问”功能被曝泄露密钥",
+      "summary": "Anthropic旗下Claude Code的“不再询问”功能被曝存在安全漏洞，可能导致API密钥等敏感信息泄露。该功能本意是减少重复确认以提升效率，但默认放行机制在特定场景下绕过了安全校验，暴露AI编程工具的安全隐患。",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iYngzNXN1M1I2dEtaQ2lzM0h2YjFaR2lCMDZDTlVyVGdmZ1NyeXBiUUtyWGs1R3lwYjh3TWpISWd0azVqSXJLX0twc3o1WXhjS1FQUHNVMFdmNXdISmc?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "InfoQ.cn",
+      "published_at": "2026-12-04T03:03:11+00:00"
+    },
+    {
+      "id": "d6b50f751d47f45b",
+      "title": "钛动科技与腾讯云达成战略合作，以AI拓展企业全球增长",
+      "summary": "钛动科技与腾讯云签署战略合作协议，双方将围绕AI技术在企业全球化增长场景展开深度合作，涉及智能营销、数据分析等方向。此次合作旨在借助腾讯云AI能力提升出海企业的运营效率与市场拓展能力。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBieHhHVEo2RDZudWRfT2YtaWRFcmFTZXQ2aWlKWDJ1N3FQWkw3SFp4azlqSW1wX0NhQlFvel9pcGRza21nUVJlejQyUGRUNDlyWUtrRV8ybDJVRmhBTXNXSVVLVG84YkgtS293eVY3blY1WVB2VWtyTXZDLUVDYms?oc=5",
+      "companies": [
+        "腾讯"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "新浪网",
+      "published_at": "2026-12-04T03:02:36+00:00"
+    },
+    {
+      "id": "8fde7867934fabbd",
+      "title": "OpenAI年末力促增收，营收仍低于内部目标",
+      "summary": "据华尔街日报报道，OpenAI在年末加大商业化力度以提升收入，但实际营收仍低于内部预期目标。报道指出，尽管ChatGPT用户规模庞大，付费转化与企业级销售进展不及预期，反映AI头部公司盈利压力持续存在。",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRFJaNFVhLVJOVWRqd1RmbXpiNVU0SUx0ZDN0RE45amFZRUlBdFMyNEVkWDZvMGlNN0NhWXcyVXFiOG1OWml6Z2pZa2M0SmJVOVgtWGNqWVA4UTdLLXZ2eGVPRHlrQU1uT3JGeHZLVmpzZ3JRdTJhTVc4N0p5RFR3RU1VbWFYTVl0QWxQRHhQWVZPYWphdDM4Sm9zUFBXeFlQS0c5eXRxYzhRVi1NZ092UFJMRVJ0VGdfNlhMTEtmZ1ZUcGFwdkt3SnBKQjRCdnFENWVRNFB0dmpOelhWekJ3ZDZHdHdWOXZEY3RkMUdSSUxiem1VWjJFTTctYWhINXdLdkVhaFdCYVFtdzg?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "华尔街日报中文网",
+      "published_at": "2026-12-04T03:02:00+00:00"
+    },
+    {
+      "id": "005f16a9a1477388",
+      "title": "DeepSeek首次划定AI安全红线，先进模型或限制开源",
+      "summary": "DeepSeek首次公开AI安全红线框架，明确先进模型在特定条件下可能限制开源。该举措标志着国产大模型厂商在安全与开放之间寻求平衡，或对行业开源惯例产生示范效应，引发对模型能力管控的讨论。",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tUTNhdXA3ek94QUNzeVdpMWtxMHdRRzVXTTVIa2xkMkRpdUIyQUxFUjNFYktYREYydWN5aWo3SFM0WGk2eTNBckVsdWphckdtYVdDUHY3anFvbWVZ?oc=5",
+      "companies": [
+        "DeepSeek"
+      ],
+      "categories": [
+        "商业新闻",
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "知乎",
+      "published_at": "2026-12-04T02:55:00+00:00"
+    },
+    {
+      "id": "d0c138dcb9f9de2c",
+      "title": "MiniMax发布原生多模态模型M4，参数规模达2.74万亿",
+      "summary": "MiniMax正式发布原生多模态模型M4，参数规模高达2.74万亿，成为目前参数最大的多模态模型之一。该模型在文本、图像等多模态任务上具备原生统一架构，有望提升跨模态理解与生成能力，并可能对端侧AI应用及手机智能助手生态产生深远影响。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LQUQzanpqaThVZWxqbE5rVGxGcXltUkZLc1J0cm9mdlNMYXdRMUZDNm1peEZLendjYlRXOHgxenF1U29mUGJ5UA?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "品玩",
+      "published_at": "2026-12-04T02:52:36+00:00"
+    },
+    {
+      "id": "b190afbb3f83637b",
+      "title": "OpenAI官宣原生造蛋白？实测50道造药题GPT-6与Claude全翻车",
+      "summary": "知乎专栏实测50道药物设计题，GPT-6和Claude在蛋白质生成任务中表现不佳，错误率较高。文章质疑OpenAI宣称的“原生造蛋白”能力，指出当前大模型在专业生物医药领域仍存在明显短板，距离实际药物研发落地尚有差距。",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zY3lQSlkzZElOX2JXcEdNd285SElXc0ttOTEta2ppY29IY2czdklCc2tQQU9LZGRpSTdZVTF4YTNvSm16TG1qMnFzdURGRTN3WmR4V3Q0TDl6cDJ1?oc=5",
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "content_type": "深度洞察",
+      "source": "知乎",
+      "published_at": "2026-12-04T02:47:00+00:00"
+    },
+    {
+      "id": "2b618e9088f04b58",
+      "title": "华尔街日报：OpenAI年末冲刺增收，营收不及内部目标",
+      "summary": "据华尔街日报报道，OpenAI在年末冲刺营收阶段未能达成内部目标，GPT-6.2增长乏力，商业化进展低于预期。该消息反映OpenAI在模型迭代与营收增长之间面临压力，可能影响其后续融资估值及市场策略调整。",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUotS0hsM3c2LVYyZlJQajk3MmFNTTc2dTNVZnZXcG1IQlExYTRkamZJendoN2s5MGNOS1g3UUVuWWVza0RoOEZkN2J6QzBpM3o4d3djWndLZnFfSFN5R003dzBaM0JJcDB4Wk8ta0VDSGNhOEVya0VKWTdWRnBKcmhNb1UzbVBTY1AtSDdNeHJxN2hPU294TF93?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-04T02:47:00+00:00"
+    },
+    {
+      "id": "196757cc26a070fa",
+      "title": "OpenAI第四季度营收未达内部目标，GPT-6.2增长乏力",
+      "summary": "英为财情报道，OpenAI第四季度营收未达内部预期，GPT-6.2版本用户增长与付费转化乏力。该消息与华尔街日报报道相互印证，显示OpenAI在年末增收冲刺中面临挑战，商业化节奏或需调整。",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JOE9MVzBmZzhTdHM3YjNUamtZdTJfNFYydnpXdFlkcDdpNlV0TUxUUEE4T0VLUnV4WDZaTWRhTmgySGxidWoxSmRqeG1nbmhFdjJ4aE9hLTZoc1NJTFJQT1FBR2hQR0g1eWtPeEZ6d1k?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-04T02:39:00+00:00"
+    },
+    {
+      "id": "dd2bc8ffbac238b8",
+      "title": "MiniMax股价大涨超40%，重磅发布引市场关注",
+      "summary": "每日经济新闻报道，MiniMax股价大涨超40%，市场对其重磅发布反应热烈。此次发布可能涉及新模型或重大产品更新，推动投资者对AI赛道信心回升，具体细节有待官方进一步披露。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92ZkthWlR3eXQ5SW85ZkU5UVF3WWZRbEwtNy1PSjcyOTNLUGRnaXJUWlJoU210clJvb1Jfc1hzNDg3LVNNWjEycGtiZzFGZjZZRWVXd1BJV21Teno3QXZYNXRTOWdTQQ?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "每日经济新闻",
+      "published_at": "2026-12-04T02:13:00+00:00"
+    },
+    {
+      "id": "8ca77dcea685c90e",
+      "title": "Claude攻克数十年数学悬案：希尔伯特空间不变子空间问题告破",
+      "summary": "智源社区报道，Anthropic旗下Claude模型成功攻克希尔伯特空间不变子空间问题，这一数十年数学悬案被AI解决。该成果展示大模型在高级数学推理领域的突破性能力，可能推动AI for Science在理论数学中的应用。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vVi1EUGpYeFVNZHl2VVNxV1Q2YWg3bnB6U1MwLXpPMWlNTTViUzVFei1kdTdiMVBkV3ZqeGpZV1pxci1WNk0wQw?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "智源社区",
+      "published_at": "2026-12-04T02:10:00+00:00"
+    },
+    {
+      "id": "8d675b1225c7588a",
+      "title": "港股MiniMax涨幅迅速扩大至40%",
+      "summary": "证券之星报道，港股MiniMax盘中涨幅迅速扩大至40%，市场交易活跃。股价异动与公司近期发布开源旗舰模型M4密切相关，反映资本市场对MiniMax技术路线及商业化前景的积极预期。",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5TFJxMmFPamZlWEEybC1YOGw4NTdYZ21USVk1QlE1eVgwMGgzYl9vTEMyMXQ0YnpzZXdXSnRqRjFZQzVHRE95dUFhaWZtYkJuelNqSkg3M2pTeThtM3FGN0dB?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "证券之星",
+      "published_at": "2026-12-04T02:09:15+00:00"
+    },
+    {
+      "id": "c5c26ca318c52a2b",
+      "title": "MiniMax盘中涨超44%，发布开源旗舰模型M4降低单一芯片生态依赖",
+      "summary": "澎湃新闻报道，MiniMax盘中涨超44%，公司发布开源旗舰模型M4，强调充分降低对单一芯片生态的依赖。M4采用原生多模态架构，参数规模达2.74万亿，开源策略有望吸引开发者生态，并增强国产AI芯片适配灵活性。",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sVXZPSDlUN3NzczYxT0phWVlBU1loQ05teFBNVWNfcmJBUHpiRHZxMUNnN2ctWWszbFU4TjdZckdsUTFpMDJiTWRnR3p4YzBVaGh4YjA2M2hxN0dNbGl1Vw?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "ThePaper.cn",
+      "published_at": "2026-12-04T02:02:30+00:00"
+    },
+    {
+      "id": "fca72fa17c9c9aca",
+      "title": "独家：OpenAI年末增收冲刺未达内部目标",
+      "summary": "华尔街日报独家报道，OpenAI在年末冲刺营收阶段未能达成内部目标，增长乏力。该消息引发市场对OpenAI商业化能力的担忧，可能影响其后续融资节奏与估值预期，同时也反映AI行业整体变现压力。",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-04T01:58:00+00:00"
+    },
+    {
+      "id": "4c86c30da7f4d171",
+      "title": "港股MiniMax盘中一度涨超40%",
+      "summary": "中国证券报报道，港股MiniMax盘中一度涨超40%，成交显著放大。股价大涨与公司发布开源旗舰模型M4直接相关，市场对MiniMax多模态技术突破及开源生态战略给予积极反馈。",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WUDNIaTA2WEJoOVlrTzE1TWM2NkZHZFJlZk1wZEZhXy1nVmFISXhfLURzN0kwMmIzR3FRUXVNdnFCZDVxdUFVOHZLanN4bmlDN0syUU9QbHdiWllWT1hHSFFpaUgyWFczRHhFdUR5UTZUSWJwX2JXM1JXNA?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "中国证券报",
+      "published_at": "2026-12-04T01:49:00+00:00"
+    },
+    {
+      "id": "4695a93555d44e35",
+      "title": "MiniMax股价暴涨40%",
+      "summary": "21财经报道，MiniMax股价单日暴涨40%，市场反应强烈。此次大涨可能与近期发布的旗舰模型M4有关，该模型参数达2.74万亿，并优化了架构以降低HBM依赖，在国产昇腾950DT芯片上实现百Token/秒的推理速度，提振了投资者信心。",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcVBuaWJ3cWVVSVpGdTFlY2F3dFFvQm9DOG9GY01fM1pTM01aSFRxTzU4d25naTBwV29Nallhci00aVdUT3d0Y0tURGZxd1JfUmFOd25NQllNaS1FNDE2QnpCVGxSd1hrckZHRTRvRUZtcnduTVBCeF9xUVgtbm5GeVBOb25UcEZ0anBhZi1VRQ?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "21财经",
+      "published_at": "2026-12-04T01:45:00+00:00"
+    },
+    {
+      "id": "510373ae85d5c504",
+      "title": "Meta五年租用谷歌芯片，谷歌170亿美元押注佐治亚州数据中心",
+      "summary": "Meta与谷歌达成五年期协议，将租用谷歌的AI芯片用于自身AI基础设施建设。同时，谷歌宣布投资170亿美元在佐治亚州建设数据中心，以扩展其云计算和AI服务能力。这两项举措凸显了科技巨头在AI算力领域的激烈竞争与巨额投入。",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObXJIRU5NbUhzNUdFWlNGY0otMUxmQ1B1bnFqbmItd1FJLUhoZUU0WHEtbEJnS1Vaam9RR21GNXptU0o4NTJwYkF6RFZYRVlMVG5HZl9OR0VwLXljVUJNTUtEMGpQM1pfbGtnZjU3dExxdjQyNFhoYjhtamQ5YlVSV1Nn?oc=5",
+      "companies": [
+        "Meta",
+        "谷歌"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "新浪网",
+      "published_at": "2026-12-04T01:30:04+00:00"
+    },
+    {
+      "id": "724be66a891460e3",
+      "title": "字节Seed首次公开大模型路线",
+      "summary": "字节跳动旗下Seed团队首次公开其大模型技术路线图，披露了模型架构、训练数据规模及多模态能力规划。此举表明字节正系统化推进AI大模型研发，并可能在未来推出更具竞争力的产品，与行业头部玩家展开直接竞争。",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DQkx3dXFEeXoxeW83WmRWRllyUW9jV1BNVDVUTmszTVdUOFdCWDZPU0JZcDN6VXVIODhxNEQ1dmhXSTJIZmNuaUN0UzZpVXNMNFAxLTVpamZDcnd4aTFScA?oc=5",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "模型变更",
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "电商派",
+      "published_at": "2026-12-04T01:29:00+00:00"
+    },
+    {
+      "id": "978dcc21aad684ca",
+      "title": "MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒",
+      "summary": "MiniMax发布旗舰模型M4，总参数达2.74万亿。通过架构优化显著降低对HBM的依赖，并在国产昇腾950DT芯片上实现百Token/秒的推理速度，展示了在受限硬件条件下的高效性能，为国产算力生态提供了重要案例。",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11ZnlZUVJyMjhsa3pqM2U3ZmRUUHpVMDZFSmpfZjdxcHRrd0hVcmpfV0l1OC1aR2NKd1JlZjRDYkN2b05YZXpkMmVjTUdjTXdERkE?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "Sohu",
+      "published_at": "2026-12-04T01:18:00+00:00"
+    },
+    {
+      "id": "54091ae6c511b356",
+      "title": "MiniMax发布旗舰模型M4：对标顶尖模型，总参数2.74万亿",
+      "summary": "MiniMax正式推出旗舰大模型M4，总参数高达2.74万亿，性能对标行业顶尖模型。该模型在架构上进行了优化，旨在提升推理效率并降低部署成本，标志着MiniMax在大模型竞赛中迈入新阶段。",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFFNYVFDX1NseldpaXBoeXRjT2tFdHp3TjB3allQLUVXWVRRM2xkTDhnUXM3cldlWV9pdGdJdmZwemRyS2NLMFRtT3ZQN25zcmFYQjdkZnFoTWs1NTNyS0pLVUxYa1pzM2haRUp5YmxQQzBUSVdISW5OZlBGamlJU0ZUcw?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "新浪财经",
+      "published_at": "2026-12-04T01:07:30+00:00"
+    },
+    {
+      "id": "14163039f3dbea4e",
+      "title": "OpenAI与SpaceX达成协议，AI模型将接入Grok Build",
+      "summary": "OpenAI与SpaceX签署协议，前者AI模型将接入后者的Grok Build平台。此举可能涉及将OpenAI的模型能力集成到SpaceX的工程开发或数据分析流程中，是AI技术与航天领域跨界合作的新案例，但具体细节尚未披露。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Obkl0cFBuZ2JneXBTNEdiVGlyYjJZd1lfZHhvdTRQcm1pRTRobXlQR2g2R2FGeFliX0s4ZWRwTUEzWk9waE9nbmE5WlUtNlQ5dzJhV3RYRlVQbnQyTEoyclBKTGx3ZXNKS05zZXVoUTNUeXRjZFZoXzdIWF8wOEU?oc=5",
+      "companies": [
+        "OpenAI",
+        "Grok"
+      ],
+      "categories": [
+        "商业新闻",
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "新浪网",
+      "published_at": "2026-12-04T01:02:02+00:00"
+    },
+    {
+      "id": "1b77076998c891b9",
+      "title": "MiniMax M4发布；DeepSeek开源AI风险管控文件；ChatGPT周活超12亿",
+      "summary": "极客早知道汇总：MiniMax发布旗舰模型M4；DeepSeek公开开源AI风险管控文件，推动行业安全规范；ChatGPT周活跃用户突破12亿，显示生成式AI应用持续普及。三条动态分别涉及模型发布、安全治理和用户增长。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wR2s4bDZDMWxjaEpLMkFfN2FwVDMzaHhZV0kyMkc3ZWJ1dmMxejR5V0FTNTZhaGRCTzJBWER5NFNEbnNqMnpuVUd5X0I?oc=5",
+      "companies": [
+        "MiniMax",
+        "DeepSeek",
+        "OpenAI"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "极客公园",
+      "published_at": "2026-12-04T00:49:20+00:00"
+    },
+    {
+      "id": "ec22a6b558ded982",
+      "title": "阶跃星辰回购离职员工期权引发诉讼；美政府呼吁加快抗量子密码部署",
+      "summary": "财新T早报报道，阶跃星辰因回购离职员工期权引发诉讼，反映AI初创公司在人才激励与股权管理上的纠纷。同时，美国政府呼吁加快部署抗量子密码技术以应对AI带来的安全威胁，凸显AI安全治理的紧迫性。",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LSTE4Y3JJLWRBVUMwRkowRi0tcEtmRnExTEtYX3ZKQzNMZm5jcGZNWWVidlg4RFhDYXQ4OUloaS03bkk3SVFHbXhqNmFGZzAyVW1GbldYMmlHR1hUSV9Ca09FX0Y?oc=5",
+      "companies": [
+        "阶跃星辰"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "财新",
+      "published_at": "2026-12-04T00:30:00+00:00"
+    },
+    {
+      "id": "86a3f91c5f9e8992",
+      "title": "早报：MiniMax M4跑通国产算力；OPPO与阿里深化AI合作；Meta考虑重做手机",
+      "summary": "APPSO早报汇总：MiniMax M4在国产算力上完成训练推理；OPPO与阿里巴巴深化AI合作，探索个人智能体跨应用协作；Meta被曝考虑重新进入手机市场。此外，全球NAND闪存营收创新高，比特币跌破5.3万美元。",
+      "url": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+      "companies": [
+        "MiniMax",
+        "阿里",
+        "Meta"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "APPSO",
+      "published_at": "2026-12-04T00:24:25+00:00"
+    },
+    {
+      "id": "8edc180f9d32fe14",
+      "title": "Anthropic六个交易日市值反弹5000亿美元，股价创历史新高",
+      "summary": "Anthropic在六个交易日内市值反弹5000亿美元，股价创历史新高，显示市场对其AI业务前景的强烈信心。此次反弹可能源于产品进展或商业化突破，但具体驱动因素未在摘要中说明，需关注后续财报或产品发布。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1adE1RTDJRc25NanIwZ1hLUUJiTnR6b01LWm1zWUNmWDQyU0g1RmdlU0djbndoMEttaFlFWF8zUjJuM053WFpvMQ?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "财联社",
+      "published_at": "2026-12-04T00:16:00+00:00"
+    },
+    {
+      "id": "3a41a438aeecb405",
+      "title": "谷歌发布医疗AI模型MedGemma 2，辅助医生查漏补缺",
+      "summary": "谷歌推出医疗AI模型MedGemma 2，定位为辅助医生进行诊断查漏补缺。该模型基于Gemma架构，针对医疗场景优化，可帮助医生识别潜在遗漏，提升诊断准确性。此举显示谷歌在垂直行业AI应用的持续深入，但具体参数和评测数据尚未披露。",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vRmVyWTY0aTJxUGJzQ012N05fNUcwZzhTNGhKcGdPRmM3QmtFN01CVy1MR2daR0FaX1JCdzc0STJtUUlpempnSTRyYnhWUlhmQjB3Z05yYlF4ZGJ0OUE?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-04T00:02:47+00:00"
+    },
+    {
+      "id": "689534c9a8c8e1c8",
+      "title": "Meta将AI眼镜兼容性拓展至美国梅赛德斯-奔驰车辆",
+      "summary": "Meta宣布将AI眼镜的兼容性扩展至美国市场的梅赛德斯-奔驰车辆，允许车主在驾驶时通过车载系统与AI眼镜交互。此举是Meta扩大AI硬件生态的重要一步，将智能眼镜从个人设备延伸至车载场景，增强其AI助手在移动场景的可用性。",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNmFKX09OY2pPeXNXaEQzR285c1RZaXhJYU1hSDRRWTB1T2duSE9FaVdrZ3VYVUMyV0JvYkxfZnJ5enYtS3V6YlRwZ2tGR0RtOWx0bUJOa2lKOVN6WEotb3FCcERnWHRzbDFnSnM2SnZDS280QWcwYVdZams4dDZvdkF3Q0loMUZXZTJHeExWanFkbldsRHZwVkJsLWhGN3o4WmhFRlZaR3AzaW8?oc=5",
+      "companies": [
+        "Meta"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-04T00:01:11+00:00"
+    },
+    {
+      "id": "6e488edcc7782656",
+      "title": "Anthropic股价创历史新高，马斯克发声",
+      "summary": "Anthropic股价创下历史新高，引发市场关注，马斯克对此发表评论。尽管具体言论未披露，但股价新高反映市场对Anthropic在AI领域前景的看好。近期Anthropic在模型研发和商业合作上动作频频，估值持续攀升，成为OpenAI之外最受关注的AI公司之一。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VM2lKeXFCeW5udUp5UUFUdEI5eU1KdVExY05yLW5DTnltRDBzbk1zUzZJNU8wcVhqMlExWWdnbEV1WVNLdjhqWi1TMGkyTEg4Y2M4Sno1SHBHRUNaRkY3RWZQSQ?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "东方财富",
+      "published_at": "2026-12-03T23:56:21+00:00"
+    },
+    {
+      "id": "5aec1d0a805fbf32",
+      "title": "OpenAI与Anthropic研究促使NSA警告加密技术面临AI威胁",
+      "summary": "美国国家安全局（NSA）发布警告称，加密技术正面临AI带来的威胁，这一警告源于OpenAI和Anthropic的研究成果。两家公司的AI模型展现出强大的密码分析潜力，可能加速传统加密算法的破解。该事件凸显AI安全双刃剑效应，或推动后量子加密技术加速部署。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WdjNab1g3Z3JBcnpQTVp5MUZxZmVkblVpODQ0cjVEV2hUTlNpbmsyTFVaNERlRmJ4NkFTaGZ3aXRPTHc1NzRXQTRiTm1JNkZOVXBwZzJvLUwtQ0JWMTc2MDhtcw?oc=5",
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "东方财富",
+      "published_at": "2026-12-03T23:25:51+00:00"
+    },
+    {
+      "id": "8bdaeac4b7706e14",
+      "title": "宇树王兴兴：OpenAI并未放弃机器人而是技术收敛",
+      "summary": "宇树科技王兴兴表示，OpenAI并未放弃机器人领域，而是技术路线趋于收敛，物理AI底层没有跨不过的门槛。他认为OpenAI在机器人方向的调整是战略聚焦而非退出，随着模型能力提升，物理AI的落地条件正在成熟，未来竞争将集中在具身智能与通用机器人的结合上。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkX2dCOThCQXI3NlFnYmdJREZhbUlzX0RhVXlHelJBZnR3b0cycHJMdHZpVUdrb0JYcnBTNV9sR2p2RjlhVmJ2ZWxUQV9yc2tyM24xUW8tV292bG0xZ1BRZUFnbHU3U0R0UzlnUTd1TF83OFBERjVESXA1Z1dpZkE?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "深度洞察",
+      "source": "新浪网",
+      "published_at": "2026-12-03T23:20:29+00:00"
+    },
+    {
+      "id": "639b3bbd987fd7ac",
+      "title": "MiniMax M4登顶国模SOTA，前端能力比肩Opus 5.5",
+      "summary": "知乎讨论指出，MiniMax M4登顶国产模型SOTA，前端代码生成能力比肩Opus 5.5，有力反驳了蒸馏论。该模型在多项基准测试中表现突出，尤其在Web前端开发场景中展现出与顶级闭源模型竞争的实力，标志着国产大模型在特定能力上已接近国际前沿水平。",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUEtvUERkTXJHSXhlbFkzQVBXWXpMX2J4Rk9uQTJ6SFNmcnVkdEI4TDNCVXFnRWMzc0Z3T25ZWVVSdHlHZ2F3T3NpYWF3ZnFONkdYX3dMY0p5S20zanBOOXFGMVpYWGMzRndGcWx5R3hsVXpha19PWmlEZ0hVZVl0RFlMa1AzXzFIcnRQUmtSWXp3cEVrOXc3bXk4X3Y3RHpxQ0JlUA?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "知乎",
+      "published_at": "2026-12-03T23:10:43+00:00"
+    },
+    {
+      "id": "077c5acc2106b15e",
+      "title": "Meta重新考虑智能手表，扩大AI硬件计划",
+      "summary": "Meta正在重新评估智能手表产品线，作为其扩大AI硬件计划的一部分。此前Meta在智能手表项目上有所搁置，如今随着AI战略推进，手表可能成为其AI助手的重要载体。此举表明Meta正构建覆盖眼镜、手表等多形态的AI硬件生态，以强化与手机厂商的竞争。",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRTgwV2gxdVIwU1luN2l5VzdlbWQtYUhNMkZSOWtnLTNoNVJ6ZXZsNEs3ZlJ3RXhlLTIyUjlCbXkxcEN1SXc4VFdmcE54ZFpsOGs3M01UZzdqY0FMcTZ3TXY1NS1WMHBXQkI4T2U2OTdBWWI2SnJsTHFfMEpqbURWWE83U3l1WTc3YUZBZjByc09tcDc2QnRHcklzMzlDbkE0ZDV4VmxjTVBVUHh0WjIxXw?oc=5",
+      "companies": [
+        "Meta"
+      ],
+      "categories": [
+        "产品动态",
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T20:49:25+00:00"
+    },
+    {
+      "id": "3e3b545a4ab69db6",
+      "title": "OpenAI因气候污染面临联合国人权投诉",
+      "summary": "OpenAI因高能耗AI数据中心对气候变化的影响，被提交至联合国人权理事会投诉，指控其未能采取足够措施防止“人权危害”。投诉称OpenAI的能源消耗加剧气候问题，侵犯人权。该事件反映AI算力扩张带来的环境争议，可能引发更严格的监管审查。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T20:22:46+00:00"
+    },
+    {
+      "id": "d93e55103b998f95",
+      "title": "Gemini API推出对话中指令功能",
+      "summary": "谷歌为Gemini API引入“对话中指令”功能，允许开发者在对话过程中动态调整指令和工具，无需重启会话。该预览功能提升了多轮对话的灵活性和可控性，使AI应用能更自然地处理复杂任务切换，为开发者构建Agent和交互式应用提供更强支持。",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "产品动态",
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "id": "3a46a259bedc546e",
+      "title": "谷歌推出AI游戏创作工具Pillowfort，支持与AI共同创作",
+      "summary": "谷歌发布实验性AI游戏制作工具Pillowfort，基于Gemini 4模型家族，支持用户构建、迭代和发布2D及3D游戏。该工具主打“与AI共同创作”，已有Ustwo等工作室参与测试。此举将AI生成能力延伸至游戏开发领域，降低创作门槛，探索AI在互动娱乐中的新场景。",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "id": "97af39ee908a6bf1",
+      "title": "谷歌推出协作游戏构建应用Pillowfort",
+      "summary": "谷歌发布全新应用Pillowfort，定位为协作式游戏构建器，支持用户共同创建游戏内容，首发仅面向18岁以上用户。该产品体现谷歌在AI驱动创意工具与社交协作方向的探索，但未披露具体AI模型或技术细节。",
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "id": "16b3ed1885791795",
+      "title": "谷歌开源医疗多模态模型MedGemma-2-26B-A4B-it",
+      "summary": "谷歌在Hugging Face发布开源模型medgemma-2-26B-A4B-it，参数规模26B，采用A4B稀疏架构，支持图文到文本任务，标签含gemma4与conversational，点赞153。该模型面向医疗多模态场景，延续Gemma开源系列，但下载量仅1次，尚处早期。",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "开源一手",
+      "published_at": "2026-12-03T17:49:43+00:00"
+    },
+    {
+      "id": "2832213402be7a3e",
+      "title": "谷歌11月AI新闻汇总：多模态与产品更新",
+      "summary": "谷歌官方发布2026年11月AI新闻汇总，以动态卡片形式展示当月AI更新，涉及多模态能力与产品迭代，但摘要未披露具体模型名、评测数据或功能细节，信息密度较低，需进一步核验。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "id": "9de9083c149f2c19",
+      "title": "Nscale推迟IPO至明年，446亿美元Anthropic合同交付面临融资考验",
+      "summary": "AI算力服务商Nscale被曝将IPO推迟至明年，其与Anthropic签订的446亿美元算力合同交付面临融资压力。该合同规模凸显Anthropic对算力基建的巨额投入，Nscale融资进度将影响合同履约节奏。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4yOE1GbU1kMl8xUU9NcFFzTDRHQ1NqRllzeFk2RGtHajFsN214Z0p2TkJfa0RqQWd4OFRxZC1BX1ZzelhNMHhWUA?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T16:16:44+00:00"
+    },
+    {
+      "id": "e0db39df6b299282",
+      "title": "昇腾扛起3T大模型，MiniMax M4首发实测",
+      "summary": "知乎专栏实测MiniMax M4大模型，参数规模达3T，在昇腾国产芯片上完成推理运行，被称为国产开源模型天花板。文章聚焦算力约束下的模型表现与国产芯适配，展示M4在昇腾平台的首发实测结果。",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VdlJTYlhVYVN6S3RYVnBiemhvN1lBNjI0aklPd3E3Qk1rRTM4RzE4ek14bzJqVmZxMktzdkxvNWg2T1hTYm4tSnVlNlJJa3dIOUdaZzJVaG9lZ3Js?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "content_type": "深度洞察",
+      "source": "知乎",
+      "published_at": "2026-12-03T16:13:00+00:00"
+    },
+    {
+      "id": "ca7330ac49e48276",
+      "title": "Anthropic股价暴涨创上市以来新高",
+      "summary": "中国基金报报道AI股整体表现良好，Anthropic股价暴涨并创上市以来新高。该报道反映资本市场对Anthropic商业化前景的积极预期，但未披露具体涨幅、估值或营收数据。",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sbjIyUThHQm9GS3J1a3FXcjlZb0VHVUxsbnlhaFBqekVoeWhmZHlETlVYR3Vob2Q5S2ZFVlFyWTk1M2dCVVR5VHhzdENOenJic054MDVOZkx5eHZrLUktQmlCeUtVNzZWblVaZHd6SUJXazlwX2h6b0Fn?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T16:04:00+00:00"
+    },
+    {
+      "id": "af0e58509cf5fae1",
+      "title": "MiniMax M4发布：算力约束下的智能前沿",
+      "summary": "MiniMax Research官方发布M4模型技术报告，主题为算力约束下的智能前沿，参数规模3T。报告阐述在有限算力条件下实现前沿智能的技术路径，但摘要未披露具体基准评测分数与架构细节。",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFByUVBLZWtrQmdwaklRVVA3enVZUVdERFppWGtvT2FKYndsblVFTUZpOV9aX1hyeWtYZXg1MEh4ZWtQZHNy?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "开源一手",
+      "published_at": "2026-12-03T15:52:54+00:00"
+    },
+    {
+      "id": "aafc0b44eb012cf6",
+      "title": "MiniMax M4突袭：3T参数重回牌桌",
+      "summary": "APPSO报道MiniMax发布M4模型，参数规模3T，称其重回大模型竞争牌桌，反驳国模掉队论调。文章聚焦M4的发布意义与性能表现，但摘要未给出具体评测数据或产品集成信息。",
+      "url": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "APPSO",
+      "published_at": "2026-12-03T15:43:28+00:00"
+    },
+    {
+      "id": "b25251f97476976f",
+      "title": "Anthropic股价涨6.3%创上市新高",
+      "summary": "财联社报道，Anthropic股价上涨6.3%，创下上市以来新高。该消息反映资本市场对Anthropic近期业务进展与AI模型商业化前景的积极预期，但报道未披露具体财务数据或产品发布细节。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5VVFoYnFaN1VYRDYyaFIyMzBTUDdsZ2ZJb3VDLS1aeHN3ck10N09PZHBvTUoxZG5MTlh5bC0tdkI4X2VDQ0ZfaA?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "财联社",
+      "published_at": "2026-12-03T14:32:59+00:00"
+    },
+    {
+      "id": "e5e248b72b0a4e20",
+      "title": "美媒称中国企业蒸馏Gemini模型，谷歌将加强防堵",
+      "summary": "联合早报援引美媒报道，部分中国企业转向蒸馏谷歌Gemini模型以训练自身AI，谷歌计划加强技术防堵措施。此事涉及模型知识产权保护与中美AI技术竞争，可能影响国内厂商模型训练路径与合规策略。",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xLVdTeEFlY1lHcFktWkFtbGNfZXdmN01TMzQtdTNNY2F4Nlc0bVowT2V5R0tlZDdkOGV4a0lNVU4yZF9xR2Q4QjdqUWs4SjAzY2EyTlpFbHVoTkpPN1A1ZXBpVF9HOE1uUG40?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "商业新闻",
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "联合早报",
+      "published_at": "2026-12-03T14:20:35+00:00"
+    },
+    {
+      "id": "f10a8f15ca123774",
+      "title": "OpenAI、Anthropic等8巨头呼吁尽快升级加密技术",
+      "summary": "新京报报道，OpenAI、Anthropic等8家科技巨头联合喊话，呼吁行业尽快升级加密技术以应对AI时代安全挑战。该倡议涉及AI模型安全与数据隐私保护，可能推动行业加密标准更新。",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KdGdkUTFSTy1IVHh1TWRoV192RDVNQTBvMC1NTzdzOGl6djZJNjM4am9oR0hjanUwejJWYXp1ejlkTEYyUFljY01sb2tleDhXVnl1aWRmRGI5dFpPRno5b3N3QVA?oc=5",
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "新京报",
+      "published_at": "2026-12-03T14:11:00+00:00"
+    },
+    {
+      "id": "75669d0a420ffcac",
+      "title": "Anthropic将于2027年初在印度设立应用前沿AI实验室",
+      "summary": "路透社报道，Anthropic计划于2027年初在印度设立应用前沿AI实验室，聚焦前沿AI技术落地与应用开发。此举显示Anthropic加速全球研发布局，拓展印度市场AI人才与生态资源。",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYWxyOTRWcnk4Z0RJTHZpUW42Njc0S3owRDBXaXFhSTI5Z0tSQlBfdXBhRDlZN25iSVE0ZVI4OXNaM041N2FWOXBJaWltRmdWa3QxRllxTkVBeER0TmJTc0NXSWZtX3k4RVM5cGlHMVg1aVRvU2FFb2wyNThNVHpfWU40NllSRWh5T1JLaFdOUXpnZ01ZdW1naFZESXJqbDByeW9YQVNna2c?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T14:04:39+00:00"
+    },
+    {
+      "id": "a0f109730caad378",
+      "title": "Intuit与OpenAI合作打造NightFalcon安全自动化工作流",
+      "summary": "Intuit与OpenAI联合构建NightFalcon，结合Intuit业务上下文与OpenAI网络安全能力，实现复杂工作流的安全调查自动化与修复指导。该合作展示OpenAI模型在企业安全运营场景的落地应用。",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "id": "fb911acb13b779dd",
+      "title": "谷歌分享Gemini三大节日趋势及实用提示词",
+      "summary": "谷歌发布Gemini节日使用趋势，展示三大场景：礼物包装识别、手机拍摄食材获取烹饪建议、飞机窗景生成文字提示。内容体现Gemini多模态能力在日常生活与移动端场景的实用玩法。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T14:00:00+00:00"
+    },
+    {
+      "id": "f94c25105bb86edd",
+      "title": "DeepSeek发布AI系统性风险管理政策，最强模型开源面临更严审核",
+      "summary": "知乎讨论DeepSeek发布AI系统性风险管理政策，针对最强模型开源设置更严格审核机制。议题涉及开源模型安全治理与合规边界，反映DeepSeek在模型开放与风险管控间的平衡策略。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoWTlGZ25KSWlBTDAzemlYM3M2MGprOUIwUUhmTXBmWllla1Q0Nl9TalRHMXVueXI4cFdpQ1JtbEZVYjdOWVZCTnRqaVBGMDg4RWhoUWVfRi01Y2ltaUtn?oc=5",
+      "companies": [
+        "DeepSeek"
+      ],
+      "categories": [
+        "商业新闻",
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "知乎",
+      "published_at": "2026-12-03T13:12:42+00:00"
+    },
+    {
+      "id": "f2e2dd21335e7bf2",
+      "title": "DeepSeek划分开源AI门槛设三道防线，考量引热议",
+      "summary": "知乎讨论DeepSeek对开源AI划分门槛并设三道防线的举措，分析其安全合规、技术保护与生态建设考量。该政策可能影响开源模型发布节奏与社区使用范围，引发行业对开源治理的关注。",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1BsWnlIeTQzRW5pbmRsUjBtamVqZzFXSkx6aFM3Vkw4ZExneHVnWkVKVmd2cUxSQWhQNWp1QjkweXJYYm93SnoyUG9CeGJVdFdoUHBxN08zM1hfa1k0U2EwNXRJT2pnTVc4ekpfV3g4UEJ3QW1lZU1fMjN2RThWTFV3MA?oc=5",
+      "companies": [
+        "DeepSeek"
+      ],
+      "categories": [
+        "商业新闻",
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "知乎",
+      "published_at": "2026-12-03T12:57:43+00:00"
+    },
+    {
+      "id": "680ce80b790ac1ee",
+      "title": "DeepSeek V4.1 Pro临近发布，MiniMax M4性能意外超强",
+      "summary": "驱动之家报道国产AI新进展：DeepSeek V4.1 Pro发布在即，MiniMax M4模型表现意外强劲。两款模型升级预示国产大模型竞争加剧，具体参数与评测数据尚未披露，值得关注后续基准表现。",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jYlc4WEVaMXBlTjd3Y0lkZWg0WEFSdlJneFZVT2ppcVpSakFNb0ROVktJd0h1VmF6ODVvRjFGSnpzaDZpMTRwQWdEeTYxVDNKYmlLWGIybUU?oc=5",
+      "companies": [
+        "DeepSeek",
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "驱动之家",
+      "published_at": "2026-12-03T12:54:00+00:00"
+    },
+    {
+      "id": "74f77cb52cda3012",
+      "title": "字节奖学金名单出炉：学生奖20万、导师10万，本科生首次入选",
+      "summary": "界面新闻报道字节奖学金名单公布，学生奖20万元、导师奖10万元，首次有本科生入选。该奖学金旨在吸引和培养AI等领域顶尖人才，反映字节在技术人才储备与产学研合作上的持续投入。",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nTzZhNVpEb0QwbEJ1YkRNd2gtWE1HYW1Bcm9HSjZzVUE0eEttNzVLaExNdC15OW5Sd0V3S0hIWVVEb0lndUd1cU5rVGRVM0NyS0h4WmJB?oc=5",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "界面新闻",
+      "published_at": "2026-12-03T12:53:30+00:00"
+    },
+    {
+      "id": "0460edbf76590048",
+      "title": "阿里版Grok Bot上线：一句话领养云端AI团队，限时免费",
+      "summary": "阿里推出类Grok Bot的云端AI团队产品，用户通过一句话指令即可创建并管理多个AI代理，限时免费体验。该产品整合阿里大模型能力，面向企业及个人提供自动化任务协作，标志着阿里在AI Agent平台化方向的新布局。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pQWVXbTNmQThHSUlXeVZrYWpqN05pN1E3LTdTcTl5aGRjM2tSZTcyQzJid0RScElRd2RyTkpmekk4b1ZtNS1leA?oc=5",
+      "companies": [
+        "阿里",
+        "Grok"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "智源社区",
+      "published_at": "2026-12-03T12:50:00+00:00"
+    },
+    {
+      "id": "a3e8a78311e4e4bb",
+      "title": "MiniMax官网上线MiniMax-M4模型",
+      "summary": "MiniMax官网正式上线MiniMax-M4模型，具体参数与评测表现尚未披露。该模型或为M系列升级版，预计在推理效率与多模态能力上有所提升，进一步丰富MiniMax的模型矩阵。",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0Z2ZfR3ozVC00bWg5OXFoa3FjcTh6bkdudmVSTTZTNURHbFFIcG92c003MjNMY1lXRGI3YW5oMHZsdnFmd0QtenRHeFlMTXdqWXB4WlBvWmlaSVR6OWF5ZUNWZw?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "同花顺财经",
+      "published_at": "2026-12-03T12:49:44+00:00"
+    },
+    {
+      "id": "ff0e0a71a9040a11",
+      "title": "亚马逊、Anthropic、谷歌等呼吁因AI担忧更新加密标准",
+      "summary": "亚马逊、Anthropic、谷歌等多家科技公司联合呼吁更新加密标准，以应对AI技术发展带来的安全威胁。此举反映行业对AI可能加速破解现有加密算法的担忧，推动后量子加密等新标准的采纳。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5",
+      "companies": [
+        "Anthropic",
+        "谷歌"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T12:23:38+00:00"
+    },
+    {
+      "id": "69ebf3c0492bfd56",
+      "title": "小米预告AI眼镜旗舰新品，预计近期发布",
+      "summary": "小米预告即将发布AI眼镜旗舰新品，主打智能交互与端侧AI能力。该产品有望集成小米自研大模型，支持实时翻译、语音助手等功能，进一步拓展小米AI硬件生态。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lcXlEWk9DYTNycTI1MGJpaWY0NEl3WDd2eWVQUl9TazF2WU5RY2d0bVRKTXNBQ0ZxWjYydFp0OUkza0ZQaGtoU3lfS1E?oc=5",
+      "companies": [
+        "小米"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "凤凰网科技",
+      "published_at": "2026-12-03T12:23:10+00:00"
+    },
+    {
+      "id": "30ceab0acd088d4e",
+      "title": "Anthropic与OpenAI机器人布局对比：人才流动揭示技术路线分化",
+      "summary": "虎嗅对比Anthropic与OpenAI在机器人领域的布局，通过人才流动分析发现：OpenAI侧重硬件与数据闭环，Anthropic则聚焦安全对齐与软件能力。两者技术路线分化明显，反映AI巨头在具身智能方向的不同战略选择。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uZ1dhVUp3VU9sMDlOZUV1d0oxY05lVmw1VDRBWmdtUFNSQ0VoeHZKblh5cGdMN2pnU0dXa1NjMU1PT18yZ0RHV0ZOd0hjaTFHbFdZZw?oc=5",
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "虎嗅",
+      "published_at": "2026-12-03T12:13:11+00:00"
+    },
+    {
+      "id": "76e8e51788c3b3ad",
+      "title": "OpenAI详解对齐测量方法：静态评估、训练监控与对抗审计",
+      "summary": "OpenAI发文阐述其对齐测量体系，包括静态评估、训练与部署期间监控以及对抗性审计三种方法，并分析各方法的揭示能力与局限。该文系统展示OpenAI在AI安全对齐领域的工程化实践与评估框架。",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "海外信源",
+      "published_at": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "id": "fe724ac1a90b0e5d",
+      "title": "黄仁勋联手马斯克在太空部署AI算力",
+      "summary": "英伟达CEO黄仁勋与马斯克合作，计划在太空部署AI算力，可能涉及星链卫星网络与GPU集群结合。此举旨在利用太空环境解决地面算力瓶颈，为xAI等提供分布式计算支持，探索AI基础设施新范式。",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GRXUyOG5wMnI0YWkxcjd4X0FTOEhpSTZiLTlxZXpuOG9OdlBWNU0wN1NKaGZ4cmpWOXp1VVQtOExjUHpGX04xWDVWcFk0T25nRVNDU3lvSHhQYVNfNXd3OWZWSWNLUHJBU0RNeHRVem9SSzdhOVE?oc=5",
+      "companies": [
+        "Grok"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "央视网",
+      "published_at": "2026-12-03T11:58:00+00:00"
+    },
+    {
+      "id": "0c4b4ac12ee13c30",
+      "title": "Google Gemini 4 Carbon/Neon测评",
+      "summary": "知乎专栏对Google Gemini 4 Carbon/Neon进行测评，分析两款模型在推理速度、多模态理解及代码生成等维度的表现。测评指出Carbon侧重轻量化端侧部署，Neon强化复杂任务处理，为开发者提供选型参考。",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByWG9Lb0h6TmgzVWtZUnNmbkt6bnB6OEZCbUNERDZUZjNseWhwdGZVUURhSHo1Z2wwWFEwOU9Oamw5NGNpcks0RERITG5vTGRhUU9vSjU1U1pEOFRq?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "知乎",
+      "published_at": "2026-12-03T11:43:00+00:00"
+    },
+    {
+      "id": "a277eff69321d22b",
+      "title": "马斯克称比特币暂时安全，回应AI攻破加密算法传闻",
+      "summary": "马斯克回应AI攻破加密算法传闻，称比特币暂时安全，但承认AI对加密技术的长期威胁。此番言论呼应近期科技公司呼吁更新加密标准，反映AI安全议题向金融加密领域延伸。",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NS2l2aHNydnRfQmRXYjBuRnZOQW9aekJ6NmZMeXdzb0UxdDB1ZG5iXzM0eG84RDVhRDluYmZTT180WlNHbUE5V1doczg2Nnh3TG5zZTBRNDhUZEN6VWplVW85YkF3VGFJRENFS2hXaU4?oc=5",
+      "companies": [
+        "Grok"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "新浪网",
+      "published_at": "2026-12-03T11:20:25+00:00"
+    },
+    {
+      "id": "a931f4f3ce31621a",
+      "title": "Anthropic上市建立大模型估值锚，OpenAI 200亿美元融资受阻",
+      "summary": "虎嗅分析指出，Anthropic上市为AI大模型公司确立估值基准，而OpenAI的200亿美元融资因市场环境与竞争格局遇阻。文章探讨头部AI企业资本化路径分化，以及估值锚对行业融资节奏的潜在影响。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2TXJ5TEJJVU1QYS1iSktCSC1wYkZQZmtLWWJwckpfQ1k5OGl5VXQ2bmNaSEctV2lsbklfd2dPNUxUQmw3OFlHT3FvaWRCdEZJWGx2Yg?oc=5",
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "虎嗅",
+      "published_at": "2026-12-03T11:11:30+00:00"
+    },
+    {
+      "id": "250f1aec9b3b0313",
+      "title": "谷歌Antigravity面向中国港澳开放，Gemini 4权限与套餐挂钩",
+      "summary": "谷歌AI编程工具Antigravity正式向中国香港、澳门地区用户开放，其Gemini 4模型使用权限与订阅套餐等级绑定。此举意味着谷歌在特定区域市场推进AI开发者工具落地，并通过套餐分层控制高级模型访问。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUkxVzZTWjN0VkJYS0I5ckZrMFJnbHVHS1BmV056XzhDV3hULXBNeFFTTlI0d0UtbGVaZTkteHpta0hpWTNjdTlZdmZWZGlsU2wzaklUZjMySEdOZXZobllxTkpiUVd4MXpVQzlDV01GNzZ4OFoxbFB1YkdBRG1oRmxnY3dRUFB0?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T10:56:46+00:00"
+    },
+    {
+      "id": "1a84a3826ec5153a",
+      "title": "阿尔特曼与马斯克握手言和，网友猜测为算力合作铺路",
+      "summary": "OpenAI CEO阿尔特曼与xAI创始人马斯克公开和解，结束多年公开争执。外界猜测双方缓和关系或为算力资源合作铺路，涉及AI基础设施共享与竞争格局调整，但具体合作细节尚未披露。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGI1NndDMVBybEthSmMzanVZZF9uMXF6VmdDY2tVZ2NYektoSmZvUlEyQWdQMkJYYlBDelFnRVBKNXR5N1dVcUs4ZXliYndRR3J3WmgyM1BFUFFieU9ua1laaGNCLVVxVmhJWWc3X09HUTJpZDlSMHM1Z2tQRGdJS2xBWEhKdjNt?oc=5",
+      "companies": [
+        "OpenAI",
+        "Grok"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T10:52:22+00:00"
+    },
+    {
+      "id": "0cf0720ec7f7e498",
+      "title": "字节Seed首谈大模型路线：不蒸馏，押注Scaling",
+      "summary": "字节跳动Seed团队首次公开大模型技术路线，明确不采用知识蒸馏，坚持Scaling Law路径，通过扩大参数与数据规模提升模型能力。该表态揭示字节在基础模型研发上的长期主义策略，与行业部分蒸馏做法形成对比。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWOU5PUmVxMklqX1ZZT1NMREVJNnMxZDRtQ0Z4WjBqLUV4MkMwSTBRMWFaSW9IbEZPdXJWcmU5dTBHZGVMd2xMNDlYaUg?oc=5",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "其他",
+      "published_at": "2026-12-03T10:38:37+00:00"
+    },
+    {
+      "id": "57a9a49cc8d0519d",
+      "title": "Anthropic、OpenAI等八家科技巨头联合呼吁升级高级加密标准",
+      "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文联合声明，呼吁企业迅速采用高级加密标准，支持美国政府应对AI演进威胁的指导。声明强调AI发展带来新型安全风险，需强化系统加密防护。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "companies": [
+        "Anthropic",
+        "OpenAI",
+        "谷歌"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T10:28:30+00:00"
+    },
+    {
+      "id": "022ff3f6ef39c316",
+      "title": "字节Seed首次分享大模型技术思考与路线",
+      "summary": "字节跳动Seed团队首次对外分享大模型技术思考，阐述其不依赖蒸馏、坚持Scaling Law的研发路线，并介绍数据与训练策略。该分享为外界理解字节基础模型布局提供官方视角，凸显其长期投入决心。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uTkNXMVZmWGo3cGowRXluSkR4clJQSE40U0FOZ1BqdkxVOFJFZDNEamZNTlFIaFI3SEZnQTJCU3AxVGhTSThHb3JHU3Y?oc=5",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "其他",
+      "published_at": "2026-12-03T10:15:06+00:00"
+    },
+    {
+      "id": "95d5b1264cd3c8a1",
+      "title": "字节音频大模型Seedance 2.5正式发布",
+      "summary": "字节跳动正式推出音频大模型Seedance 2.5，号称“最低调的王炸产品”。该模型在音频生成质量与效率上实现升级，具体评测指标未详，但被视为字节在多模态音频领域的重要产品化落地。",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40WTVnWGpVNWhFMEtPaDEtdW9fNWRVSm9kYVRuQnJfYVNzekoxZDdXZm9nclRsWHNQX2pOdXpDZHBpeVJ2dzFteGNTVDlhM2FQZV9N?oc=5",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "36kr",
+      "published_at": "2026-12-03T10:13:00+00:00"
+    },
+    {
+      "id": "01db3d6aa5e5e0e9",
+      "title": "张楠退场、支颖接棒，字节AI视频从开疆转向兑现",
+      "summary": "字节AI视频业务人事调整：张楠退场，支颖接棒负责。分析认为该业务从开拓期转向商业化兑现期，战略重心由技术探索转向营收与产品落地，反映字节对AI视频投入的阶段性评估与组织重构。",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAwTWN1dl95dVE4c1hXRi1JMFc2aTh0NENYX1EyendXdUVGd3ZjbnZKbGhSVHNhU1ZDMFRxRXBlMUpFUy11dzR4NkVxaXJRbU9rR196TGpRaw?oc=5",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "其他",
+      "published_at": "2026-12-03T09:56:54+00:00"
+    },
+    {
+      "id": "4ca2efc161ea0b12",
+      "title": "Claude与谷歌AI Ultra订阅额度价值均超1万美元，为ChatGPT五倍以上",
+      "summary": "分析显示，Anthropic Claude和谷歌AI Ultra订阅套餐所含AI使用额度市场价值均超1万美元，约为ChatGPT同类套餐的五倍以上。这反映头部AI厂商通过高价值额度捆绑争夺重度用户，订阅定价策略差异显著。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tYVh6OWk5ZEJMMTVqSHBENE8zSnB3RDlub2NuZVp0Z3hmdkw0UWxBa20tTzNIbnJKNmxoVVlVSUU1UExtU2NYMlhDdXQ?oc=5",
+      "companies": [
+        "Anthropic",
+        "谷歌",
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻",
+        "产品动态"
+      ],
+      "content_type": "深度洞察",
+      "source": "其他",
+      "published_at": "2026-12-03T09:56:45+00:00"
+    },
+    {
+      "id": "08755cb453b4a3ee",
+      "title": "MiniMax、月之暗面启动具身智能人才招聘",
+      "summary": "MiniMax与月之暗面两家AI公司开始招聘具身智能方向人才，表明其正将大模型能力向机器人等物理世界场景延伸。此举反映国内大模型厂商在通用能力竞争之外，加速布局具身智能新赛道。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR2U3cVpkTzV0dS1QbDV1blh5eGloNUs2Yl9lYV9PVVo5LTBtczFUQTdnYjBsXzlLX2tXejNLazN3dnJUZUdBUTk4NUFSSHVIa3ZkcE85aHh4Q1h4Y25GSjh5LUlFNmpCdXZaSGp1dVpsQ2psd1FwbFBqelBSMk1aZjBQZGttU292TWljdQ?oc=5",
+      "companies": [
+        "MiniMax",
+        "月之暗面"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T09:03:00+00:00"
+    },
+    {
+      "id": "9a27ae0bc9890ac9",
+      "title": "MiniMax M4 模型开启内测，申请秒批",
+      "summary": "MiniMax 已启动下一代模型 M4 的内测招募，用户可通过链接申请，基本秒批。内测不提供详细说明，但表明 MiniMax 正加速模型迭代，可能对标 GPT-4 级别能力，后续或影响其 API 及产品生态。",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90WHEwdlZSb2xCZGlGUU9CUmpWeWo3UUNFeWZwckhTeWlMYXlFOV9QbDhmbFRlbFUxMjRRRU1lM3VUUDlNQnlleGNpbU82Q2hmMENISXpNV1g?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "知乎",
+      "published_at": "2026-12-03T09:02:18+00:00"
+    },
+    {
+      "id": "eb34e25634f33e1b",
+      "title": "腾讯 AI 应用生成平台“吐司”上线网页版",
+      "summary": "腾讯 AI 应用生成平台“吐司”正式推出网页版，用户可通过自然语言描述快速生成轻应用。此举降低 AI 应用开发门槛，是腾讯在 AI 工具化、低代码方向的重要产品落地，可能推动内部及外部开发者生态。",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ncW1WMlNqMFZ4eVRpMkxUeWVyc0kwSlMweFFFZVdKNkNyXzNDbDlpT2EtNkNlNTFueFZ4dGJTa2RxckNSNlZneEU0VGpjQVNMQVg3VE13?oc=5",
+      "companies": [
+        "腾讯"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "亿邦动力",
+      "published_at": "2026-12-03T09:00:01+00:00"
+    },
+    {
+      "id": "a5b70e204612719f",
+      "title": "ChatGPT 付费用户破 1 亿，OpenAI 向 Plus 用户开放 Dots",
+      "summary": "OpenAI 宣布 ChatGPT 付费用户突破 1 亿，并扩大 Dots 功能开放范围，Plus 用户也可使用。Dots 可能为多模态或交互新功能，此举旨在提升付费转化与用户粘性，反映 OpenAI 商业化加速。",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OdHRzQWsxd1VqNE92bldiaDlrdmNLRVpoTmRKaGFiWTh2N1RtdGlFZjV1cWFqaHdxS29tUGFMRVExaUQ3T0lDUWFmZWdGdl9vOElzVzUxUDg?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "驱动之家",
+      "published_at": "2026-12-03T08:45:00+00:00"
+    },
+    {
+      "id": "e2979ddfda5c10c3",
+      "title": "Gemini 掉出全球前十，谷歌新模型未获掌声",
+      "summary": "谷歌 Gemini 新模型在评测中跌出全球前十，市场反响平淡。分析认为其在多模态、推理能力上未达预期，与 OpenAI、Anthropic 差距拉大，谷歌需调整模型策略以重获开发者与用户青睐。",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BREpNLWZpZWJCZVlzVV81cGNsQm1nNThCUHBiZE9mSFFWcWQ2Z2xnakV2aGRBaWlmNWoxWWlaeGNoNWhsNWxacWxiREtnMDUtaTlV?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "第一财经",
+      "published_at": "2026-12-03T08:40:03+00:00"
+    },
+    {
+      "id": "9fa22d07b368ce69",
+      "title": "DeepSeek、Kimi、GLM 模型跑在欧美机房",
+      "summary": "报道指出 DeepSeek、月之暗面 Kimi、智谱 GLM 等中国大模型正被欧美企业部署于本地机房，反映中国开源模型在海外开发者中获认可。此举或推动中国 AI 模型全球化，并引发数据安全与合规讨论。",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xZ2dxcWwyMk54RHFSZTdsSGtLWXdhT1M0MWx5V1JjY0w4ZjAtOWg4OTQwTnRaY1pHTTBxUU9GYW9aRnhPUFgtWThlWU01c2J0Z1NYdHZveHlFUkZfTzFtbw?oc=5",
+      "companies": [
+        "DeepSeek",
+        "月之暗面"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "cnBeta",
+      "published_at": "2026-12-03T08:36:00+00:00"
+    },
+    {
+      "id": "f8631f5856eb0ecf",
+      "title": "马斯克推动旗下 AI 商业帝国整合",
+      "summary": "埃隆·马斯克正整合其 AI 业务，可能将 xAI 的 Grok 模型与特斯拉、X 平台深度协同。整合旨在集中算力与数据资源，加速 Grok 迭代及商业化，并强化与 OpenAI 的竞争。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVTRrOWdOZHFHQjdsc1FTR3BCRWlGTHk0Y2NYd2Q2U1BMME9aUFNoSkVGNlVRQnU2Q0h6STZJdUZXYnFKWEN4NlYwVHRnQmVaY0V5UnJLMEVsSFhQQktULXN6Wlh4SkVVdUdBU2hpd3N4c1lTSFBJQVF0V2p2bGdyWENjbXdvY3lz?oc=5",
+      "companies": [
+        "Grok"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "搜狐",
+      "published_at": "2026-12-03T08:21:00+00:00"
+    },
+    {
+      "id": "45f4a2559b94bfd3",
+      "title": "Anthropic、OpenAI 限速政策引发用户不满",
+      "summary": "Anthropic 与 OpenAI 近期对 API 及产品实施限速，引发开发者抱怨，部分用户称“希望谷歌碾碎他们”。限速反映算力紧张与商业化压力，可能影响开发者生态忠诚度，并给竞争对手可乘之机。",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BS3hvQjBGOFBIV2tfWlYzSERMeWN4Nk9OcE9VdTdrMmYtQU9kUm0tOFRUR1JZUlhoWlczYVZKNThSOGpTbHBfV1prWmJRYV9obW9mbXpZQU5DUQ?oc=5",
+      "companies": [
+        "Anthropic",
+        "OpenAI",
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "InfoQ 中文",
+      "published_at": "2026-12-03T08:07:37+00:00"
+    },
+    {
+      "id": "ed1cf6879dc10534",
+      "title": "OpenAI、Anthropic 罕见联手，八大巨头呼吁升级密码体系",
+      "summary": "OpenAI、Anthropic 等八大科技巨头联合呼吁从 HTTP 向 HTTPS 式迁移，全面升级密码体系以应对 AI 时代安全威胁。此举凸显 AI 公司对后量子密码及数据安全的重视，或推动行业标准制定。",
+      "url": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "APPSO",
+      "published_at": "2026-12-03T08:05:08+00:00"
+    },
+    {
+      "id": "807b1676f619f4e4",
+      "title": "OpenAI 融资遇冷，行业投资趋于理性",
+      "summary": "36氪报道称 OpenAI 新一轮融资遇阻，反映资本市场对 AI 大模型高估值与盈利能力的担忧。融资环境收紧可能影响 OpenAI 算力扩张与模型研发节奏，行业或进入整合期。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvWUJPZG5UVVNQTUxhbHZpemdiZVNldXBESTJ3V2E1SWxEeWs2MXloSHpadV9vQk1kYUVrOUNfTzVqZEluX0dkWWVBMG93UQ?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "36kr",
+      "published_at": "2026-12-03T07:57:00+00:00"
+    },
+    {
+      "id": "53150f4e8ae9cf2d",
+      "title": "亚马逊、苹果、OpenAI、Anthropic等科技巨头联合呼吁加强加密",
+      "summary": "亚马逊、苹果、OpenAI、Anthropic等多家头部AI与科技公司共同发声，敦促政策制定者推动更强加密标准，以保护用户数据安全。此举反映AI企业对数据隐私监管走向的关切，可能影响未来AI产品数据合规策略。",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOejlJVmYtSVcycm5yNWt4QjRaNTJ5UWdBTWZZd2hsY3ZtWVc0d1JwZk1TQWFYR3Jzd3VBMFRVaWxCOTROVks1UkJpR3FLdTJYdGw3bXNWRFpXZnJRTW5GbVJpaXNHRlpySWwwcFZIM2I4ZmVwRkNEYXBFaGNLRmZrdGJqc2NDbjFMOGFEaHZ4c2NiTXBEUlR3aUg2cWdZQm9fNHNiRENTaGpUZ2dTbjZYS2gxbktSZnpIcW1wVklkOGhyUFFZb2xIWl94MDJTb005TWZaay1mMUVVNGgxelJhRWdpQTRmN0xkdHZJX1dDYkU3SV9WUGh5cnp1RzVtS3hyYWRpVjhQZw?oc=5",
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T07:48:00+00:00"
+    },
+    {
+      "id": "6661eb25292286ce",
+      "title": "MiniMax、月之暗面被曝招聘具身智能人才",
+      "summary": "消息称MiniMax与月之暗面已启动具身智能方向人才招聘，岗位看重真机实操经验。此举表明两家大模型公司正将多模态能力向机器人等物理世界延伸，探索AI与硬件结合的新落地场景。",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFamxISnJSWGZLc2FyX0ZISDM4RzRuaHpPek1MQmNjSGZFZE1XOWlMTG1rbnBfam55QXF0RDVYeWVfY2RaejhIdWRyWHRjb3FfZVJSaU1sLUhadWJjTWc?oc=5",
+      "companies": [
+        "MiniMax",
+        "月之暗面"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "DoNews",
+      "published_at": "2026-12-03T07:41:31+00:00"
+    },
+    {
+      "id": "f4d493a488f8c1d1",
+      "title": "大模型公司抢滩具身智能：MiniMax、月之暗面招聘看重真机经验",
+      "summary": "凤凰网科技报道，MiniMax与月之暗面等大模型公司正加速布局具身智能，招聘岗位明确要求真机调试经验。这显示大模型厂商正从纯软件向软硬结合延伸，寻求在机器人等实体场景中验证模型能力。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zbHc3Vzd6ZGJiQnRBX0lUSldQbDZsUC1MQ1hQOHYwcGRjeEpMdGVNQXNQTjFHSTRFcTVZMDF1QU1TMFNOeS1TZVNMek0?oc=5",
+      "companies": [
+        "MiniMax",
+        "月之暗面"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "凤凰网科技",
+      "published_at": "2026-12-03T07:32:50+00:00"
+    },
+    {
+      "id": "284940615377f29c",
+      "title": "知乎热议：如何评价MiniMax M3.1Pro/M4/M78模型？",
+      "summary": "知乎社区围绕MiniMax近期发布的M3.1Pro、M4、M78三款模型展开讨论，涉及模型能力、版本定位与实测表现。用户关注其推理效率、多模态支持及与竞品的基准对比，反映市场对MiniMax模型迭代的高度关注。",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaGlYcllyU0V0alp3cDhZbFI5cTJ3MjMxa3hlSkdnNm5UNlphZ1VDQU1iTTRJOTEzRDdKMnU5RGFNQVdtUFFVQjJUWUJ6QUt4ZjIxNkFLaXIxV2UycF9ZQXJrV3hWcjZTWDRLMS1rZXJMWTEtbWgwRG5LWnk1VjJzX2xIbw?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "知乎",
+      "published_at": "2026-12-03T07:28:34+00:00"
+    },
+    {
+      "id": "1bcc6a8e21a797ee",
+      "title": "独家：MiniMax、月之暗面开始招聘具身智能人才",
+      "summary": "搜狐独家获悉，MiniMax与月之暗面已开启具身智能岗位招聘，重点考察真机部署与调试经验。两家公司此举意在将大模型能力拓展至机器人等物理交互场景，补齐从算法到硬件的落地链条。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGlQV01yajBIejVUa1NLTkV1OUdlbVBNcFNUQVJFR2FudTFld0RQTGpjRExDZTN6WlB2R1ZQWmZzWEQwcFJWS0p4Q3p0dEZHR2JjQVZ1d0tPV2tnSGlCQWM1V3VPamZFdjlwU1JLYWVqRmp0R0wydG5Gdll4MEZNUmlVdFZpQzIy?oc=5",
+      "companies": [
+        "MiniMax",
+        "月之暗面"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "Sohu",
+      "published_at": "2026-12-03T07:27:00+00:00"
+    },
+    {
+      "id": "24c192c6dcf4d1a9",
+      "title": "亚马逊推出首款开源模型，对标月之暗面、智谱",
+      "summary": "亚马逊发布其首款开源大模型，定位对标月之暗面与智谱的相关产品。此举标志亚马逊加入开源模型竞争，可能影响国内开源生态格局，并为开发者提供新的基座模型选择。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWXJuWlVTWlJ3bmZkLWpXaXh6NjlSOGFqNDVzYXJMNUFDZi1VVXFaWnM1eXhNUzhYQUh5Sm9GOVdrWDRQOWFwUEEtRm9RU256T0xHd3BQYkt2aHdGUVRVU1hZWmxzNTBNVGY5UEU4VENPQXZqenk4ZWFFeXRjVE1qdDdXSkRLNU5y?oc=5",
+      "companies": [
+        "月之暗面"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "Sohu",
+      "published_at": "2026-12-03T07:26:00+00:00"
+    },
+    {
+      "id": "c78dd20c936390a0",
+      "title": "知乎热议：如何评价MiniMax发布的M4模型？",
+      "summary": "知乎用户对MiniMax M4模型展开评价，讨论焦点包括模型在推理、多模态及长上下文等维度的实测表现，以及与同价位竞品的性价比对比。社区反馈整体关注其能否在端侧与云端场景中形成差异化优势。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvX1R6bG1DYkZEdkg3VXgzRHVBWDBHU3otblpOUlZHZ3NnR18zTkdpcXdWMUR0RTZ6SXdlOE5YSmpLWVpYeGFvR1hhbVRlWHk5VVBZcW8wM201OWtjbmcw?oc=5",
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "知乎",
+      "published_at": "2026-12-03T07:14:28+00:00"
+    },
+    {
+      "id": "e7ef0ee719449ae4",
+      "title": "谷歌允许用户关闭搜索AI训练但仍有限制",
+      "summary": "谷歌推出新设置，允许用户关闭其搜索数据用于AI模型训练，但该选项仍附带限制条件，并非完全退出。此举回应隐私监管压力，同时保留部分数据用于改进搜索与AI功能，平衡用户体验与模型迭代需求。",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TMFVjSFlFc0JKR0ZyZXF1OUFyWF84S2ZySjI5SlBoWVl5UFdyaHlFVjEwT1ZNSmVLbTl0Mm5GQkpnMHctT0tTaTgxc25nTFBTRVZWNkQtMVV3RWU5SGc?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "至顶网",
+      "published_at": "2026-12-03T07:07:48+00:00"
+    },
+    {
+      "id": "a3214f307b551f70",
+      "title": "MiniMax、月之暗面、DeepSeek集体招聘具身方向人才",
+      "summary": "搜狐报道，MiniMax、月之暗面与DeepSeek三家大模型公司正集体招聘具身智能方向人才，岗位普遍要求真机经验。这反映头部AI公司正加速从语言模型向具身智能与机器人赛道延伸，争夺软硬结合落地先机。",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR2ZNaHpFbk5nMzFTY2hHZ2gzd1ZYRS1TbFZsVEtsSVE5OWNGUUdhQ1dUZmlnMGktMXRZeFJ6cVhSQzRBWlgtRl95MnFqODV5TFFjdDRGby1EUkxJUWdQSDVsTER5eEpjbEFqVFFNQTdpQzdpVW9xS3FEVG4zX3gtR0l4NE4zZ2NrU2VvTA?oc=5",
+      "companies": [
+        "MiniMax",
+        "月之暗面",
+        "DeepSeek"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "Sohu",
+      "published_at": "2026-12-03T07:01:00+00:00"
+    },
+    {
+      "id": "d3d230dfc98f4965",
+      "title": "字节跳动奖学金名单公布：全球24人获奖，首次有本科生入选",
+      "summary": "字节跳动公布新一届奖学金名单，全球共24人获奖，首次出现本科生入选者。该奖学金面向AI与计算机领域优秀学生，反映字节持续加码顶尖技术人才储备，强化其在AI研究与工程落地方面的人才梯队。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2toUUdGbnVhdTNXNUY3V2tpQWVlUG5jck5yT0N3bWpwZ1VUUThISkM3Zzk2TG14RnFVMmU1LTU3Nzd4WHJBV0M4dzlOdXFVOENyeTlnX0luOGdWdkowa25tWHg4MTJjTHRGTlV4VGp5LXpPUnR1WEl0Y1NrU1R0VkhndGFiSmd2?oc=5",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "Sohu",
+      "published_at": "2026-12-03T06:36:26+00:00"
+    },
+    {
+      "id": "98e1075ba0985242",
+      "title": "亚马逊云上线Claude托管智能体服务，支持自主编码等复杂任务",
+      "summary": "亚马逊云科技正式上线Claude托管智能体服务，支持自主编码等复杂任务。该服务基于Anthropic的Claude模型，允许企业通过托管方式部署智能体，降低开发门槛。此举标志着云厂商与AI模型公司的合作深化，为开发者提供更便捷的AI应用构建途径。",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HSEhYZzdyVUxmbngxdmFYNExRZ3o5WHBXNE5MQkN0RUJoZlk5ZHRpRGV3QUV4bFNqbjY4dzZWY1VXWnhSTHlrMi1PV3NnSzRUd1ZsNGpab3dBeE1KTmNITXRNMEVWbGRfWnFmQVhyZW5qM285ZS1xRQ?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "新浪财经",
+      "published_at": "2026-12-03T06:33:18+00:00"
+    },
+    {
+      "id": "e8e487e85a4ca6c3",
+      "title": "马斯克预言：未来AI看人类就像现在人类看黑猩猩",
+      "summary": "马斯克在公开场合预言，未来AI看待人类将如同现在人类看待黑猩猩，强调AI智能可能远超人类。此言论与其旗下xAI的Grok模型发展相关，引发对AI安全与伦理的讨论。马斯克一直呼吁对AI进行监管，此次表态再次凸显其对AI风险的关注。",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJbHY0LUlnS3NNcmdYUHY0bDltbG5pRkhnc053cmJFU1FReC1qcGEtQW9VUVZzOXBCMnRibHExNEVRZEVfeTRGWThFWktMdHFub1FXVWl0REJmalk?oc=5",
+      "companies": [
+        "Grok"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "汽车之家",
+      "published_at": "2026-12-03T06:18:35+00:00"
+    },
+    {
+      "id": "74541f3a6ce54283",
+      "title": "阿里云解锁研发新范式：一人驾驭AI团队",
+      "summary": "阿里云推出AI研发新范式，允许单个开发者通过AI智能体团队完成复杂研发任务。该方案基于通义千问模型，实现需求分析、编码、测试等环节的自动化协作，显著提升开发效率。这体现了阿里云在AI编程领域的布局，旨在降低企业研发成本。",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3NoMklUdldpTXRhMGpCMmEtSlpVUk5BcGYwd2U1dDB3OERiQVdFNXRaTUJpcEg2TlZTM2tnRi1XcGRDbWdoOUxnLXB3QXBjX0tnaHVCME8zcF8zLTVDN0NoWXRUUXUxTVZnNnRtX0hXeEJ3RHBPc2x6MGJXWnN6bUJJYUdHUnprZnJ0TGxETQ?oc=5",
+      "companies": [
+        "阿里"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "手机新浪网",
+      "published_at": "2026-12-03T06:18:26+00:00"
+    },
+    {
+      "id": "fc7a567e5e42687b",
+      "title": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI呼吁迁移至NIST后量子密码标准",
+      "summary": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等科技巨头联合呼吁迁移到NIST后量子密码标准，以应对未来量子计算对现有加密体系的威胁。此举涉及AI与安全交叉领域，凸显头部AI公司对安全基础设施的前瞻布局。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzUnpNWndYLW9wT1JSeFdsWEdOdmR2eC1YNFBIUVRWaERwUlhQeVRhTkdUVXFQbkF2aFJSczRKbVdVTkYxV3JHakdmSV9UZ3JZb3RxTHZOZzZOS2lYTnNr?oc=5",
+      "companies": [
+        "Anthropic",
+        "谷歌",
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "知乎",
+      "published_at": "2026-12-03T05:07:02+00:00"
+    },
+    {
+      "id": "ab151e2ad8fbf00f",
+      "title": "豆包工作AI同事实测：入职需老板审批，上班是个「e人」",
+      "summary": "APPSO实测字节跳动豆包工作AI同事，该AI可承担编辑部任务，具备主动交互能力，被形容为「e人」。用户需老板审批才能添加AI同事，体验显示其能高效处理信息整理、内容生成等工作，反映AI智能体正融入日常办公场景。",
+      "url": "https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "深度洞察",
+      "source": "APPSO",
+      "published_at": "2026-12-03T04:41:31+00:00"
+    },
+    {
+      "id": "552a62020ee2bd0d",
+      "title": "前谷歌首席科学家创业公司融资80亿，Hinton、李飞飞押注",
+      "summary": "前谷歌首席科学家创立的AI公司获得80亿元融资，Hinton、李飞飞等知名学者参与投资。该公司专注于AI基础研究，此轮融资凸显资本对顶尖AI人才的追捧，也反映谷歌系创业者在AI领域的持续影响力。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82SHIzZk5MQlp1MVhLS240Si1CZ1IyeEJ6Q3hldEdPVjVOc0xYeGFwR05lUm4tcnJlODY5NnRVV3Vrd05OeF93MQ?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "智东西",
+      "published_at": "2026-12-03T04:36:12+00:00"
+    },
+    {
+      "id": "5387569535ce92f5",
+      "title": "阶跃星辰回购离职员工期权引发诉讼，已备近亿元回购款",
+      "summary": "阶跃星辰因回购离职员工期权引发诉讼，公司已准备近亿元回购款。此事涉及员工期权纠纷，反映AI创业公司在人才激励与退出机制上的挑战，可能影响公司声誉与团队稳定。",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCX1c3amtXTDYwNERMODV6aXU3YTFfVVZ6U281WHZ0OW1XVlJLdm1ZU1B0SXBwZ0FPZ0tnOXJjQ0o0VkI0THUxNmg0SWdiUlBuQnlqUHdNUmRzdGFDQ1laeWZGRXE?oc=5",
+      "companies": [
+        "阶跃星辰"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "财新",
+      "published_at": "2026-12-03T04:25:00+00:00"
+    },
+    {
+      "id": "994813136b57afa0",
+      "title": "专家警示：AI龙头明年迎现实检验，OpenAI万亿上市难度大",
+      "summary": "专家警示AI龙头明年将面临现实检验，OpenAI万亿市值上市难度很大。分析指出，尽管AI热度高涨，但商业化落地与盈利压力将考验OpenAI等公司，市场对AI泡沫的担忧加剧。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JWi0tUUNLRnlNN19ReXR1UkhXajZieWNaS3ZlYWVLYS05S3VTUElJdFN0YXhpRVVSX2NSVmRjYTBjcXBqNENieG5IbmVfVm93MlMyMTNMOV9Tdy1rbW4zeGtXOTVHQQ?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "东方财富网",
+      "published_at": "2026-12-03T03:51:09+00:00"
+    },
+    {
+      "id": "884f78fb5344cf2d",
+      "title": "张楠卸任剪映业务负责人，支颖接管剪映、CapCut、即梦等产品",
+      "summary": "字节跳动进行组织调整，张楠卸任剪映业务负责人，由支颖接管剪映、CapCut、即梦等产品。此次变动涉及字节旗下AI视频编辑与生成产品，可能影响其AI创作工具的战略方向。",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WbmxveUZCRGhfVmlrYVd3bVZTYlMzenVfamVlUW5NdmZ1RTlUZm5KN29CbDN1VzZ5WmhGbnQxa1VWOEFfXzJwcjZKNUJGZlhqRnFieA?oc=5",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "虎嗅",
+      "published_at": "2026-12-03T03:50:15+00:00"
+    },
+    {
+      "id": "9e7ea18ceccd29eb",
+      "title": "Claude证伪不变子空间问题，AI再破数学世纪难题",
+      "summary": "Anthropic的Claude模型在数学领域取得突破，成功证伪了悬而未决的“不变子空间问题”，这是继此前破解其他世纪难题后的又一成果。该进展展示了AI在高级数学推理上的潜力，可能推动理论数学研究范式的转变，但具体技术细节和论文尚未公开。",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qS25fSzgydzJLSFlfX1dhQ1J6UHJhbm5xQy02VFlaTGVXTWl4d2lhX0dyUEpURlBBVUNqS0RuM0ZoZXE2MVJwTm14RGpxay1q?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "创业邦",
+      "published_at": "2026-12-03T03:37:18+00:00"
+    },
+    {
+      "id": "9edb231b0df113bc",
+      "title": "OpenAI发布GPT-6.2模型",
+      "summary": "OpenAI正式推出GPT-6.2，具体参数和评测表现未在摘要中详述。作为GPT系列的新迭代，预计在推理能力、多模态理解和上下文窗口等方面有所提升，可能进一步巩固OpenAI在通用大模型领域的领先地位，并对API定价和开发者生态产生影响。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YbVdvMEVHbFpuMGtmYVhXbU1OY1E3ZjZkU25yT1d3MTN4SmpuMkgtRDJKdEppd3gtYXZveHZ2TkxDZmZWWHJnMQ?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "智源社区",
+      "published_at": "2026-12-03T03:30:00+00:00"
+    },
+    {
+      "id": "69c6fb794261ecbc",
+      "title": "谷歌发布Gemini 4 Live双语音模型，实时互动更自然",
+      "summary": "谷歌推出Gemini 4 Live和Gemini 4 Live Translate双语音模型，主打更快、更自然的实时语音交互。新模型显著降低了延迟，提升了对话流畅度，并支持实时翻译功能，有望增强谷歌在语音助手和跨语言沟通场景的竞争力。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZakdaTzJ2a1ozVEliaWlPMUNieHB4WGdubUFYMzktWkxlemo4S3A5cGxOSnNDQ1EyQ01WVksxT0VKaS1fdUFlNzZtWm9EUQ?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "超能网",
+      "published_at": "2026-12-03T03:18:27+00:00"
+    },
+    {
+      "id": "2e09508506a1e589",
+      "title": "谷歌Gemini 4 Live与Translate模型更快更智能",
+      "summary": "海外媒体报道谷歌发布Gemini 4 Live和Gemini 4 Live Translate模型，强调其在速度和智能上的提升。新模型优化了实时语音交互体验，翻译功能更加精准，进一步拓展了多模态AI的应用场景，与谷歌此前发布的语音模型形成迭代。",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmxWdVhCNmhHYzc3eFQ0blE0Y1lLc2NyLVVRRTdkYlotU0dOcU5SVHZ1c2REcmdrZjBNSzE1QW83LXFZZHdHZjA5N0lIRzVqRHRubzBFSzJkdFNKbm5heWszTF9ES1lwcU53NWJ1aHMwUkc5dndVSVd4aFVwUWlkR3M1cEUxZWFCSVUyUEdxdHpNaXlwbURsdjE2VmFnLXRjbEhLS3BhZE9YMlN3UzI3MjA3T3NnbWU2dklBQ0Nn?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T03:16:00+00:00"
+    },
+    {
+      "id": "61b7256b81d76c1a",
+      "title": "谷歌就误封开发者账号公开道歉，称与AI使用无关",
+      "summary": "谷歌因误封开发者账号事件公开道歉，澄清封禁与AI使用无关。此事引发开发者社区对平台治理透明度的关注，可能影响谷歌与开发者生态的关系，但具体误封原因和补偿措施未详细说明。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLRkgzRlV5RWo1Zl9NWjhvT2pZeGRnOTEyYkNpUkExUzRHZlRxeGRtb19Vb3NQMDlxdVlKSGlXbWU5SGRTNVhiWl9VYw?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "开源一手",
+      "published_at": "2026-12-03T03:10:42+00:00"
+    },
+    {
+      "id": "854bf31b7c3769c8",
+      "title": "谷歌Gemini 4 Live系列模型发布，实时语音延迟降至0.39秒",
+      "summary": "谷歌发布Gemini 4 Live系列模型，实时语音初始延迟大幅降至0.39秒，显著提升对话响应速度。该模型支持更自然的实时互动，可能应用于谷歌助手、翻译等产品，强化端侧AI体验，并与竞品在低延迟语音交互领域展开竞争。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBkbEJBNERwSkcwNmlkMVowNjU1Q2dVdUh3ZmRkWFJGcDNCQi1kbjlUUlJBQXo2UHIxNGx0Mlo3VVF3cDNaZ1B3YQ?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "品玩",
+      "published_at": "2026-12-03T02:44:19+00:00"
+    },
+    {
+      "id": "df6ee8d280d92b38",
+      "title": "马斯克谈AI风险：站在人类阵营，不能只剩机器意识",
+      "summary": "马斯克就AI安全问题表态，强调自己站在“人类阵营”，担忧未来若AI失控可能导致人类消失、仅剩机器意识。此番言论延续其对AI风险的长期警告，可能影响xAI（Grok）的模型安全策略和监管舆论走向。",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5VGNTTzlJY09leF85aC1SNl9WdnJuUnFzS0tFY3g4M1JpN1lhWDNrZHpuRk9YWlhibWZ4R0tYbnBManNVeDFxcFRUcVEzVG00Y1FIdHhuVDNIMDJaa2FTTg?oc=5",
+      "companies": [
+        "Grok"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "ThePaper.cn",
+      "published_at": "2026-12-03T02:38:32+00:00"
+    },
+    {
+      "id": "7dabbf044855c704",
+      "title": "OpenAI与SpaceX达成新协议后撤销对Cursor的切断",
+      "summary": "OpenAI在与SpaceX达成新协议后，决定不再切断对Cursor的访问。此前两家公司领导人关系紧张，但OpenAI最终改变决定，维持与Cursor的合作。此举可能影响AI编程工具生态和开发者关系，具体协议细节未披露。",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T02:10:36+00:00"
+    },
+    {
+      "id": "ba323c6f9e48a12e",
+      "title": "ChatGPT四周年，OpenAI却迎来最糟糕的一年",
+      "summary": "爱范儿回顾ChatGPT发布四周年，指出OpenAI正经历最糟糕的一年，可能面临竞争加剧、商业化压力、内部动荡等挑战。文章分析其从技术领先到遭遇围剿的转变，探讨大模型行业格局变化及OpenAI的未来走向。",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9vXzFrUE54Q3YzNGRmNktyaTVXVl94enp3M0JqYnRMN043Q2pRRXhIaFpSWm4xTXJpWEZXeVZ2UXNyMGs?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "爱范儿",
+      "published_at": "2026-12-03T01:46:47+00:00"
+    },
+    {
+      "id": "5e5d8dc99c1f0375",
+      "title": "腾讯、阿里、字节集体加码国产AI芯片",
+      "summary": "腾讯、阿里、字节等互联网巨头集体加码国产AI芯片，可能通过投资、采购或自研等方式布局算力基础设施。此举旨在降低对海外芯片的依赖，应对算力短缺和出口管制，推动国产AI芯片生态发展，并影响大模型训练成本与竞争格局。",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0ZQWDY4cFR6bXJ3VVdUWDBlOUVjOFA5Q0ZhQlg5UnFMWm1nT184VkpCTk1QWGpIeGlJaDdDZGhUZGQ3ZldMSy14aWRSWFo3bTFnR01BRTFXWUJ4aVlmN3dYY2hQOHdtOFJSTVI2VERGYWFvN1pYbU9ZLXNZOUdzY2MxbXFoT3FU?oc=5",
+      "companies": [
+        "腾讯",
+        "阿里",
+        "字节"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "Sohu",
+      "published_at": "2026-12-03T01:01:09+00:00"
+    },
+    {
+      "id": "daeae6a84b5e2b35",
+      "title": "字节发布豆包版Vision Pro，集成Seedance短剧",
+      "summary": "字节跳动推出搭载豆包AI的VR头显，被称“豆包版Vision Pro”，用户可佩戴观看Seedance生成的短剧。该产品整合了豆包大模型与视频生成能力，是字节在AI硬件与内容生态结合上的新尝试，直接对标苹果Vision Pro。",
+      "url": "https://www.ifanr.com/1697756?utm_source=rss&utm_medium=rss&utm_campaign",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "APPSO",
+      "published_at": "2026-12-03T01:00:50+00:00"
+    },
+    {
+      "id": "74c91f8160206e3e",
+      "title": "Anthropic员工脱粉回踩：不再相信公司能让世界更美好",
+      "summary": "36氪报道，一名Anthropic员工公开表示对公司使命失去信心，称不再相信Anthropic能让世界更美好。该言论反映内部对AI安全与商业化平衡的质疑，可能影响公司声誉与人才留存。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13MzdOWmxqNWJXcnJXSjM5d0V0eGpCTFA2cmVZQzd2a3U4LU56NVV1VWVPM3VOUjJ5bUVEUy05dFRyTFVnZklRSE5YQUl0UQ?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "公司组织变动"
+      ],
+      "content_type": "重要新闻",
+      "source": "36kr",
+      "published_at": "2026-12-03T00:50:09+00:00"
+    },
+    {
+      "id": "e60f2bb9e300f42f",
+      "title": "DeepSeek开源昇腾生产级推理代码；Meta拟租赁谷歌AI芯片",
+      "summary": "DeepSeek开源DeepInfer在华为昇腾平台的生产级推理代码，已承接V4.1 Flash大规模流量，首字响应中位数277毫秒，单路输出138 Token/秒。同时Meta接近与谷歌及黑石合资企业达成协议，租赁AI芯片。",
+      "url": "http://www.geekpark.net/news/374816",
+      "companies": [
+        "DeepSeek",
+        "Meta",
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "极客公园",
+      "published_at": "2026-12-03T00:49:32+00:00"
+    },
+    {
+      "id": "505233c97acbe643",
+      "title": "OpenAI与SpaceX达成协议，模型继续供Grok Build使用",
+      "summary": "OpenAI与SpaceX签署协议，允许其模型继续为Grok Build提供支持。此举确保Grok Build在模型层面的连续性，也显示OpenAI与马斯克旗下公司存在商业合作，尽管双方在AI领域竞争激烈。",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMDMyRllsWlhLb0JMeXJvVDkwZExxRklGNU1pRDRRUkNfejhnOVV1YlhETTRSbGExZHVCbWtnY0NuRlpuSndCWHZEdWR4UGZqV3o5RXd4aHJMT1U0MjNfMHQ4TkZOdkZYOVU4TmNldE9FZ2tOWjNreEVWZmtFc21OcVdWeGNkTHpGMnB0N2pGQU91dw?oc=5",
+      "companies": [
+        "OpenAI",
+        "Grok"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T00:44:02+00:00"
+    },
+    {
+      "id": "1a4e56c079b39f33",
+      "title": "谷歌计划用AI“根本性改变”搜索体验",
+      "summary": "据报道，谷歌计划利用AI对搜索进行根本性改造，可能涉及生成式摘要、交互式问答等。此举旨在应对AI搜索新秀的竞争，巩固其搜索霸主地位，但可能影响广告商业模式。",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92Ny0yWktkMll5LVd4dkZEdXljaVRPWlBuRWVpTGtPWXlMQlBvc3NyUTRNVG0tNVhRanl0ODlCNGYtU0hwbUdTVFpRWUJiV1RJaHE5LUdvdmRXLUw4UlpETGdYN3ZibGRQWFJzTXVNbw?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T00:05:52+00:00"
+    },
+    {
+      "id": "f9c16bf31afaa5fd",
+      "title": "人权投诉指向OpenAI碳排放，2030年或达中等国家水平",
+      "summary": "一份提交给联合国的人权投诉估计，OpenAI到2030年可能产生相当于中等国家水平的碳排放。投诉针对AI算力扩张的环境影响，可能引发监管与公众对AI可持续性的关注。",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "17fb02814a917aca",
+      "title": "谷歌Gemini成中国蒸馏热门目标，对手收紧后更甚",
+      "summary": "The Information报道，随着竞争对手收紧模型访问，谷歌Gemini成为中国AI公司蒸馏的热门目标。这反映中国厂商在模型能力上的追赶策略，也凸显谷歌模型在性能上的领先地位。",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjF1V2tweGRJa1pESjdZbmtlN1lzQmV3WXlITVBmVlAwWE0zT1E4VUNLVHpFc1E4b2NUQ3N1Vnk0aER3T21IZ1FteTdlQkFBNHhVcWFic3hBcjN6SjhoM2xDeUdVZDltNTdwb3RIRDZJUFRrYlZ5RTV0eFp0Zjh2a1VlOURFZU1RWHpUU0pDM0hEaWZYY3hLdmlfT2ViYXphbFZCM2ZQZ294SklxRHc?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "海外信源",
+      "published_at": "2026-12-03T00:00:00+00:00"
+    },
+    {
+      "id": "bcce5fe1fe9df8dd",
+      "title": "谷歌发布Gemini 4系列两款音频模型，0.39秒响应超OpenAI",
+      "summary": "谷歌推出Gemini 4系列两款音频模型，响应速度仅0.39秒，超越OpenAI同类产品。新模型在语音交互延迟上显著优化，有望提升实时对话体验，适用于语音助手、客服等场景。",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xLXJzaDZINnNPdWR4VFlFRlEtNy1sMjFkWC04My1KWms1YnlwbVZad3NkXy1hSi15SzF4eUduUjk1aVAtTWdYNEstbmhTZ01Bc0U2dVFCQXQ?oc=5",
+      "companies": [
+        "谷歌",
+        "OpenAI"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T23:26:00+00:00"
+    },
+    {
+      "id": "b3c55f17f7b58648",
+      "title": "Anthropic股价上涨6.3%创上市新高",
+      "summary": "Anthropic股价单日上涨6.3%，创上市以来新高。市场对该公司AI模型商业化前景持乐观态度，其Claude系列在企业市场表现稳健，推动估值持续攀升。",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Fc3otdzREVVdjdG1SZzlvTDNGWlNnVVliSEoxNm1SeHl5eDhLZm1hX0U1X2RQaV9SRUtuQzVjZVRVWVNKeWc?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "财联社",
+      "published_at": "2026-12-02T22:32:00+00:00"
+    },
+    {
+      "id": "4399986b2ffa1582",
+      "title": "Anthropic宣称用AI发现希尔伯特空间不变子空间问题反例",
+      "summary": "Anthropic宣称在近百年数学悬案“不变子空间问题”上取得突破，利用AI找到反例。若被验证，将是AI辅助数学的重大里程碑，但具体方法未公开，需学界进一步检验。",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnc3hrM0xDT2c3VF9ncnB2UHpwNElWSXluTDhWakhsTmhneUhDaGNNQ3NSN2RXNXNyV2EyN0ZfdE9Wd1ZZWTlUbDJxUmpuZVBVZll5aEZEbw?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T22:23:40+00:00"
+    },
+    {
+      "id": "f86f4549385db34b",
+      "title": "谷歌发布两款Gemini 4语音模型，实时翻译起播缩短至不到2秒",
+      "summary": "谷歌发布两款Gemini 4语音模型，重点优化实时翻译性能，起播延迟缩短至不到2秒，显著提升跨语言对话体验。该进展有望增强谷歌在语音AI和端侧翻译领域的竞争力。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ab0NicTBwMmxhd0k2bHQ5ZVpxOFVCelBzX0kyN3p1T0NHRTlPbXh3cFlKWjAzWDF5TUFkbkZzcUgyS0wyT01hUTBEQ0s?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T22:14:11+00:00"
+    },
+    {
+      "id": "959e6c241187b651",
+      "title": "OpenAI与Salesforce扩大合作，将Salesforce工作流引入ChatGPT和dots",
+      "summary": "OpenAI与Salesforce扩大合作，将Salesforce工作流集成到ChatGPT和dots中，使企业用户可直接在AI对话界面调用CRM数据与业务流程，深化AI在企业服务场景的落地。",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR2FaTHd2QkRXLVRNWTV6MGRXNjQyY0ZCU19oVXNaOERtMThDRVpGZzNvam9KVmRMclIxbm9XYmFYRW4zRUlCY01vMEFmRVJLeGdMdEtTNkFwY2hOaFV0eUd5NkdUOTNCeXp0TTFSaw?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T21:18:30+00:00"
+    },
+    {
+      "id": "d22cc4cf8c8e57ff",
+      "title": "谷歌DeepMind开源细胞反应预测模型CellGemma",
+      "summary": "谷歌DeepMind开源细胞反应预测模型CellGemma，旨在利用AI预测细胞对刺激的反应，推动生物医学研究。该模型延续Gemma开源系列，为科研社区提供可复用的基础工具。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82TmRCd2Q2b29rLVZXeWtJNDdUTHMzaXE1czV4ejltcWc0WWRvSU93WGExaUVHVV94NGM0T0JQcDBmTjk3ZzJMcHJ2RQ?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "开源一手",
+      "published_at": "2026-12-02T21:17:56+00:00"
+    },
+    {
+      "id": "a6ffbb350966e64f",
+      "title": "美国家长起诉谷歌要求从学校移除Gemini AI",
+      "summary": "美国家长起诉谷歌，要求将Gemini AI从学校中移除，理由可能涉及隐私或内容安全担忧。此案反映AI进校园面临的监管与伦理争议，或影响谷歌教育市场策略。",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXU0bnNDbE9xdXpGZU5IaTJpUXd6azg3TFRVM1VWMkZzV09OY1NicGZwRFlYd1A4dGlrN29tbDhldWxDcnJJcEptX1NYWkp2WmU0VERUOFk5emhJOV9Rbk5LYVc3Unp5V3YyM2ctellZT0dCbWJXQ3VwZHl4Tzh2MEFTMHpLOWNYU2lmSjc5Y09sMk1FM28wTUJrZFM0a0RGZEdqOEowVnZUd9IBrwFBVV95cUxOOTN1MHpkWUM3VVVTcEMzZ1RSLXJYTVliUFY3eHFac29WLTR0RlUyTWVGNnhabkJSSFJVYXJYRHZPdVdQV05KdmM4TS1XZ19uRE1Gck95M1ZSejBYUEd1SWJuMjdwcEZtbkIzeXpCNnpoeS1fYjhHTjVXczQ2bGhIYXhxVndaalNkeDk1d0JIVU1Cam1mcy0tYjdtYlFpN2w4QzJiM01kNHhJbFlqd0tR?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T21:15:05+00:00"
+    },
+    {
+      "id": "6abc5102e049fd41",
+      "title": "OpenAI将dots功能向更多ChatGPT用户开放",
+      "summary": "OpenAI宣布将dots功能推广至更多ChatGPT用户，dots可帮助用户管理任务、提醒日程等，提升个人助理体验。此举旨在增强ChatGPT的实用性与用户粘性。",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdk8yalU0YXlmc2trMmR6enhBWnBGeHJQRkJsbUlBNGp5N3BkdC15LWdXYWNpcVpGcmVObFEza1FvdVpSZUpnU24xV2V3SG5Dcm5JREYyTFpLSzBxc29Qb2NoVDFaTmY2TkJoNkxnUm9TSFhmZjRtTzhNYWhEMHQ3bE5n?oc=5",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T21:12:31+00:00"
+    },
+    {
+      "id": "676fa2e45a4f54ce",
+      "title": "OpenAI经济研究：企业对前沿推理模型需求持续增长",
+      "summary": "OpenAI经济研究显示，企业对前沿推理模型的使用量持续增长，且不同角色和任务对模型能力的需求存在差异。报告揭示AI在企业中的渗透趋势与使用模式。",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "海外信源",
+      "published_at": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "id": "6238cbd6407ed1ee",
+      "title": "Leave a Nest CIO用dots发现过期幻灯片",
+      "summary": "Leave a Nest CIO George Yoshida分享使用dots的案例：在研讨会前一天，dots发现其幻灯片已过期，并帮助处理Slack中的IT请求。展示dots在办公场景的实用价值。",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T20:00:00+00:00"
+    },
+    {
+      "id": "3d29770c9358e66e",
+      "title": "奔驰计划2027年集成Meta AI眼镜",
+      "summary": "梅赛德斯-奔驰计划于2027年将Meta AI眼镜集成到其车辆中，可能用于导航、车辆控制或增强驾驶体验。此举标志汽车与AI穿戴设备的跨界融合。",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuSzlBcXBkVldMUGZ6QkNZUHYxVm1qcGJWZkFNTm43c1FZUm83WGVUR2tjZUNIeE9UVzZsbGRsRkdYdk1ZWmZmdDZzeno0ZE92WWtOcE9qaFQzTWZmT0Y5Z21laTUtUXJUdTFTb3RZemtHTThmLUhpN0lVdTE?oc=5",
+      "companies": [
+        "Meta"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T19:57:36+00:00"
+    },
+    {
+      "id": "647e2cdfdc082f8b",
+      "title": "AI公司每天花1300美元调用Claude却被Anthropic突然封禁",
+      "summary": "一家AI公司每天花费1300美元调用Claude，却遭Anthropic突然封禁，申诉一周无人回应。事件引发对AI平台封禁政策透明度和客户服务质量的质疑。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiclBoV09DYlJTdlZhcUpNOS1YQXVCS2U5VXc2eW5tZzhQeDdUVDNLMWdGN0NvQVRJWkZack9JOHZsMjZITmQxYU1oSnpUQQ?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "36kr",
+      "published_at": "2026-12-02T19:33:00+00:00"
+    },
+    {
+      "id": "38b24acb10bc3450",
+      "title": "Anthropic 给出希尔伯特空间不变子空间问题反例并完成 Lean 4 形式化证明",
+      "summary": "Anthropic 在数学领域取得突破，针对希尔伯特空间不变子空间问题给出反例，并使用 Lean 4 完成形式化证明。该成果展示了 AI 在高级数学推理与形式化验证方面的能力，可能推动 AI for Math 研究进展。",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tc1ZRMjA2UzY3cTdlbHNHc0laTzNkaDh3MWpCX2hSRFpYTVRHVzdoNmFzVk5vclBPbnh6eE1tWGF6bGxMUmYyZnBSbE5HT2FaMF9zQXZXdlRfdFNKZlZJ?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "深度洞察",
+      "source": "知乎",
+      "published_at": "2026-12-02T19:26:58+00:00"
+    },
+    {
+      "id": "ae858aba5b9b1923",
+      "title": "谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate，速度大幅提升",
+      "summary": "谷歌推出 Gemini 4 Live 和 Gemini 4 Live Translate 语音模型，主打速度大幅提升。Live 系列或强化实时语音交互与翻译能力，可能集成至 Pixel 手机及安卓系统，提升端侧 AI 体验。",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmhlbHY3QjNzbjRaSkNPR21JV21IbXVFSzJwYklBZzRQU0VvWVpzUEY4VnhjT2N1dTctWnJsS0U5QUpCdmN5Wm1kUWYxQTRaNGJ6ZkFyVzlyUnRENU9KYkZuM01uTDNBak53TzdscE5YX29WUVdSUURfZEZPakZId3hLdnZwTTVBZTBOM0V0cHc4cDNSYjJGZE9mQ2QxS3cyTFNKYkN2YVJyMGh4Unp5V2puYUJXUENn?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T19:21:36+00:00"
+    },
+    {
+      "id": "45ace7b81217bc55",
+      "title": "Meta 接近与谷歌-Blackstone 合资企业达成 AI 芯片租赁协议",
+      "summary": "Meta 正接近与谷歌和 Blackstone 的合资企业达成协议，租赁 AI 芯片。此举反映 Meta 在算力基础设施上的扩张需求，可能通过外部合作缓解自研芯片压力，影响 AI 模型训练与推理成本。",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLVFFZkVMaE16Nm5KdVpuS0IxbHdXaDl5NGZfYkdyajlDbXJzX0dMdjltMGs3Mk4zM3JRUEFaMDYxSXY5ZWNEdWhEWGJ2OWVUdzlKU1hzYkdoR011MGhiT2Rjd05vX0U1MkIzdFljczdKNzgxcm9uQmVlSEx1SGx4dkFjdVp6LUhTdm1iTFE0RTJjUGJkOEdZV0R4U0hoR2RFYVZ3VjdBY0ZlUU5NOWdpa0dWbzU0Zw?oc=5",
+      "companies": [
+        "Meta",
+        "谷歌"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T19:06:33+00:00"
+    },
+    {
+      "id": "dc505e3351e35f5e",
+      "title": "Replit 总裁宣布全员默认换用谷歌 Gemini 4 Neon，两周试用赢得信任",
+      "summary": "Replit 总裁宣布全公司默认使用谷歌 Gemini 4 Neon，称两周试用赢得一致信任。这显示 Gemini 4 Neon 在编程辅助场景获企业客户认可，可能推动更多开发者工具集成该模型。",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9STHZpRlJGLXBsdVB0MjJBQVNuSDZBdHY4dDJUcUprdy1fR3Vnc2lpejRpUjZfSExfV0RHYUhJUnp0dlV1WXRMUg?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "商业新闻",
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "智源社区",
+      "published_at": "2026-12-02T19:04:00+00:00"
+    },
+    {
+      "id": "424c69f2908fa350",
+      "title": "谷歌发布 Gemini 4 Live 系列语音模型",
+      "summary": "谷歌正式发布 Gemini 4 Live 系列语音模型，主打实时语音交互能力。该系列可能集成至谷歌助手、Pixel 设备及安卓系统，提升端侧语音 AI 体验，与苹果、三星等语音助手竞争。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBaUXREdzhBTlVqd0hqM3RmMEdSOWEzSWJITG1BY0NTa2hUTWdFbV9nTmRwNFNBMFBJXy1VaTVLakpBLXF6TVBEeHJkU3U?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "凤凰网科技",
+      "published_at": "2026-12-02T18:37:10+00:00"
+    },
+    {
+      "id": "5b41b7c286b54456",
+      "title": "Anthropic、OpenAI 等八大科技巨头联合声明：HTTPS、SSH 加密方法恐被破解",
+      "summary": "Anthropic、OpenAI 等八大科技巨头罕见联合声明，警告 HTTPS、SSH 背后加密方法可能被破解。声明或涉及后量子加密迁移紧迫性，反映 AI 公司对基础安全设施的关注，可能推动行业标准更新。",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QRWd5Z2U1VFlTdC1pSUQzWnBnTnNHUFJkNzg3N2Y1alZtdllmSjVnMVpGV0pPcms2SWo2SGFMMXVFS1pOcldpOXpuNEJkZw?oc=5",
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "36kr",
+      "published_at": "2026-12-02T18:22:00+00:00"
+    },
+    {
+      "id": "5bd50fa03fd5291c",
+      "title": "字节跳动硬件业务困境解析：为何放不下硬件赛道布局",
+      "summary": "36氪分析字节跳动硬件业务困境，探讨其为何持续布局硬件赛道。文章可能涉及字节在 AI 硬件、手机、VR 等领域的尝试与挑战，反映互联网巨头在端侧 AI 入口争夺中的战略焦虑。",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwZF9EWDM0S3BpWlB0NGxzSjZjR1IwaVppS3JBRExOSFVDUHlYYU81X2k2WUw2RkxVaTB0QkJfQ05TN0FoUXNDR2F5akNhNHZlUjc0?oc=5",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "36kr",
+      "published_at": "2026-12-02T18:18:00+00:00"
+    },
+    {
+      "id": "3bc07cf88357d0f3",
+      "title": "Anthropic 研究：2000 名 Claude 用户福祉与 AI 使用关系",
+      "summary": "Anthropic 发布针对 2000 名 Claude 用户的福祉研究，探讨 AI 使用对用户心理健康的影响。研究可能揭示长期使用 AI 助手的情感依赖、积极与消极效应，为 AI 产品伦理设计提供数据参考。",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "海外信源",
+      "published_at": "2026-12-02T18:09:54+00:00"
+    },
+    {
+      "id": "ccfce9871e55b5c0",
+      "title": "盲人退伍军人呼吁国会扩大 Meta AI 眼镜可及性",
+      "summary": "一位盲人海湾战争退伍军人呼吁美国国会扩大 Meta AI 眼镜的可及性，强调该设备对残障人士的辅助价值。事件凸显 AI 眼镜在无障碍场景的潜力，可能推动政策支持与市场普及。",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43amwzTGJET0x6ZF9ELUZyRlJxdGxBNTJjUTZaa0FNX1BrYUM3X0xOOVY2cnQ5RFJLUFNIV3V6TlpfamNJdjltd19sWVNCM3ZUUlRvZndNQVQzWUF0cjFLWl9JN1o2UE8yaXdRbG5jTGNmX2s?oc=5",
+      "companies": [
+        "Meta"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-02T17:31:51+00:00"
+    },
+    {
+      "id": "ba4b9ccfea133f9b",
+      "title": "谷歌 Gemini 新功能曝光：支持离线使用、自主构建技能及聊天气泡回复",
+      "summary": "谷歌 Gemini 曝光新功能，包括离线使用、自主构建技能和聊天气泡回复。离线能力可提升端侧 AI 可用性，技能构建或增强个性化，聊天气泡则优化交互体验，预计将集成至安卓系统。",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WY2xndUk0V0VHN1ZmeGJkV1AyczZJb0N5YXNTWExqa1ZKUjZPdFZfVkJRaTd3NnVsS184RFpLX0M4RmV6aTUtLTl5S1RTeDhwMnNlMUZXeUNOLU9ZdHNBYg?oc=5",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "cnBeta",
+      "published_at": "2026-12-02T16:24:00+00:00"
+    }
+  ]
 }
