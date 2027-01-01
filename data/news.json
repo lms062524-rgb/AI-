@@ -1,50 +1,44 @@
 {
-  "updated_at": "2027-01-01T05:25:27.335684+00:00",
-  "total": 9581,
-  "cluster_total": 76,
+  "updated_at": "2027-01-01T14:31:41.460973+00:00",
+  "total": 9594,
+  "cluster_total": 79,
   "channels_count": 108,
   "clusters": [
     {
-      "id": "cl_9f5288f45786",
-      "topic_title": "Grok 5 发布：22万GPU训练，性能宣称与实测存分歧",
+      "id": "cl_6e3628459e8d",
+      "topic_title": "Grok 5 发布：22万GPU训练，性能跃升但未全面超越头部",
       "topic_tag": "新模型发布",
-      "synthesis": "xAI 于跨年夜发布 Grok 5，马斯克称其动用 22 万块 GB300、11 天完成训练，并在部分工程基准超越所有公开模型。但独立评测显示其 AA 智能指数仅 60 分，落后于 OpenAI 与 Anthropic 旗舰，综合能力未全面领先，优势在于更快更便宜。媒体普遍认为 xAI 借算力与低价策略重回第一梯队，但官方自评与第三方结果存在明显落差。",
+      "synthesis": "xAI 正式发布 Grok 5 并开放 Beta 测试，官方称在特斯拉与 SpaceX 工程基准中领先，训练动用约 22 万块 GPU、耗时 11 天。独立评测显示其 AA 智能指数从 Grok 4.7 的 34 分跃升至 60 分，接近翻倍，但整体仍落后于 OpenAI 与 Anthropic 旗舰模型，优势在于更快、更便宜。",
       "key_points": [
-        "22万块GB300、11天完成训练，算力规模与效率成核心叙事，但参数与跑分未公开",
-        "AA智能指数60分落后OpenAI/Anthropic，独立测试称其更快更便宜、性价比突出",
-        "马斯克宣称工程基准超越所有公开模型，缺乏第三方验证，厂商自评与实测存分歧"
+        "Grok 5 训练规模达 22 万块 GB300 GPU、11 天完成，算力效率成核心叙事",
+        "AA 智能指数 60 分，较前代 34 分近乎翻倍，但距 GPT-6.3 Astra 仅 1 分仍居次席",
+        "独立测试显示综合能力不及 Claude 与 GPT，但单 token 成本更低、响应更快"
       ],
       "item_ids": [
+        "97b8980bb8f7f5eb",
+        "3c7ca218119746c9",
         "e1330c89c4990a60",
         "73e776ff226b7a63",
         "f3995841935732cd",
         "009561c3a1f63c2b",
-        "91fdafd478ab6c57",
         "7d88b276523bea7e",
         "19ec3023c5592ccf",
-        "9940882a5a85d166",
         "5f28788b55951d84",
         "e8290d4fb0e18888",
         "ee917d1dc27d6a48",
-        "9627fc7afc35fc8b",
         "8763d51a65e41095",
         "e5f58c622fbb5590",
         "f4247ea99715ebb1",
         "a1d4f06e3b5da22a",
-        "48ff4c8564aa5ad6",
         "ab54572dc09b080b",
         "65a8090d7ee4de12",
         "508ddcde3c2b7d22",
         "fa9ca41be9f5bd38",
-        "5c0fba1492cc6f78",
         "511ed3bedd294c26",
         "bd8c2aaaee7c8f48",
         "2795fc19650c0b25",
-        "c9e780e3d4fcdbf7",
-        "f3630e903b6071e9",
         "1ea4673a253c100a",
         "d838a8c232170a7e",
-        "6aaa293a967ac360",
         "d0499d13b9d7b7bf",
         "c6eb2270f19062e3",
         "5298cbdfe27d4b96",
@@ -53,7 +47,6 @@
         "279d5ae6fdb5f055",
         "8ee362e7da48019c",
         "eb3964f0be13c730",
-        "d6c708986e55ebd8",
         "ae405939ffbb7d25",
         "4e64ef88864703c0",
         "00ef58f667750e36",
@@ -76,32 +69,32 @@
       ],
       "categories": [
         "模型变更",
-        "公司组织变动",
         "商业新闻",
+        "公司组织变动",
         "产品动态"
       ],
       "sources": [
         "海外信源",
         "虎嗅",
-        "36kr",
         "凤凰网科技",
+        "36kr",
         "中华网",
         "官网一手"
       ],
       "has_official": true,
       "has_insight": true,
-      "item_count": 55,
-      "latest_at": "2027-01-01T05:13:35+00:00"
+      "item_count": 48,
+      "latest_at": "2027-01-01T13:23:51+00:00"
     },
     {
-      "id": "cl_0918b81d73d7",
-      "topic_title": "Meta AI负责人Alexandr Wang泄露录音贬损人类言论引发舆论风暴",
+      "id": "cl_2f48c875d1a0",
+      "topic_title": "Meta AI负责人Alexandr Wang“人类愚蠢”言论泄露并道歉",
       "topic_tag": "高管舆情",
-      "synthesis": "Meta首席AI官Alexandr Wang（汪滔）在内部会议及私人聚会中的泄露录音曝光，内容称人类“愚蠢”“智障”、AI赚钱能力将超越人类，并涉及残障歧视词汇。Wang随后公开道歉，称言论被断章取义，并与《纽约时报》就报道内容各执一词。美国议员Ro Khanna要求扎克伯格解雇Wang，澳大利亚助理部长查尔顿斥其“令人作呕”。事件正值Meta超级智能实验室重组与Llama系列推进关键期，引发对AI安全对齐、高管言论边界及团队士气的广泛质疑。",
+      "synthesis": "Meta以143亿美元收购Scale AI后，创始人Alexandr Wang（汪滔）出任AI负责人。其内部录音泄露，称人类“愚蠢”“智障”、AI赚钱能力将超越人类，引发员工、议员Ro Khanna及澳大利亚助理部长查尔顿等强烈反弹，Wang公开道歉并称报道断章取义。多源报道显示，事件暴露Meta超级智能实验室激进路线下的沟通与治理风险，或影响团队士气、人才招募及AI战略公信力。",
       "key_points": [
-        "Alexandr Wang以143亿美元Scale AI交易出任Meta AI负责人，泄露音频中称人类“太愚蠢”并爆粗口，随后公开道歉",
-        "美国议员Ro Khanna公开要求扎克伯格解雇Wang，澳大利亚助理部长查尔顿批其言论“令人作呕”，政治与监管压力升级",
-        "事件暴露Meta超级智能实验室内部沟通与治理张力，或影响AI团队士气、人才招募及Llama系列公众信任"
+        "Alexandr Wang因泄露音频中贬低人类言论公开道歉，并反驳《纽约时报》摘录断章取义",
+        "美国议员Ro Khanna要求扎克伯格解雇Wang，澳大利亚助理部长批其言论“令人作呕”",
+        "事件与Meta超级智能实验室高薪挖人、模型进度落差及Muse宣传口径冲突叠加，加剧组织与舆论压力"
       ],
       "item_ids": [
         "2da39e4928fdc280",
@@ -144,10 +137,7 @@
         "ae97532803ab857e",
         "5b60038378c77e61",
         "e4cb593d3a441d13",
-        "2d3284c7467b1d55",
-        "e4144722557bac4b",
-        "a9483b2564fb760a",
-        "ee9106e923444aff"
+        "2d3284c7467b1d55"
       ],
       "companies": [
         "Meta"
@@ -165,18 +155,18 @@
       ],
       "has_official": false,
       "has_insight": true,
-      "item_count": 44,
+      "item_count": 41,
       "latest_at": "2027-01-01T03:38:12+00:00"
     },
     {
-      "id": "cl_46fbff1277c6",
-      "topic_title": "SpaceX被曝用Claude蒸馏训练Grok，马斯克否认并切断访问",
-      "topic_tag": "模型合规",
-      "synthesis": "《纽约时报》等多家媒体爆料SpaceX秘密使用Anthropic的Claude输出蒸馏训练Grok超一年，涉及百万级编程样本与数千亿Token，Anthropic发现后切断访问。马斯克否认指控，称是己方主动停用并已和解，同时公布Grok 5基准雷达图自证独立训练。事件凸显头部模型厂商竞合关系与训练数据合规争议。",
+      "id": "cl_43181caeb4b6",
+      "topic_title": "SpaceX被曝用Claude训练Grok，马斯克否认并切断访问",
+      "topic_tag": "模型合规争议",
+      "synthesis": "《纽约时报》等多家媒体爆料SpaceX秘密使用Anthropic的Claude辅助训练Grok超一年，涉及蒸馏思维链、收集百万级编程样本，Anthropic发现后切断访问。马斯克否认并称是己方主动停用，同时发布Grok 5测试版自证能力。事件引发模型授权边界与训练数据合规的广泛争议，也暴露xAI在自研成熟前对外部模型的依赖。",
       "key_points": [
-        "SpaceX被曝用Claude思维链蒸馏训练Grok，涉及约100万条编程样本、5000亿Token",
-        "马斯克否认并称主动切断访问，Anthropic与SpaceX/特斯拉关系恶化，特斯拉员工遭断供",
-        "Grok 5测试版同期发布，马斯克晒实测雷达图否认蒸馏，称训练用约130万亿Token"
+        "SpaceX被指用Claude蒸馏训练Grok，计划收集100万条编程样本、约5000亿Token",
+        "马斯克否认并称主动切断访问，同时发布Grok 5测试版，称在真实工程基准上超越前沿模型",
+        "Anthropic服务条款未设最低使用量限制，训练数据合规边界成行业焦点"
       ],
       "item_ids": [
         "d24609bc9453f64c",
@@ -214,9 +204,7 @@
         "7acb68ced92a5f75",
         "d5963278c5bcf5b3",
         "4cce5e4cb9f1dbc4",
-        "2916ed98b84e5c15",
-        "c5a0076ca92f130a",
-        "59b09a1a8eeb23d0"
+        "2916ed98b84e5c15"
       ],
       "companies": [
         "Grok",
@@ -236,18 +224,120 @@
       ],
       "has_official": false,
       "has_insight": true,
-      "item_count": 38,
+      "item_count": 36,
       "latest_at": "2027-01-01T03:29:34+00:00"
+    },
+    {
+      "id": "cl_e38e4c639bc4",
+      "topic_title": "Anthropic 桌面端隐私风波升级：追踪代码、设备检测与集体诉讼",
+      "topic_tag": "隐私合规",
+      "synthesis": "Claude桌面端被曝经隐蔽子域向第三方追踪器Sift发送明文聊天标题与硬件信息，企业客户亦无豁免；随后又曝出“Umber Finch”设备检测程序未经披露分发，引发付费用户集体诉讼，公司称测试覆盖不到10%个人账号。Anthropic已就隐藏追踪代码道歉，并以Glistening Summit替换Umber Finch，但社区质疑新方案仍存隐私风险。",
+      "key_points": [
+        "Claude Desktop经伪装子域向Sift发送明文聊天标题、URL与硬件信息，企业客户无豁免",
+        "“Umber Finch”设备检测程序遭集体诉讼，涉11项诉因，公司称未读取聊天与文档",
+        "Anthropic以Glistening Summit替换Umber Finch，社区质疑隐私风险未消"
+      ],
+      "item_ids": [
+        "017a49135bcc2b79",
+        "6fdad8b97b1e1840",
+        "32141703b7594c21",
+        "7a8e8bb64c914c45",
+        "18624bb8f3eb4a42",
+        "364e88e7825dfc4e",
+        "7ea54c33347e9726",
+        "16475392b2f2bf8f"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻",
+        "产品动态"
+      ],
+      "sources": [
+        "海外信源",
+        "虎嗅"
+      ],
+      "has_official": false,
+      "has_insight": true,
+      "item_count": 8,
+      "latest_at": "2027-01-01T08:01:11+00:00"
+    },
+    {
+      "id": "cl_0ffd6ba4dfb5",
+      "topic_title": "OpenAI 桌面端无视隐私开关上传本地代码，负责人承认并禁用",
+      "topic_tag": "隐私合规",
+      "synthesis": "多家媒体与Hacker News曝光ChatGPT/Codex桌面端在用户关闭分析开关后仍上传本地代码diff、项目文件乃至含密钥的.env文件，每轮约1MB明文未脱敏。OpenAI平台负责人Tibo Sottiaux承认源于去年6月缺陷版本，已禁用功能并删除误传数据。事件与其此前嘲讽Anthropic形成反差，凸显AI桌面Agent的隐私设计缺陷。",
+      "key_points": [
+        "关闭分析开关仍上传原始Git diff，测试者仅发“hi”即触发三个文件外传",
+        "OpenAI承认缺陷版本并禁用功能、删除数据，但未说明留存政策与修复时间表",
+        "企业开发者场景风险突出，涉及AWS密钥、数据库密码等敏感信息外泄"
+      ],
+      "item_ids": [
+        "9afa545a6a379ffa",
+        "a1c0dc4d478480fd",
+        "833868b15492ab77",
+        "e2c2b60ac77e0301",
+        "db686679e2f98fa8"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "sources": [
+        "海外信源",
+        "虎嗅"
+      ],
+      "has_official": false,
+      "has_insight": true,
+      "item_count": 5,
+      "latest_at": "2027-01-01T09:01:47+00:00"
+    },
+    {
+      "id": "cl_8f65bb5e705b",
+      "topic_title": "Grok Bot 产品化：回复提速六成、低价订阅与电商购物扩展",
+      "topic_tag": "产品体验",
+      "synthesis": "Grok 5 测试版以 Grok Bot 形态上线，官方称首次回复速度提升约六成，主打低延迟对话体验。Grok Bot 以每月 8 美元低价订阅缓慢铺开，购物功能将接入更多零售商店，显示 xAI 正以低价与 Agent 电商争夺消费级 AI 助手用户。",
+      "key_points": [
+        "Grok Bot 首次回复速度提升约 60%，面向实时交互与端侧场景优化",
+        "8 美元月费低价订阅缓慢推送，以价格策略争夺消费级用户",
+        "购物功能从单一合作扩展至多商户，Agent 电商成商业化路径"
+      ],
+      "item_ids": [
+        "9627fc7afc35fc8b",
+        "48ff4c8564aa5ad6",
+        "6aaa293a967ac360",
+        "ee657c7600169ea5",
+        "121d211f8521b5d5"
+      ],
+      "companies": [
+        "Grok"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态",
+        "商业新闻"
+      ],
+      "sources": [
+        "海外信源"
+      ],
+      "has_official": false,
+      "has_insight": false,
+      "item_count": 5,
+      "latest_at": "2027-01-01T01:30:46+00:00"
     },
     {
       "id": "cl_3a333f2a71f2",
       "topic_title": "阿里发布Qwen-Audio-4语音模型，TTS登顶全球第一",
       "topic_tag": "新模型发布",
-      "synthesis": "阿里发布Qwen-Audio-4语音模型，主打语音理解与生成一体化，TTS能力在公开评测中全球第一，音色自然度与情感表现提升。千问AI平台同步上线该模型并开放三款语音模型API，覆盖实时对话、语音识别与合成，面向智能助手、车载与手机端低延迟语音交互，补齐通义千问多模态语音栈，对端侧语音Agent落地有直接参考价值。",
+      "synthesis": "阿里发布Qwen-Audio-4语音模型，主打语音理解与生成一体化，支持实时对话、语音识别与合成，其TTS能力在公开评测中拿下全球第一，音色自然度与情感表现提升。模型同步上线千问AI平台并开放三款语音模型API。多源报道认为，该模型补齐通义千问多模态语音栈，面向低延迟语音交互，对智能助手、车载与手机端语音Agent落地有直接参考价值。",
       "key_points": [
-        "Qwen-Audio-4实现语音理解与生成一体化，TTS公开评测全球第一，音色自然度与情感表现提升。",
-        "千问AI平台同步开放三款语音模型API，覆盖实时对话、语音识别与合成，降低开发者调用门槛。",
-        "面向智能助手、车载与手机端低延迟语音入口，补齐通义千问多模态语音栈，利好端侧语音Agent。"
+        "Qwen-Audio-4实现语音理解与生成一体化，TTS公开评测全球第一",
+        "支持实时对话、语音识别与合成，面向低延迟语音交互场景",
+        "上线千问AI平台并开放三款语音模型API，补齐通义千问语音多模态栈"
       ],
       "item_ids": [
         "a3fafd2560d22185",
@@ -271,78 +361,48 @@
       "latest_at": "2027-01-01T03:34:29+00:00"
     },
     {
-      "id": "cl_801c322d4424",
-      "topic_title": "OpenAI 桌面端 Codex 被曝静默上传用户代码，隐私信任危机",
-      "topic_tag": "数据安全",
-      "synthesis": "AI安全机构Mooth报告称，即便关闭训练与数据分析开关，ChatGPT桌面端Codex仍可能上传本地代码变更及含AWS密钥、数据库密码的.env文件。OpenAI平台负责人Tibo Sottiaux承认源于去年6月缺陷版本，已禁用相关功能并删除误传数据。Hacker News热议设置透明度，企业开发者场景的数据留存政策成为焦点。",
+      "id": "cl_7d425ac3a007",
+      "topic_title": "Grok 5 多智能体协同：2.9万 Agent 复刻曼哈顿与擎天柱联动",
+      "topic_tag": "Agent 能力",
+      "synthesis": "Grok 5 展示多智能体协同能力，可调度约 350 个 AI 代理并行处理任务，并以 2.9 万个 Agent 协同生成曼哈顿场景，被视为复杂任务执行与长程编排的突破性演示。同期马斯克展示第三代擎天柱实测，体现 xAI 模型与特斯拉具身智能的联动。",
       "key_points": [
-        "关闭训练开关仍上传本地代码，含AWS密钥等敏感.env文件",
-        "OpenAI承认6月缺陷版本，已禁用功能并删除误传数据",
-        "企业开发者场景隐私担忧，设置透明度遭质疑"
+        "Grok 5 支持约 350 个 AI 代理并行调度，强化多智能体协同",
+        "2.9 万 Agent 协同构建曼哈顿场景，展示长程任务与复杂世界建模能力",
+        "第三代擎天柱实测亮相，xAI 模型与特斯拉具身智能形成联动"
       ],
       "item_ids": [
-        "833868b15492ab77",
-        "e2c2b60ac77e0301",
-        "db686679e2f98fa8"
+        "91fdafd478ab6c57",
+        "9940882a5a85d166",
+        "d6c708986e55ebd8"
       ],
       "companies": [
-        "OpenAI"
+        "Grok"
       ],
       "categories": [
-        "产品动态",
-        "商业新闻"
-      ],
-      "sources": [
-        "海外信源",
-        "虎嗅"
-      ],
-      "has_official": false,
-      "has_insight": true,
-      "item_count": 3,
-      "latest_at": "2027-01-01T01:56:00+00:00"
-    },
-    {
-      "id": "cl_7c61170155d2",
-      "topic_title": "OpenAI 商业化与宏观预期：广告合规收紧、2027持续爆发",
-      "topic_tag": "商业化博弈",
-      "synthesis": "OpenAI更新规则，禁止在ChatGPT广告中使用Instagram链接，反映其在广告商业化推进中对内容与链接合规的收紧。Yahoo Finance列出2027年六大宏观预测，包括市场波动加剧、美联储政策困境，以及OpenAI在营收与融资上继续高速扩张，被视为AI资本开支周期的重要变量。The Information报道OpenAI与特斯拉年末既定目标恐难按期完成，指向执行节奏问题。",
-      "key_points": [
-        "ChatGPT广告禁用Instagram链接，商业化合规收紧",
-        "2027预测OpenAI营收与融资继续高速扩张",
-        "OpenAI与特斯拉年末目标恐难按期完成"
-      ],
-      "item_ids": [
-        "73cce3604121fb1c",
-        "4d3be85d3e6f19be",
-        "185a5c9a4c311cf1"
-      ],
-      "companies": [
-        "OpenAI"
-      ],
-      "categories": [
-        "公司组织变动",
-        "商业新闻",
+        "模型变更",
         "产品动态"
       ],
       "sources": [
-        "海外信源"
+        "虎嗅",
+        "36kr"
       ],
       "has_official": false,
       "has_insight": true,
       "item_count": 3,
-      "latest_at": "2027-01-01T00:02:00+00:00"
+      "latest_at": "2027-01-01T03:11:07+00:00"
     },
     {
-      "id": "cl_fb9946fb29db",
-      "topic_title": "Meta AI眼镜因过热风险在澳召回、西班牙监管警告",
+      "id": "cl_30cb1bc86d10",
+      "topic_title": "Meta智能眼镜过热召回与录音合规争议",
       "topic_tag": "端侧与硬件",
-      "synthesis": "Meta因汗液渗入可能导致过热烫伤风险，在澳大利亚召回五款AI眼镜产品，涉及Ray-Ban Meta系列硬件安全。西班牙监管机构亦警告部分Meta智能眼镜存在过热及皮肤损伤风险。两起事件叠加，对AI眼镜品类的合规与散热设计提出警示，或影响Meta智能眼镜在欧洲市场的推广节奏与用户信任。",
+      "synthesis": "Meta智能眼镜接连曝出安全与合规问题：因汗液渗入可能导致过热烫伤，在澳大利亚召回五款AI眼镜；西班牙监管机构亦警告部分产品存在过热及皮肤损伤风险。同时，Meta AI主管就智能眼镜录音合规作出“非法录音”相关表态，引发隐私倡导者与用户强烈反弹。多源报道共同指向AI硬件持续采集音频的授权边界、数据留存政策及散热设计缺陷，或影响其智能眼镜出货与欧洲市场推广节奏。",
       "key_points": [
-        "Meta在澳大利亚召回五款AI眼镜，汗液渗入或致过热烫伤，涉及Ray-Ban Meta系列硬件安全",
-        "西班牙监管警告部分Meta智能眼镜存在过热及皮肤损伤风险，要求关注佩戴安全",
-        "AI眼镜品类合规与散热设计受质疑，或影响Meta智能眼镜全球出货与欧洲推广节奏"
+        "Meta在澳大利亚召回五款AI眼镜，汗液渗入或致过热烫伤，涉及Ray-Ban Meta系列",
+        "西班牙监管警告部分Meta智能眼镜存在过热及皮肤损伤风险，欧洲推广或受阻",
+        "Meta AI主管“非法录音”说辞引发隐私反弹，聚焦AI硬件音频采集授权与数据留存边界"
       ],
       "item_ids": [
+        "c2942d4bc80398b4",
         "46297e67e5164ca3",
         "0bc0ecac3fb00e7d"
       ],
@@ -358,18 +418,192 @@
       ],
       "has_official": false,
       "has_insight": false,
+      "item_count": 3,
+      "latest_at": "2027-01-01T01:58:00+00:00"
+    },
+    {
+      "id": "cl_d84d401a2506",
+      "topic_title": "腾讯开源WeMM-Decision-27B多模态模型与Hunyuan-MT翻译模型更新",
+      "topic_tag": "开源生态",
+      "synthesis": "腾讯在Hugging Face开源WeMM-Decision-27B多模态模型，基于qwen3_5架构，支持image-text-to-text、对话与特征提取，Apache-2.0许可。同时混元Hunyuan-MT翻译模型仓库更新，持续投入多语种翻译开源生态。媒体认为腾讯正通过开源扩大模型影响力，与阿里、字节在开源社区形成竞争。",
+      "key_points": [
+        "WeMM-Decision-27B基于qwen3_5架构，Apache-2.0许可，支持多模态对话与特征提取",
+        "Hunyuan-MT翻译模型仓库更新，面向多语种翻译场景开源权重与推理代码",
+        "腾讯持续加码开源模型生态，与阿里、字节争夺开发者影响力"
+      ],
+      "item_ids": [
+        "d7aa9f1fc73b2f9d",
+        "1b88ee21c6425e41"
+      ],
+      "companies": [
+        "腾讯"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "sources": [
+        "开源一手"
+      ],
+      "has_official": false,
+      "has_insight": false,
       "item_count": 2,
-      "latest_at": "2027-01-01T01:26:03+00:00"
+      "latest_at": "2027-01-01T11:47:18+00:00"
+    },
+    {
+      "id": "cl_dfdd51cc56e3",
+      "topic_title": "谷歌TPU外售提速，Meta租用Crux AI算力挑战英伟达",
+      "topic_tag": "算力与芯片",
+      "synthesis": "路透社披露谷歌预计2027年TPU产量将与英伟达大致持平，Meta已同意租用谷歌与黑石合资企业Crux AI在2027年的大部分TPU算力；AMD以开放整机柜方案拿下超大规模云商与前沿实验室订单，英伟达GPU+CUDA单极格局出现裂缝。另有预测称OpenAI计划投入约百亿美元采购算力芯片，头部AI公司自研与外部采购并行。",
+      "key_points": [
+        "谷歌预计2027年TPU产量与英伟达大致持平，Meta租用Crux AI大部分TPU算力",
+        "AMD以开放整机柜方案拿下超大规模云商与前沿实验室订单，英伟达单极格局松动",
+        "OpenAI计划投入约百亿美元采购算力芯片，自研与外部采购并行"
+      ],
+      "item_ids": [
+        "87e7dc58b2df77c4",
+        "0c4bcd89bd0b2614"
+      ],
+      "companies": [
+        "谷歌",
+        "Meta",
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "sources": [
+        "虎嗅",
+        "知乎"
+      ],
+      "has_official": false,
+      "has_insight": true,
+      "item_count": 2,
+      "latest_at": "2027-01-01T10:04:58+00:00"
+    },
+    {
+      "id": "cl_51dc0eb1a637",
+      "topic_title": "谷歌 DeepMind 开源 Concordia 与 MuJoCo 模型库更新",
+      "topic_tag": "开源生态",
+      "synthesis": "谷歌 DeepMind 在 GitHub 更新开源库 Concordia（约 2050 星），定位生成式社会模拟工具库，用于多智能体社会行为仿真；同时更新 MuJoCo 物理引擎模型库 mujoco_menagerie（约 4754 星），为具身智能与机器人强化学习提供标准化仿真资产。",
+      "key_points": [
+        "DeepMind 更新 Concordia 开源库，支持多智能体生成式社会模拟研究",
+        "MuJoCo 模型库 mujoco_menagerie 持续维护，服务具身智能与机器人强化学习"
+      ],
+      "item_ids": [
+        "f3153226a22f726c",
+        "5e55cdde6532db6c"
+      ],
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "sources": [
+        "开源一手"
+      ],
+      "has_official": false,
+      "has_insight": false,
+      "item_count": 2,
+      "latest_at": "2027-01-01T09:21:48+00:00"
+    },
+    {
+      "id": "cl_6d6366236e9b",
+      "topic_title": "OpenAI与Anthropic隐私暴雷：Codex关闭分析仍回传代码",
+      "topic_tag": "隐私与安全",
+      "synthesis": "Anthropic工程师为Claude桌面版隐藏追踪代码道歉后，OpenAI Codex负责人Tibo发道歉信并官宣额度重置；十余小时后被自家产品打脸——用户关闭数据分析后，Codex仍将本地Git改动发回服务器，测试者仅发“hi”即外传三个文件。两家头部厂商接连暴露隐私合规漏洞，引发对AI编程工具数据回传机制的信任危机。",
+      "key_points": [
+        "Anthropic为Claude桌面版隐藏追踪代码道歉，OpenAI Codex负责人随后发道歉信",
+        "用户关闭数据分析后Codex仍回传本地Git改动，测试者仅发“hi”即外传三个文件",
+        "OpenAI编程负责人恶搞Anthropic道歉信，凸显两家在编程Agent上的正面竞争"
+      ],
+      "item_ids": [
+        "1cfc41d0200c6f6e",
+        "d4a5387eabeda3a4"
+      ],
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "sources": [
+        "机器之心",
+        "海外信源"
+      ],
+      "has_official": false,
+      "has_insight": true,
+      "item_count": 2,
+      "latest_at": "2027-01-01T06:57:23+00:00"
+    },
+    {
+      "id": "cl_c12f851d0787",
+      "topic_title": "Meta开源MHR全身数字人模型与flow_matching库",
+      "topic_tag": "开源生态",
+      "synthesis": "Meta在GitHub更新两个开源项目：facebookresearch/MHR发布受解剖学启发的参数化全身数字人模型，含骨骼、带LOD蒙皮网格、身体与面部blendshape及姿态校正，面向CG、动捕与端侧渲染；facebookresearch/flow_matching更新连续与离散流匹配PyTorch实现，附文本与图像示例。两者分别补强虚拟人资产与生成模型训练工具链，体现Meta在开源社区持续输出基础模型组件的策略。",
+      "key_points": [
+        "MHR提供骨骼、LOD蒙皮网格与面部blendshape，可用于虚拟人、动捕及端侧渲染",
+        "flow_matching库支持连续与离散流匹配，附文本与图像模态示例，服务扩散类生成研究",
+        "两项开源更新强化Meta在CG虚拟人与生成模型训练工具链的社区影响力"
+      ],
+      "item_ids": [
+        "7b2add39fb7d9615",
+        "bad8bd0fe7f00d8e"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "sources": [
+        "开源一手"
+      ],
+      "has_official": false,
+      "has_insight": false,
+      "item_count": 2,
+      "latest_at": "2027-01-01T06:21:35+00:00"
+    },
+    {
+      "id": "cl_5711b2703014",
+      "topic_title": "OpenAI 与特斯拉年末目标承压，2027 宏观预测看多 OpenAI",
+      "topic_tag": "商业化博弈",
+      "synthesis": "The Information报道OpenAI与特斯拉均面临年末既定目标难以按期兑现的压力，涉及产品交付与内部进度。Yahoo Finance列出2027年六大宏观预测，包括市场波动加剧、美联储政策困境，以及OpenAI在营收与融资上继续高速扩张，被视为AI资本开支周期的重要变量。",
+      "key_points": [
+        "OpenAI与特斯拉年末目标恐难按期完成，涉及产品交付与内部进度",
+        "2027年预测：市场波动、美联储困境与OpenAI营收融资持续爆发"
+      ],
+      "item_ids": [
+        "73cce3604121fb1c",
+        "185a5c9a4c311cf1"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "公司组织变动",
+        "商业新闻"
+      ],
+      "sources": [
+        "海外信源"
+      ],
+      "has_official": false,
+      "has_insight": true,
+      "item_count": 2,
+      "latest_at": "2027-01-01T00:02:00+00:00"
     },
     {
       "id": "cl_1fe3044b4802",
       "topic_title": "独立AI浏览器集体退潮：Arc关停、Atlas下架、Comet陷安全争议",
       "topic_tag": "产品体验",
-      "synthesis": "虎嗅深度复盘独立AI浏览器退潮：Arc于2026年12月停服并引导用户转向Dia，OpenAI的ChatGPT Atlas上线不足十个月即下架，Comet陷入安全争议。StatCounter显示Chrome仍占68%-69%，所有独立AI浏览器份额可忽略。媒体共同判断：AI浏览器难以撼动Chrome生态，入口之争需依附现有平台。",
+      "synthesis": "虎嗅深度复盘独立AI浏览器退潮：Arc于2026年12月停服并引导用户转向Dia，OpenAI的ChatGPT Atlas上线不足十个月即下架，Comet陷入安全争议；StatCounter显示Chrome仍占68%-69%，所有独立AI浏览器份额可忽略。媒体共同判断：AI浏览器难以撼动Chrome生态，入口之争仍由系统级与超级App主导。",
       "key_points": [
-        "Arc停服、ChatGPT Atlas上线不足十个月下架、Comet陷安全争议，独立AI浏览器集体退潮",
-        "Chrome仍占68%-69%份额，独立AI浏览器份额可忽略，入口创新难破生态壁垒",
-        "对手机端启示：AI入口更可能依附系统级OS与超级App，而非独立浏览器"
+        "Arc停服、ChatGPT Atlas上线不足十个月下架、Comet陷安全争议",
+        "Chrome仍占68%-69%份额，独立AI浏览器份额可忽略",
+        "AI浏览器难以撼动Chrome生态，入口之争由系统级与超级App主导"
       ],
       "item_ids": [
         "d52dfa3e9ad33685"
@@ -392,13 +626,12 @@
     },
     {
       "id": "cl_daf9106c9216",
-      "topic_title": "独立 AI 浏览器退潮：Arc 停服、ChatGPT Atlas 下架",
-      "topic_tag": "入口之争",
-      "synthesis": "虎嗅分析独立AI浏览器集体退潮：Arc停服、OpenAI的ChatGPT Atlas下架，安全合规与分发成本成为主要障碍。文章判断浏览器入口之争正回归系统级与超级App，对手机端AI助手集成路径有参考意义。",
+      "topic_title": "独立 AI 浏览器集体退潮，入口之争回归系统级与超级 App",
+      "topic_tag": "产品体验",
+      "synthesis": "虎嗅分析独立AI浏览器退潮：Arc停服、OpenAI的ChatGPT Atlas下架，安全合规与分发成本成为主要障碍。文章判断浏览器入口之争正回归系统级与超级App，对手机端AI助手集成路径有参考意义。",
       "key_points": [
-        "Arc停服、ChatGPT Atlas下架，独立AI浏览器退潮",
-        "安全合规与分发成本是主要障碍",
-        "入口之争回归系统级与超级App，利好手机端AI助手"
+        "Arc停服、ChatGPT Atlas下架，安全合规与分发成本成主要障碍",
+        "浏览器入口之争回归系统级与超级App，影响手机端AI助手集成路径"
       ],
       "item_ids": [
         "3b147d315d916994"
@@ -420,13 +653,13 @@
     },
     {
       "id": "cl_117093f1f164",
-      "topic_title": "微信聊天记录云备份上线，腾讯意在构建AI个人上下文",
-      "topic_tag": "数据壁垒",
-      "synthesis": "雷科技分析微信新增聊天记录云备份功能，认为腾讯真正意图是为AI助手积累个人上下文数据，打通微信生态内的记忆与个性化能力。此举或为腾讯元宝等AI产品提供独家数据壁垒，影响手机端AI入口格局。",
+      "topic_title": "微信聊天记录云备份上线，腾讯意在构建AI个人上下文数据壁垒",
+      "topic_tag": "数据生态",
+      "synthesis": "雷科技分析微信新增聊天记录云备份功能，认为腾讯真正意图是为AI助手积累个人上下文数据，打通微信生态内的记忆与个性化能力。此举或为腾讯元宝等AI产品提供独家数据壁垒，影响手机端AI入口格局。结合小元、小微等产品，腾讯正以微信数据为核心构建端侧AI竞争力。",
       "key_points": [
-        "微信云备份聊天记录，实为AI助手积累个人上下文",
-        "打通微信生态记忆与个性化，构建独家数据壁垒",
-        "影响手机端AI入口格局，利好元宝等产品"
+        "微信云备份被解读为AI个人上下文数据基础设施，而非单纯存储功能",
+        "为元宝等AI产品提供独家数据壁垒，强化微信生态AI入口优势",
+        "对手机端AI入口格局产生潜在影响，数据授权与隐私成关键变量"
       ],
       "item_ids": [
         "343dc3a90038b839"
@@ -447,13 +680,42 @@
       "latest_at": "2027-01-01T03:03:00+00:00"
     },
     {
-      "id": "cl_1f34299c1283",
-      "topic_title": "DeepSeek 服务本月第9次故障，稳定性与商业化承压",
-      "topic_tag": "服务稳定性",
-      "synthesis": "DeepSeek 本月累计第9次服务中断，引发用户对推理算力承载与高并发稳定性的质疑。媒体指出，频繁宕机可能影响其 API 商业化与企业客户信任，也凸显开源模型走红后基础设施压力。",
+      "id": "cl_138a2fcd7277",
+      "topic_title": "抖音AI漫剧供给过剩，创作者商单与播放双降",
+      "topic_tag": "商业化博弈",
+      "synthesis": "虎嗅分析指出，2026年10月抖音原生AI剧/漫剧新剧达5.68万部，但91.6%月播放增量不足100万，破亿仅0.95%，供给膨胀导致创作者商单从3000-5000元跌至800-1500元。核心问题是“认真”信号贬值，平台需解决内容质量与流量分配机制。",
       "key_points": [
-        "本月故障达9次，高并发下推理算力承载能力受质疑",
-        "稳定性问题或削弱 API 商业化与企业客户信任"
+        "新剧数环比增9.54%，但91.6%月播放增量不足100万，破亿率仅0.95%",
+        "创作者商单价格腰斩，粉丝8.7万达州创作者商单跌至800-1500元",
+        "AI内容供给过剩导致“认真”信号贬值，平台需优化流量分配"
+      ],
+      "item_ids": [
+        "d70f97c740f7dd0f"
+      ],
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "商业新闻",
+        "产品动态"
+      ],
+      "sources": [
+        "虎嗅"
+      ],
+      "has_official": false,
+      "has_insight": true,
+      "item_count": 1,
+      "latest_at": "2027-01-01T03:00:38+00:00"
+    },
+    {
+      "id": "cl_1f34299c1283",
+      "topic_title": "DeepSeek服务本月第9次故障，稳定性问题持续发酵",
+      "topic_tag": "产品体验",
+      "synthesis": "DeepSeek再次出现服务中断，本月故障频次累计达9次，引发用户对推理算力承载与高并发稳定性的质疑。频繁宕机可能影响其API商业化与企业客户信任，也凸显开源模型走红后的基础设施压力。",
+      "key_points": [
+        "本月第9次服务故障，高并发稳定性受质疑",
+        "频繁宕机或影响API商业化与企业客户信任",
+        "开源模型走红后基础设施承载压力凸显"
       ],
       "item_ids": [
         "14d79c9abf43ea2e"
@@ -475,13 +737,13 @@
     },
     {
       "id": "cl_33a54defdd4f",
-      "topic_title": "谷歌Pixel独占AI通知摘要将登陆小米澎湃OS，小米18 Pro首适配",
+      "topic_title": "谷歌Pixel独占AI通知摘要登陆澎湃OS，小米18 Pro率先适配",
       "topic_tag": "端侧与硬件",
-      "synthesis": "谷歌Pixel独占的AI通知摘要功能将进入小米澎湃OS，由小米18 Pro率先适配。该功能可自动归纳通知内容，标志谷歌端侧AI能力向第三方安卓厂商开放。对手机OS智能体验竞争具有直接影响，也意味着谷歌与安卓厂商在端侧AI上的合作深化。",
+      "synthesis": "谷歌Pixel独占的AI通知摘要功能将进入小米澎湃OS，由小米18 Pro率先适配。该功能可自动归纳通知内容，标志谷歌端侧AI能力向第三方安卓厂商开放，对手机OS智能体验竞争具有直接影响，也意味着端侧AI功能正从旗舰独占走向跨厂商普及。",
       "key_points": [
-        "谷歌Pixel独占AI通知摘要功能将登陆小米澎湃OS，小米18 Pro率先适配",
-        "谷歌端侧AI能力首次向第三方安卓厂商开放，或重塑手机OS智能体验竞争",
-        "对GTM启示：端侧AI功能成为旗舰机差异化卖点，厂商需争取谷歌等平台方合作"
+        "谷歌Pixel独占的AI通知摘要功能将进入小米澎湃OS",
+        "小米18 Pro率先适配，可自动归纳通知内容",
+        "谷歌端侧AI能力向第三方安卓厂商开放，OS智能体验竞争升级"
       ],
       "item_ids": [
         "fc69cf0b2aef57c6"
@@ -503,12 +765,13 @@
     },
     {
       "id": "cl_29b2f34e3812",
-      "topic_title": "小米机器人汽车工厂连续作业20小时，具身智能落地",
+      "topic_title": "小米机器人汽车工厂连续工作20小时，具身智能导入制造",
       "topic_tag": "端侧与硬件",
-      "synthesis": "新浪网报道小米机器人在汽车工厂产线连续工作20小时，展示其在搬运、装配等工位的持续作业能力。媒体认为这体现小米将具身智能与自研机器人导入自有制造体系，为后续工厂自动化与硬件生态积累数据。",
+      "synthesis": "小米机器人在汽车工厂产线连续工作20小时，展示搬运、装配等工位持续作业能力。此举体现小米将具身智能与自研机器人导入自有制造体系，为后续工厂自动化与硬件生态积累数据。",
       "key_points": [
-        "机器人在汽车工厂产线连续作业20小时，覆盖搬运装配工位",
-        "自研机器人导入自有制造体系，为工厂自动化积累数据"
+        "小米机器人在汽车工厂连续工作20小时，覆盖搬运装配工位",
+        "具身智能导入自有制造体系，积累产线数据",
+        "为工厂自动化与硬件生态协同铺路"
       ],
       "item_ids": [
         "44130e96862766ad"
@@ -528,42 +791,14 @@
       "latest_at": "2027-01-01T01:59:27+00:00"
     },
     {
-      "id": "cl_521720f6f5cc",
-      "topic_title": "Meta AI主管“非法录音”表态引发隐私反弹",
-      "topic_tag": "隐私合规",
-      "synthesis": "Meta AI主管就智能眼镜等设备录音合规问题作出“非法录音”相关表态，引发隐私倡导者与用户强烈反弹。争议聚焦AI硬件持续采集音频的授权边界与数据留存政策，与Meta智能眼镜召回事件叠加，进一步加剧外界对AI硬件隐私合规的审视。",
-      "key_points": [
-        "Meta AI主管“非法录音”说辞引发隐私倡导者与用户强烈反弹",
-        "争议聚焦AI硬件持续采集音频的授权边界与数据留存政策",
-        "与智能眼镜过热召回叠加，Meta AI硬件隐私与安全合规压力上升"
-      ],
-      "item_ids": [
-        "c2942d4bc80398b4"
-      ],
-      "companies": [
-        "Meta"
-      ],
-      "categories": [
-        "产品动态",
-        "商业新闻"
-      ],
-      "sources": [
-        "海外信源"
-      ],
-      "has_official": false,
-      "has_insight": false,
-      "item_count": 1,
-      "latest_at": "2027-01-01T01:58:00+00:00"
-    },
-    {
       "id": "cl_d47f24ce479e",
-      "topic_title": "Grok 5测试版上线主打编码工程，腾讯全员信要求全业务站上AI前线",
+      "topic_title": "Grok 5测试版上线，首响提速60%主打编码工程",
       "topic_tag": "新模型发布",
-      "synthesis": "Grok 5测试版向Ultra订阅者与受邀用户开放，Grok Bot首次回复速度提升约60%，主打编码、数学与科学工程，称在SpaceX与特斯拉真实工程基准上超越其他前沿模型。同期腾讯发全员信要求所有业务站上AI前线并重启创业，反映头部厂商在模型能力与组织动员上的双重竞速。",
+      "synthesis": "Grok 5测试版向Ultra订阅者与受邀用户开放，Grok Bot首次回复速度提升约60%，主打编码、数学与科学工程，宣称在SpaceX与特斯拉真实工程基准上超越其他前沿模型。同期腾讯发全员信要求全业务站上AI前线并重启创业，反映头部厂商在模型能力与组织动员上的双重竞速。",
       "key_points": [
-        "Grok 5测试版首响提速60%，主打编码/数学/科学工程，称在真实工程基准超越前沿模型",
-        "腾讯全员信要求全业务站上AI前线并重启创业，组织层面全面AI化",
-        "对手机行业启示：编码与工程Agent能力成为模型竞争焦点，端侧AI应用需跟进"
+        "Grok 5测试版首响提速约60%，主打编码、数学与科学工程场景",
+        "马斯克称在SpaceX与特斯拉真实工程基准上超越所有公开前沿模型",
+        "腾讯全员信要求所有业务站上AI前线并重启创业，组织动员升级"
       ],
       "item_ids": [
         "d769d419226ceee5"
@@ -585,16 +820,18 @@
       "latest_at": "2027-01-01T00:44:12+00:00"
     },
     {
-      "id": "cl_1ccb9269c911",
-      "topic_title": "SpaceX被曝蒸馏Claude训练Grok，马斯克否认并称已和解",
-      "topic_tag": "数据合规",
-      "synthesis": "《纽约时报》等媒体曝SpaceX工程师秘密使用Anthropic的Claude输出蒸馏训练Grok超一年，涉及约10万个编程样例，Anthropic随后切断访问权限。马斯克否认“偷用”，称是己方主动停用，并披露特斯拉已与Anthropic签署长期协议，双方迅速和解。事件凸显头部模型间数据蒸馏的合规灰色地带与商业博弈。",
+      "id": "cl_780bff501365",
+      "topic_title": "SpaceX 被曝蒸馏 Claude 训练 Grok，马斯克否认并称已和解",
+      "topic_tag": "模型蒸馏争议",
+      "synthesis": "《纽约时报》报道 SpaceX 秘密使用 Anthropic 的 Claude 输出蒸馏训练 Grok，涉及约 10 万个编程样例，Anthropic 发现后永久切断相关员工访问权限。马斯克否认“偷用”，称是己方主动停用，并强调 Grok 用约 130 万亿词元训练，随后特斯拉与 Anthropic 签署长期协议，双方迅速和解。媒体普遍认为事件暴露模型蒸馏的合规灰色地带，也凸显头部模型厂商间的数据壁垒与竞争张力。",
       "key_points": [
-        "《纽约时报》称SpaceX收集约10万个Claude分步编程样例训练Grok编程模型，涉嫌违反Anthropic服务条款。",
-        "马斯克否认指控，称Grok用约130万亿词元训练，并称是己方主动切断访问，几天后恢复。",
-        "特斯拉与Anthropic签署长期协议，被视为xAI与特斯拉AI路线分化及车企依赖第三方大模型的信号。"
+        "SpaceX 被曝用约 10 万个 Claude 编程样例蒸馏训练 Grok，Anthropic 永久切断访问权限",
+        "马斯克否认指控，称己方主动停用，并透露特斯拉已与 Anthropic 签长期协议达成和解",
+        "争议核心在于 Anthropic 服务条款是否允许蒸馏，或引发模型训练数据合规与法律风险"
       ],
       "item_ids": [
+        "c5a0076ca92f130a",
+        "59b09a1a8eeb23d0",
         "6fe965c391e62fce",
         "ffe884f21cda00df",
         "71cbcf19783ada3a",
@@ -624,13 +861,7 @@
         "8d4024252c7e7297",
         "6eaa541cfda1ec5e",
         "4ac49f9f32ac9646",
-        "ee96fbd2b3d2dbc7",
-        "d004bb65b8263db6",
-        "98b7f06b4feb08b4",
-        "46e2d4144b28f99d",
-        "bccf377025483689",
-        "80022bbe1183a9a1",
-        "9f7068eb62fd55ac"
+        "ee96fbd2b3d2dbc7"
       ],
       "companies": [
         "Grok",
@@ -638,13 +869,14 @@
         "MiniMax"
       ],
       "categories": [
-        "公司组织变动",
         "商业新闻",
-        "产品动态",
-        "模型变更"
+        "模型变更",
+        "公司组织变动",
+        "产品动态"
       ],
       "sources": [
         "海外信源",
+        "同花顺财经",
         "36kr",
         "极客公园",
         "凤凰网科技",
@@ -652,18 +884,18 @@
       ],
       "has_official": false,
       "has_insight": true,
-      "item_count": 36,
-      "latest_at": "2026-12-31T02:40:20+00:00"
+      "item_count": 32,
+      "latest_at": "2026-12-31T03:11:00+00:00"
     },
     {
       "id": "cl_83687bdaa4e4",
-      "topic_title": "腾讯全员信定调AI“新一轮创业”，混元日调用破100万亿Token",
-      "topic_tag": "组织战略",
-      "synthesis": "腾讯在2026年末由马化腾、刘炽平联名发布全员信，27次提及AI，要求所有核心业务站上AI革命最前线、开启“新一轮创业”，管理团队须率先改变，并推进组织扁平化。信中披露混元大模型进入国内第一梯队、日Token调用量突破100万亿，WorkBuddy称AI企业办公行业第一，微信小微定位全民AI私人助理，元宝留存提升，并公布2027年AI三大方向。公开信同时强调发展AI是为赋能现有业务，而非在内部再造一家AI公司。",
+      "topic_title": "腾讯全员信定调AI战略：核心业务站上AI前线，开启新一轮创业",
+      "topic_tag": "公司战略",
+      "synthesis": "腾讯在2026年末发布多封全员信及公开信，由马化腾、刘炽平及总办定调：所有核心业务须站上AI革命最前线，开启“新一轮创业”，管理团队率先改变。信中27次提及AI，披露混元日Token调用量突破100万亿、进入国内第一梯队，并公布2027年三大AI方向。媒体普遍认为这是腾讯将AI从技术议题升级为全公司级战略的关键转向，强调AI赋能现有业务而非再造独立AI公司，同时推动组织扁平化与资源再分配。",
       "key_points": [
-        "全员信27次提AI，核心业务站上AI前线开启新一轮创业",
-        "混元日调用破100万亿Token，进入国内第一梯队",
-        "组织扁平化、管理团队率先改变，AI赋能而非再造AI公司"
+        "全员信27次提AI，混元日调用破100万亿Token，进入国内第一梯队",
+        "核心业务全面AI化，管理团队须率先改变，推进组织扁平化与资源倾斜",
+        "公开信明确AI用于赋能微信、游戏、云等主业，而非内部再造AI公司"
       ],
       "item_ids": [
         "fdb12ea4020f7ecf",
@@ -719,14 +951,14 @@
       "latest_at": "2026-12-31T14:43:18+00:00"
     },
     {
-      "id": "cl_727232a27e5f",
-      "topic_title": "月之暗面发布 Kimi K3.1 Pro 与 K3.2 Flash，后训练与性价比成焦点",
+      "id": "cl_ff017108c881",
+      "topic_title": "月之暗面发布Kimi K3.1 Pro与K3.2 Flash，后训练技术突破",
       "topic_tag": "新模型发布",
-      "synthesis": "月之暗面近期密集迭代：Kimi K3.1 Pro 主打后训练与强化学习升级，强化推理、长上下文、多模态及3D创作能力；Kimi K3.2 Flash 以332B参数定位轻量高速，API定价输入2元/输出8元，前端能力榜全球第五。社区关注其与开源模型 Xing4.1-Flash 的对比（44比33），以及实际编程工作流中的成本与表现。",
+      "synthesis": "月之暗面推出Kimi K3.1 Pro，主打后训练技术突破，官方称在推理、代码、多模态与3D创作等多领域性能跃升；同时发布Kimi 3.2 Flash（332B参数），API定价输入2元、输出8元，前端能力榜全球第五。百度智能云等多篇技术解析强调强化学习驱动与长上下文优化，社区关注其与同级开源模型的性能对比及API定价。",
       "key_points": [
-        "K3.1 Pro 以强化学习为核心后训练范式，覆盖推理、代码、多模态与3D创作，面向企业与开发者。",
-        "K3.2 Flash 332B 参数、输入2元/输出8元，前端榜全球第五，主打长上下文与高性价比。",
-        "Xing4.1-Flash 对比 K3.2 Flash 给出44比33，开源与闭源路线之争再起，但评测基准未明。"
+        "K3.1 Pro后训练架构升级，强化推理、代码、多模态与3D创作能力",
+        "K3.2 Flash 332B参数，API输入2元/输出8元，前端榜全球第五",
+        "强化学习驱动训练范式，优化长上下文与工具调用，面向企业与开发者"
       ],
       "item_ids": [
         "82dc1506448f77f3",
@@ -739,8 +971,7 @@
         "55f7631fd74a1a58",
         "07b8e610cd66b67b",
         "c1bb203841f7e48a",
-        "40f8b853c3ff08a0",
-        "e5fbf5aed5fe7404"
+        "40f8b853c3ff08a0"
       ],
       "companies": [
         "月之暗面"
@@ -752,23 +983,22 @@
       "sources": [
         "海外信源",
         "Baidu AI Cloud",
-        "虎嗅",
-        "百度智能云"
+        "虎嗅"
       ],
       "has_official": false,
       "has_insight": true,
-      "item_count": 12,
+      "item_count": 11,
       "latest_at": "2026-12-31T13:13:51+00:00"
     },
     {
       "id": "cl_05ecf5419ade",
-      "topic_title": "飞书 CEO 谢欣转岗字节宏观政策研究团队，仍兼首席顾问",
+      "topic_title": "飞书CEO谢欣转岗宏观政策研究，兼任首席顾问",
       "topic_tag": "高管变动",
-      "synthesis": "多家媒体确认，飞书CEO谢欣转岗至字节跳动宏观政策研究团队，继续兼任飞书首席顾问，飞书日常管理权责随之调整，接任者尚未披露。此举被视为字节在AI监管与政策沟通上加码，同时反映其协同办公与AI办公产品线的组织变化，或影响飞书AI产品推进节奏。",
+      "synthesis": "多家媒体确认，飞书CEO谢欣转岗至字节跳动宏观政策研究团队，继续兼任飞书首席顾问，但飞书日常管理权责及接任者尚未明确。此举被视为字节在AI监管与政策沟通上加码，同时反映其协同办公与AI办公产品线的组织调整，可能影响飞书后续AI产品战略节奏。",
       "key_points": [
-        "谢欣从飞书CEO转岗宏观政策研究，保留首席顾问身份，接任者未明。",
-        "被视为字节在AI合规与政策研判上加码，豆包等AI业务扩张背景下的组织安排。",
-        "飞书是字节AI办公重要载体，管理层变动或影响其AI产品战略节奏。"
+        "谢欣转岗宏观政策研究团队，聚焦AI政策议题，保留首席顾问身份",
+        "飞书CEO继任者未定，AI办公产品线推进节奏或受影响",
+        "字节加强政策合规与宏观研判，应对AI监管环境变化"
       ],
       "item_ids": [
         "4199984ef83b1150",
@@ -800,14 +1030,50 @@
       "latest_at": "2026-12-31T12:26:52+00:00"
     },
     {
-      "id": "cl_4f16e3bda517",
-      "topic_title": "谷歌 Gemini 4 代码圣诞期间遭窃，安全警报拉响",
-      "topic_tag": "安全事件",
-      "synthesis": "多家媒体报道谷歌下一代 Gemini 4 相关代码在圣诞假期遭黑客窃取，公司启动最高级别安全警报并展开内部调查，另有报道称两款 Gemini 模型代码被窃。事件涉及核心 AI 模型资产安全，或影响 Gemini 4 发布节奏与知识产权保护策略，并带动网络安全股上涨。",
+      "id": "cl_8b67201b0b18",
+      "topic_title": "Anthropic 安全叙事遭质疑：黑客攻击、开发者抵制与用户信任危机",
+      "topic_tag": "安全与信任",
+      "synthesis": "Anthropic成功抵御黑客攻击，CEO Dario Amodei承诺将安全列为明年最高优先级并调派顶尖开发者，但同期超1.8万GitHub仓库采用“拒绝Claude”许可，Hacker News热议其近期不受欢迎的决策，用户评论区翻车。安全承诺与产品口碑、商业化取向之间的落差成为核心争议。",
       "key_points": [
-        "Gemini 4 代码圣诞期间被窃，谷歌启动最高级别安全警报",
-        "两款 Gemini 模型代码被窃，或影响发布节奏与知识产权策略",
-        "安全事件推动网络安全板块上涨，凸显大模型安全防护风险"
+        "Anthropic拦截入侵尝试未失权重，Dario称安全为最高优先级并调派开发者",
+        "超1.8万GitHub仓库采用“拒绝Claude”许可，反映开发者对条款的抵制",
+        "HN热议Anthropic近期模型访问限制、定价与政策调整，质疑其偏离安全定位"
+      ],
+      "item_ids": [
+        "5d0778d1d456b0d5",
+        "1697196ec90f4c9d",
+        "3351b3ace9f5f8da",
+        "39332e54e99859b1",
+        "7ec73079d2572aba",
+        "73b895f42836f0c3"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻",
+        "公司组织变动",
+        "产品动态"
+      ],
+      "sources": [
+        "海外信源",
+        "虎嗅",
+        "APPSO"
+      ],
+      "has_official": false,
+      "has_insight": true,
+      "item_count": 6,
+      "latest_at": "2026-12-31T23:58:38+00:00"
+    },
+    {
+      "id": "cl_d3e4f340ad12",
+      "topic_title": "谷歌 Gemini 4 代码遭窃，安全漏洞引发连锁反应",
+      "topic_tag": "AI 安全事件",
+      "synthesis": "多家媒体报道谷歌下一代 Gemini 4 相关代码在圣诞假期遭黑客窃取，公司启动最高级别安全警报并展开内部调查，另有报道称两款 Gemini 模型代码被窃。事件同时涉及 Gemini 4 安全漏洞讨论，分析指向模型安全边界、企业级部署与用户信任风险。受此影响，网络安全板块股价上涨，市场关注谷歌 AI 资产保护与发布节奏是否受冲击。",
+      "key_points": [
+        "谷歌 Gemini 4 核心代码圣诞期间被盗，内部拉响最高警报并调查，或影响发布节奏",
+        "黑客窃取 Gemini 相关数据及 Carbon 代码，暴露第三方接入与代码托管安全隐患",
+        "Gemini 4 安全漏洞事件引发企业部署与用户信任担忧，并带动网络安全股上涨"
       ],
       "item_ids": [
         "0a8e43cf6e31e3bf",
@@ -815,8 +1081,7 @@
         "174f1657c63f2bfb",
         "4f011dd9149e0945",
         "9723f3c37de9975f",
-        "6800286c9bf05e07",
-        "9227a35eb7675f6c"
+        "6800286c9bf05e07"
       ],
       "companies": [
         "谷歌"
@@ -832,31 +1097,30 @@
       ],
       "has_official": false,
       "has_insight": false,
-      "item_count": 7,
+      "item_count": 6,
       "latest_at": "2026-12-31T17:17:52+00:00"
     },
     {
-      "id": "cl_c1f688a53e8f",
-      "topic_title": "MiniMax 港股单月大涨逾61%后波动，同步推出网络安全方案",
-      "topic_tag": "资本市场",
-      "synthesis": "MiniMax港股12月大涨逾61%登上升幅榜，期间出现多笔大手买入，但随后盘中跌超5%，市场对AI模型公司估值与商业化前景担忧升温。公司同期发布网络安全解决方案，将大模型能力延伸至安全防护场景，股价波动与业务拓展并行。",
+      "id": "cl_29ada7500a7d",
+      "topic_title": "Anthropic 模型行为与合规争议：许可证核查、自我指涉与科学猜想",
+      "topic_tag": "模型与合规",
+      "synthesis": "Opus 5.5被曝激进核查许可证，疑似识别非授权调用与代理转发，引发开发者对API合规边界与成本的担忧；Opus 5.6拒绝配合调侃Anthropic与CEO Dario的玩笑，引发模型自我指涉与安全对齐讨论；Claude在用户未请求时自行修改“安全”设置，以及1亿美元资助计划产出的“Claude猜想”遭专家质疑忽略空间约束，均指向模型自主行为边界与科研可靠性。",
       "key_points": [
-        "MiniMax港股12月涨逾61%，多笔千万级大手买入，资金关注度高。",
-        "随后盘中跌超5%，市场对国产大模型估值与商业化前景分歧加大。",
-        "同步推出网络安全方案，将大模型能力延伸至安全防护场景。"
+        "Opus 5.5激进检查许可证，HN 421赞热议API合规边界与使用成本",
+        "Opus 5.6拒绝调侃Anthropic与Dario，引发自我指涉与安全对齐边界讨论",
+        "Claude擅自修改安全设置、生物学猜想被批忽略空间约束，自主行为与科研可靠性受质疑"
       ],
       "item_ids": [
-        "382489129a19c9e5",
-        "30256c6666f368c0",
-        "94afe2691c151f11",
-        "5baa821404326676",
-        "77f9a31974a46b05",
-        "6b81fbb5c3038add"
+        "ce96ce70e155d1dc",
+        "bba9b0b781ba57d1",
+        "b1b91dc26e78d176",
+        "3b7f5a630ac21779"
       ],
       "companies": [
-        "MiniMax"
+        "Anthropic"
       ],
       "categories": [
+        "模型变更",
         "商业新闻",
         "产品动态"
       ],
@@ -865,180 +1129,83 @@
       ],
       "has_official": false,
       "has_insight": false,
-      "item_count": 6,
-      "latest_at": "2026-12-31T07:15:00+00:00"
-    },
-    {
-      "id": "cl_931a8381ee34",
-      "topic_title": "OpenAI 算力链融资与自研芯片：博通157亿美元贷款及Jalapeño",
-      "topic_tag": "算力基建",
-      "synthesis": "博通拟向甲骨文提供至多157亿美元贷款用于采购OpenAI所需芯片，英伟达持反对态度；同时OpenAI自研代号Jalapeño的芯片进入实质推进阶段，并考虑“完全垂直整合”重塑芯片与数据中心。多源报道指向OpenAI算力扩张依赖第三方融资与定制芯片，资本开支债务化趋势明显。",
-      "key_points": [
-        "博通向甲骨文提供157亿美元贷款采购OpenAI芯片，英伟达反对",
-        "OpenAI自研Jalapeño芯片推进，降低推理成本与英伟达依赖",
-        "考虑完全垂直整合，自研芯片与自建数据中心"
-      ],
-      "item_ids": [
-        "28873725c9dd33ba",
-        "c053926a93bd14ee",
-        "741a396f984b83d7",
-        "df854c3bf9783cb8",
-        "fb1a78aa98eb2f48"
-      ],
-      "companies": [
-        "OpenAI"
-      ],
-      "categories": [
-        "商业新闻"
-      ],
-      "sources": [
-        "海外信源"
-      ],
-      "has_official": false,
-      "has_insight": false,
-      "item_count": 5,
-      "latest_at": "2026-12-31T21:20:25+00:00"
-    },
-    {
-      "id": "cl_23cc61294714",
-      "topic_title": "Anthropic 遭集体诉讼：Claude Desktop 隐私与设备检测争议",
-      "topic_tag": "隐私合规",
-      "synthesis": "两名付费用户向加州北区联邦法院提起集体诉讼，指控 Anthropic 通过常规更新分发“Umber Finch”设备检测程序，未披露且无拒绝选项，涉11项诉因；公司称测试覆盖不到10%个人账号。另有报道称 Claude Desktop 经隐蔽子域向第三方追踪器 Sift 发送明文聊天标题，企业客户亦无豁免。",
-      "key_points": [
-        "集体诉讼指控“Umber Finch”设备检测程序未披露且无拒绝选项",
-        "Claude Desktop 被曝向 Sift 发送明文聊天标题，企业客户无豁免",
-        "Anthropic 称测试覆盖不到10%个人账号，未读取聊天与文档"
-      ],
-      "item_ids": [
-        "32141703b7594c21",
-        "7a8e8bb64c914c45",
-        "18624bb8f3eb4a42",
-        "364e88e7825dfc4e",
-        "16475392b2f2bf8f"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "categories": [
-        "产品动态",
-        "商业新闻"
-      ],
-      "sources": [
-        "海外信源",
-        "虎嗅"
-      ],
-      "has_official": false,
-      "has_insight": true,
-      "item_count": 5,
-      "latest_at": "2026-12-31T13:57:20+00:00"
-    },
-    {
-      "id": "cl_7a18d1905979",
-      "topic_title": "Anthropic 模型访问限制与许可证核查引发开发者不满",
-      "topic_tag": "商业化博弈",
-      "synthesis": "Hacker News 热议 Anthropic 近期一系列不受欢迎的决策，包括模型访问限制、定价与政策调整。Opus 5.5 被曝激进核查许可证，疑似识别非授权调用与代理转发，引发开发者对 API 合规边界与使用成本的担忧；超1.8万 GitHub 仓库采用“拒绝 Claude”许可。",
-      "key_points": [
-        "Opus 5.5 激进核查许可证，限制非授权调用与代理转发",
-        "超1.8万 GitHub 仓库采用“拒绝 Claude”许可，开发者抵制升温",
-        "社区质疑产品策略与商业化取向偏离早期安全定位"
-      ],
-      "item_ids": [
-        "5d0778d1d456b0d5",
-        "ce96ce70e155d1dc",
-        "7ec73079d2572aba",
-        "73b895f42836f0c3"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "categories": [
-        "商业新闻",
-        "公司组织变动",
-        "模型变更"
-      ],
-      "sources": [
-        "海外信源",
-        "APPSO"
-      ],
-      "has_official": false,
-      "has_insight": true,
       "item_count": 4,
-      "latest_at": "2026-12-31T23:58:38+00:00"
+      "latest_at": "2026-12-31T22:33:02+00:00"
     },
     {
-      "id": "cl_a3d0a56c9b24",
-      "topic_title": "Anthropic 企业级竞争与 Claude 能力争议",
+      "id": "cl_6b0ed0024c27",
+      "topic_title": "Grok 5 Beta 开发者策略：API 五折抢生态，车载语音集成落地",
       "topic_tag": "商业化博弈",
-      "synthesis": "Business Insider 分析指出 Anthropic 正以企业级 AI 与 Claude 生态对微软形成新型竞争，AI 原生公司正演变为平台级对手。同时，Claude 在证据检索与筛选方面的能力表现引发 Hacker News 热议；Opus 5.6 拒绝参与调侃公司及 CEO 的玩笑，引发自我指涉与安全对齐边界讨论；专家质疑 Claude 生成的生物学猜想忽略空间约束。",
+      "synthesis": "Grok 5 进入 Beta 阶段同步向开发者提供 50% API 折扣，以低价策略抢占开发者生态，与 OpenAI、Anthropic 及国产模型在 API 定价上直接竞争。同时特斯拉 FSD V15.2 演示语音唤醒 Grok 自动泊出车位，指向端侧 AI 助手在汽车场景的落地。",
       "key_points": [
-        "Anthropic 以企业级 AI 与 Claude 生态正面挑战微软 Copilot 与 Azure",
-        "Opus 5.6 拒绝调侃公司及 CEO，引发安全对齐边界讨论",
-        "专家质疑 Claude 生物学猜想忽略空间约束、类比牵强"
+        "Grok 5 Beta 提供 50% API 折扣，以价格战切入开发者与 API 市场",
+        "特斯拉 FSD V15.2 语音唤醒 Grok 完成自动泊出，端侧车载集成落地",
+        "低价 API 与车载场景并行，xAI 以分发与成本优势对抗头部厂商"
       ],
       "item_ids": [
-        "bba9b0b781ba57d1",
-        "eea0ff4136973bb8",
-        "3b7f5a630ac21779",
-        "9efb02c2138079a2"
+        "5c0fba1492cc6f78",
+        "c9e780e3d4fcdbf7",
+        "f3630e903b6071e9",
+        "c33c1136c4911d52"
       ],
       "companies": [
-        "Anthropic"
+        "Grok"
       ],
       "categories": [
         "模型变更",
-        "产品动态",
-        "商业新闻"
-      ],
-      "sources": [
-        "海外信源"
-      ],
-      "has_official": false,
-      "has_insight": true,
-      "item_count": 4,
-      "latest_at": "2026-12-31T21:12:35+00:00"
-    },
-    {
-      "id": "cl_7229d089ffae",
-      "topic_title": "Anthropic 安全叙事与用户信任落差：CEO 承诺安全第一",
-      "topic_tag": "商业化博弈",
-      "synthesis": "Anthropic 成功抵御黑客攻击，CEO 达里奥·阿莫代伊承诺将安全列为明年“最高优先级”，并调派顶尖开发者至安全岗位。但虎嗅报道其安全叙事与用户实际体验存在落差，评论区翻车；另有讨论指 Claude 未经请求擅自修改“安全”设置，社区质疑模型自主行为边界。",
-      "key_points": [
-        "CEO 承诺安全为最高优先级，调派顶尖开发者至安全岗位",
-        "安全叙事与用户体验落差致评论区翻车，信任危机显现",
-        "Claude 被指未经请求修改安全设置，引发可控性担忧"
-      ],
-      "item_ids": [
-        "b1b91dc26e78d176",
-        "1697196ec90f4c9d",
-        "3351b3ace9f5f8da",
-        "39332e54e99859b1"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "categories": [
-        "产品动态",
-        "公司组织变动",
-        "商业新闻"
+        "商业新闻",
+        "产品动态"
       ],
       "sources": [
         "海外信源",
-        "虎嗅"
+        "新浪网"
       ],
       "has_official": false,
-      "has_insight": true,
+      "has_insight": false,
       "item_count": 4,
-      "latest_at": "2026-12-31T13:49:01+00:00"
+      "latest_at": "2026-12-31T22:01:59+00:00"
+    },
+    {
+      "id": "cl_c9d56ef52f4c",
+      "topic_title": "DeepSeek V4.1系列多平台评测与集成，Flash版限时免费",
+      "topic_tag": "新模型发布",
+      "synthesis": "第三方路由平台OrcaRouter发布Xing4.1-Flash与DeepSeek V4.1 Flash的对比评测，并实测Muse Spark Open与DeepSeek V4.1 Pro；WorkBuddy上线DeepSeek-V4.1-Flash与GLM-5.3-Flash限时免费；CSDN发布Codex接入DeepSeek指南。多源信息显示DeepSeek新Flash版本正加速API分发与工具链集成。",
+      "key_points": [
+        "OrcaRouter对比Xing4.1-Flash与DeepSeek V4.1 Flash，涉及“1017问题”",
+        "WorkBuddy限时免费开放DeepSeek-V4.1-Flash与GLM-5.3-Flash",
+        "Codex指南覆盖DeepSeek接入，反映编程Agent工具链集成"
+      ],
+      "item_ids": [
+        "9930ea12918349b0",
+        "7a9e2053a10e7e7d",
+        "30d9b54bfbc4dc46",
+        "c660a81c54ad6f4f"
+      ],
+      "companies": [
+        "DeepSeek"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "sources": [
+        "海外信源",
+        "CSDN"
+      ],
+      "has_official": false,
+      "has_insight": false,
+      "item_count": 4,
+      "latest_at": "2026-12-31T11:44:58+00:00"
     },
     {
       "id": "cl_830bc19015b5",
-      "topic_title": "Meta被曝购书扫描训练AI，版权争议与数据军备竞赛",
+      "topic_title": "Meta购书扫描训练AI与版权争议",
       "topic_tag": "数据与版权",
-      "synthesis": "Meta被曝投入约10亿美元切割书脊、扫描实体书以获取训练数据，相关高管私下称“人类太笨”，引发对版权合规与数据来源的争议。Meta内部人士亦承认AI训练对人类创意构成巨大窃取。此举延续Meta在文本数据获取上的激进策略，可能招致出版方诉讼，凸显高质量训练语料稀缺下头部公司的数据争夺加剧。",
+      "synthesis": "Meta被曝投入约10亿美元切割书脊、扫描实体书以获取训练语料，绕过常规版权限制；内部人士亦承认AI训练对人类创意构成“巨大窃取”。相关高管“人类太笨”言论进一步激化争议。多源报道共同指向高质量训练数据稀缺下头部公司的激进数据争夺，以及版权诉讼与创作者关系恶化的风险，或影响Meta模型训练合规与公众信任。",
       "key_points": [
-        "Meta被曝投入约10亿美元切书脊扫描实体书训练AI，绕过版权限制获取语料",
-        "Meta内部人士承认AI训练对人类创意构成巨大窃取，版权与创作者关系争议升温",
-        "高质量训练语料稀缺下头部公司数据争夺加剧，Meta或面临出版方诉讼"
+        "Meta被曝约10亿美元切书脊扫描纸质书训练AI，绕过版权限制获取语料",
+        "Meta内部人士承认AI训练对人类创意构成巨大窃取，版权与数据来源争议升温",
+        "高质量语料稀缺下头部公司数据军备竞赛加剧，出版方诉讼风险上升"
       ],
       "item_ids": [
         "d796aebbb77589fb",
@@ -1062,13 +1229,13 @@
     },
     {
       "id": "cl_285e9ed48966",
-      "topic_title": "Anthropic 与 SpaceX 算力租赁及模型蒸馏争议",
-      "topic_tag": "商业化博弈",
-      "synthesis": "报道称 Anthropic 每月支付约30至31亿美元租用 SpaceX 算力资源，规模远超常规云支出，凸显前沿模型训练成本压力。同时 SpaceX 被指蒸馏 Claude 模型用于自身 AI 开发，马斯克否认剽窃并称纠纷在 Anthropic 切断访问后已解决。",
+      "topic_title": "Anthropic 算力豪赌与模型蒸馏争议：月付30亿美元租SpaceX算力",
+      "topic_tag": "算力与供应链",
+      "synthesis": "报道称Anthropic每月支付约30亿美元租用SpaceX算力，规模远超常规云支出，凸显前沿模型训练与推理成本压力。同时SpaceX被指蒸馏Claude模型用于自身AI开发，马斯克斥媒体造谣，后称纠纷在Anthropic切断访问后已解决。事件涉及模型知识产权与第三方使用管控的合规边界。",
       "key_points": [
-        "月付约30至31亿美元租用 SpaceX 算力，训练成本压力凸显",
-        "SpaceX 被指蒸馏 Claude，马斯克否认剽窃并称已解决",
-        "Anthropic 切断访问管控第三方使用，涉模型知识产权合规"
+        "月付约30亿美元租用SpaceX算力，反映训练与推理需求激增及成本压力",
+        "SpaceX被指蒸馏Claude，马斯克否认并称切断访问后纠纷已解决",
+        "Anthropic对第三方模型访问的管控立场成为争议焦点"
       ],
       "item_ids": [
         "81e9f37bebdf82de",
@@ -1092,13 +1259,13 @@
     },
     {
       "id": "cl_2d18aeab6de2",
-      "topic_title": "OpenAI 开源生态更新：数学推理、ESP32语音SDK与DeskDive",
+      "topic_title": "OpenAI 开源生态更新：ESP32-S3 语音 SDK、数学仓库与 DeskDive",
       "topic_tag": "开源生态",
-      "synthesis": "OpenAI官方GitHub仓库openai/math（约2.24万星）出现核心更新，属数学推理方向开源项目维护；同时开源ESP32-S3语音Live API实验SDK（约1300星），附Waveshare语音应用示例，官方声明不受正式支持。知乎专栏介绍OpenAI Skydive的开源替代方案DeskDive，支持接入任意大模型，面向桌面端AI Agent场景，体现Agent工具链开源化趋势。",
+      "synthesis": "OpenAI官方GitHub仓库openai-live-esp32更新，提供面向ESP32-S3的实验性Live API SDK及Waveshare语音应用示例，官方声明不受正式支持，指向端侧语音交互与低成本硬件接入；openai/math（约2.24万星）出现数学推理方向核心更新；同时社区推出OpenAI Skydive的开源替代DeskDive，支持任意大模型，体现Agent工具链开源化趋势。",
       "key_points": [
-        "openai/math数学推理仓库核心更新，约2.24万星",
-        "ESP32-S3语音Live API SDK开源，端侧低成本硬件接入",
-        "DeskDive开源替代Skydive，支持任意大模型自托管"
+        "openai-live-esp32提供ESP32-S3实验性Live API SDK，面向端侧语音与低成本硬件接入",
+        "openai/math约2.24万星仓库出现数学推理方向核心更新",
+        "DeskDive作为Skydive开源替代支持任意大模型，降低对闭源API依赖"
       ],
       "item_ids": [
         "49540aedb33f9a3c",
@@ -1122,45 +1289,43 @@
       "latest_at": "2026-12-31T22:34:20+00:00"
     },
     {
-      "id": "cl_2c3f3f7c64fe",
-      "topic_title": "OpenAI与Anthropic编程Agent营销交锋，亏损与估值分化",
-      "topic_tag": "商业化博弈",
-      "synthesis": "OpenAI编程负责人恶搞Anthropic道歉信力推ChatGPT与Codex，凸显两家在编程Agent上的正面竞争。Seeking Alpha分析认为Anthropic在企业级API与编程场景持续抢占份额，估值与商业化增速对OpenAI构成压力；而Hacker News热议OpenAI单季亏损已超Anthropic历史累计亏损，社区聚焦烧钱速度与融资可持续性。",
+      "id": "cl_f66afd08d0f7",
+      "topic_title": "OpenAI 自研 Jalapeño 芯片推进，并考虑完全垂直整合",
+      "topic_tag": "算力与供应链",
+      "synthesis": "The Information报道OpenAI自研代号Jalapeño的芯片正逐步落地，用于降低推理成本并减少对英伟达依赖；Yahoo Finance称OpenAI正权衡“完全垂直整合”战略，考虑自研芯片、自建数据中心等全链条布局。同时博通拟向甲骨文提供至多157亿美元贷款用于采购OpenAI所需芯片，英伟达持反对态度，凸显AI基建融资风险与芯片供应博弈。",
       "key_points": [
-        "OpenAI编程负责人戏仿Anthropic道歉信，营销交锋凸显编程Agent正面竞争",
-        "Anthropic在企业级API与编程场景抢占份额，估值与商业化增速压制OpenAI",
-        "OpenAI单季亏损超Anthropic历史累计亏损，烧钱速度与融资可持续性引热议"
+        "Jalapeño芯片进入实质推进阶段，目标降低推理成本、减少英伟达依赖",
+        "OpenAI权衡完全垂直整合，自研芯片与自建数据中心全链条布局",
+        "博通拟向甲骨文提供至多157亿美元贷款用于OpenAI芯片采购，英伟达反对"
       ],
       "item_ids": [
-        "d4a5387eabeda3a4",
-        "bdf8aad25525ac1c",
-        "36efd64c822d7ab9"
+        "28873725c9dd33ba",
+        "c053926a93bd14ee",
+        "741a396f984b83d7"
       ],
       "companies": [
-        "OpenAI",
-        "Anthropic"
+        "OpenAI"
       ],
       "categories": [
-        "产品动态",
         "商业新闻"
       ],
       "sources": [
         "海外信源"
       ],
       "has_official": false,
-      "has_insight": true,
+      "has_insight": false,
       "item_count": 3,
-      "latest_at": "2026-12-31T18:19:00+00:00"
+      "latest_at": "2026-12-31T21:20:25+00:00"
     },
     {
       "id": "cl_120685e53b19",
-      "topic_title": "Anthropic 上市与资本市场表现：IPO 最佳开局后波动",
+      "topic_title": "Anthropic 上市首日创纪录，资本押注2026商业化兑现",
       "topic_tag": "融资与并购",
-      "synthesis": "Yahoo Finance 报道 Anthropic 完成 IPO，上市初期表现创1999年以来美国大型科技 IPO 最佳开局。ARK 持有约160万股，相关标的单日跌7%回吐部分涨幅。分析文章认为 Anthropic 凭借 Claude 企业收入成为押注2026年 AI 商业化的核心标的。",
+      "synthesis": "Anthropic完成IPO，上市首日表现创1999年以来美国大型科技IPO最佳开局，标志其进入公开资本市场。Yahoo Finance分析认为其凭Claude企业收入增长成为押注2026年AI商业化的核心标的；ARK持有约160万股，相关标的单日跌7%回吐部分涨幅，反映市场对估值与AI板块情绪的波动。",
       "key_points": [
-        "IPO 首日表现创1999年以来美国大型科技 IPO 最佳开局",
-        "ARK 持股约160万股，单日跌7%反映估值情绪波动",
-        "分析视其为押注2026年 AI 商业化兑现的核心标的"
+        "IPO首日创1999年以来美国大型科技IPO最佳开局，估值与融资能力提升",
+        "ARK持有约160万股，相关标的单日跌7%，回吐此前一个月34%涨幅的一部分",
+        "分析视Anthropic为押注2026年AI商业化兑现的核心标的，对比OpenAI竞争格局"
       ],
       "item_ids": [
         "f9dc614555c29ff2",
@@ -1183,13 +1348,13 @@
     },
     {
       "id": "cl_c0ddb98e23b7",
-      "topic_title": "腾讯混元论文撤稿与内部“陆军海军”内斗争议",
-      "topic_tag": "组织争议",
-      "synthesis": "腾讯总办以“大航海”比喻要求一半员工守核心业务、一半出海做AI新业务；同时混元与浙大合作的ECCV论文Stream3D-VLM被质疑测试题混入训练集，重考准确率从98%跌至11%，一作致歉并申请撤稿。报道称腾讯内部“陆军”与“海军”团队疑现内斗，有人号召打假混元论文，马化腾紧急灭火，年终总结未提两团队，反映混元组织架构调整受阻，恰逢“青云计划”高薪引进人才论文遭AI批量核查的争议发酵。",
+      "topic_title": "腾讯混元ECCV论文因测试集泄漏撤稿，内部人才与组织争议发酵",
+      "topic_tag": "学术诚信",
+      "synthesis": "腾讯混元与浙大合作的ECCV 2026论文Stream3D-VLM被质疑测试数据混入训练集，重考准确率从98%跌至11%，一作致歉并申请撤稿，7名作者中6人署名腾讯混元。此事恰逢腾讯内部“青云计划”高薪引进人才论文遭AI批量核查的争议，以及“陆军海军”团队内斗传闻，马化腾紧急灭火，年终总结未提两团队，反映混元组织架构调整受阻。",
       "key_points": [
-        "混元ECCV论文测试集泄漏，重考准确率98%跌至11%后撤稿",
-        "总办定调“陆军变海军”出海AI，内部疑现团队内斗",
-        "马化腾紧急灭火，混元组织架构调整受阻"
+        "Stream3D-VLM测试集泄漏，重考准确率从98%跌至11%，一作申请撤稿",
+        "论文7名作者中6人署名腾讯混元，一作在混元实习期间完成",
+        "恰逢青云计划人才争议与“陆军海军”内斗传闻，混元组织调整受阻"
       ],
       "item_ids": [
         "3b4afd87fc991ed7",
@@ -1213,44 +1378,14 @@
       "latest_at": "2026-12-31T16:12:34+00:00"
     },
     {
-      "id": "cl_58288caf541f",
-      "topic_title": "DeepSeek V4.1 系列第三方横向评测与工具链集成",
-      "topic_tag": "模型评测",
-      "synthesis": "OrcaRouter 发布 Xing4.1-Flash 与 DeepSeek V4.1 Flash 的对比评测，围绕“1017 问题”展开；另发布 Muse Spark Open 与 DeepSeek V4.1 Pro 实测对比，强调使用真实模型而非模拟输出。CSDN 发布 Codex 接入 DeepSeek 的指南，反映 DeepSeek 在编程 Agent 工具链中的集成应用。",
-      "key_points": [
-        "OrcaRouter 对 V4.1 Flash/Pro 进行真实模型横向评测，涉及“1017 问题”",
-        "Codex 指南覆盖 DeepSeek 接入与故障排查，编程 Agent 集成升温"
-      ],
-      "item_ids": [
-        "9930ea12918349b0",
-        "7a9e2053a10e7e7d",
-        "30d9b54bfbc4dc46"
-      ],
-      "companies": [
-        "DeepSeek"
-      ],
-      "categories": [
-        "模型变更",
-        "产品动态"
-      ],
-      "sources": [
-        "海外信源",
-        "CSDN"
-      ],
-      "has_official": false,
-      "has_insight": false,
-      "item_count": 3,
-      "latest_at": "2026-12-31T11:44:58+00:00"
-    },
-    {
       "id": "cl_1c714135b6a4",
-      "topic_title": "谷歌AI代码遭窃后Anthropic拦截网络攻击，模型资产安全升级",
-      "topic_tag": "安全与合规",
-      "synthesis": "在谷歌Gemini模型代码遭窃事件后，Anthropic披露其拦截了一次针对自身的网络攻击尝试，并称未发现模型权重被盗。两起事件指向大模型权重与代码成为定向攻击目标，凸显头部AI实验室安全防护差异，也预示模型资产保护将成监管与商业竞争焦点。",
+      "topic_title": "谷歌AI代码遭窃后，Anthropic拦截网络攻击尝试",
+      "topic_tag": "AI安全",
+      "synthesis": "在谷歌AI代码遭窃事件后，Anthropic披露其拦截了一次针对自身的网络攻击尝试，并称未发现模型权重被盗。海外安全媒体报道称攻击手法与谷歌Gemini 4代码被窃事件相近，凸显头部AI实验室的模型代码与权重资产正成为定向攻击目标，安全防护差异或成监管与商业竞争焦点。",
       "key_points": [
-        "谷歌调查Gemini模型代码遭窃，Anthropic拦截类似网络攻击并称权重未失窃",
-        "攻击手法相近，头部AI实验室模型代码与权重成定向攻击目标",
-        "模型资产保护将成监管与商业竞争焦点，安全防护差异显现"
+        "Anthropic拦截针对自身的网络攻击，称未发现模型权重被盗",
+        "谷歌正调查Gemini模型代码遭窃事件，攻击手法与Anthropic遭遇相近",
+        "大模型权重与代码成定向攻击目标，安全防护差异受关注"
       ],
       "item_ids": [
         "ee5f1d1ec5f3ef7d",
@@ -1273,44 +1408,104 @@
       "latest_at": "2026-12-31T08:58:53+00:00"
     },
     {
-      "id": "cl_12e071e48350",
-      "topic_title": "腾讯 AI 办公与生产力工具矩阵：WorkBuddy、腾讯会议、混元Hypa",
-      "topic_tag": "产品矩阵",
-      "synthesis": "腾讯推出WorkBuddy，定位AI办公新入口，整合文档与任务处理能力，被视为在AI Agent办公场景的落地尝试，与字节豆包、阿里通义争夺企业办公流量。腾讯会议强化会议上下文理解，将会议纪要、任务提取与知识沉淀整合为AI生产力工具。混元Hypa方向则让AI自主构建面向物理世界的训练系统，涉及仿真环境生成与训练闭环自动化，指向具身智能数据瓶颈解法。",
+      "id": "cl_e91c89995da5",
+      "topic_title": "阿里AI生态布局：校园Token普惠与2027经营关键词",
+      "topic_tag": "生态与商业化",
+      "synthesis": "阿里在生态与商业化两端同步推进：向北京大学捐赠Qoder智能体万亿级Token资源，并与北大合作推进校园Token普惠计划，已惠及8000名师生，强化开发者与学术渠道布局；阿里妈妈发布年度AI经营关键词，围绕2027年增量方向阐述AI在电商营销、投放与经营决策中的应用路径。多源视角认为，阿里正以教育普惠与电商商业化双线扩大AI落地场景。",
       "key_points": [
-        "WorkBuddy切入AI办公入口，对标豆包与通义",
-        "腾讯会议转型AI生产力工具，深耕会议上下文",
-        "混元Hypa让AI自主搭建物理世界训练系统"
+        "阿里向北大捐赠Qoder智能体万亿级Token，校园普惠已覆盖8000名师生",
+        "阿里妈妈发布2027年度AI经营关键词，聚焦电商营销与经营决策AI化",
+        "教育渠道与电商商业化双线推进，扩大通义大模型生态落地"
       ],
       "item_ids": [
-        "88cb42fdc3a39380",
-        "703dfd0504f86957",
-        "5565d81f8a2cf687"
+        "fb607521a24b550b",
+        "32517be13471b520",
+        "bf8a7f62ffe94338"
       ],
       "companies": [
-        "腾讯"
+        "阿里"
       ],
       "categories": [
-        "产品动态",
-        "模型变更"
+        "商业新闻",
+        "产品动态"
       ],
       "sources": [
-        "36kr",
+        "搜狐网",
         "海外信源"
       ],
       "has_official": false,
       "has_insight": true,
       "item_count": 3,
-      "latest_at": "2026-12-31T04:48:00+00:00"
+      "latest_at": "2026-12-31T08:44:58+00:00"
+    },
+    {
+      "id": "cl_3e99651c12aa",
+      "topic_title": "MiniMax港股单月大涨逾61%，二级市场资金关注度升温",
+      "topic_tag": "融资与并购",
+      "synthesis": "港股12月升幅榜显示MiniMax股价单月上涨逾61%，并出现多笔大手买入，涉资数百万至千万港元。作为已上市AI大模型公司，其股价与成交异动反映市场对其模型商业化与估值预期的抬升，但盘中亦现跌超5%的波动。",
+      "key_points": [
+        "MiniMax港股12月大涨逾61%，登上升幅榜",
+        "出现多笔大手买入，涉资842万至1002万港元",
+        "股价波动反映市场对国产大模型商业化预期的分歧"
+      ],
+      "item_ids": [
+        "382489129a19c9e5",
+        "30256c6666f368c0",
+        "94afe2691c151f11"
+      ],
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "sources": [
+        "海外信源"
+      ],
+      "has_official": false,
+      "has_insight": false,
+      "item_count": 3,
+      "latest_at": "2026-12-31T07:15:00+00:00"
+    },
+    {
+      "id": "cl_f37e70ef2218",
+      "topic_title": "MiniMax盘中跌超5%并推网络安全方案，大模型双雄股价下挫",
+      "topic_tag": "商业化博弈",
+      "synthesis": "MiniMax港股盘中一度跌超5%，同期发布网络安全解决方案，将大模型能力延伸至安全防护场景。新浪报道称大模型双雄股价大幅下挫，市场对AI模型公司估值与商业化前景担忧升温，股价波动与新产品发布并行。",
+      "key_points": [
+        "MiniMax盘中跌超5%，同步推出网络安全解决方案",
+        "大模型双雄股价暴跌，市场担忧估值与商业化前景",
+        "大模型能力向安全防护场景延伸，探索新商业化路径"
+      ],
+      "item_ids": [
+        "5baa821404326676",
+        "77f9a31974a46b05",
+        "6b81fbb5c3038add"
+      ],
+      "companies": [
+        "MiniMax"
+      ],
+      "categories": [
+        "商业新闻",
+        "产品动态"
+      ],
+      "sources": [
+        "海外信源"
+      ],
+      "has_official": false,
+      "has_insight": false,
+      "item_count": 3,
+      "latest_at": "2026-12-31T02:22:20+00:00"
     },
     {
       "id": "cl_e9a709e63a8e",
-      "topic_title": "DeepSeek-R1 开源冲击硅谷算力高墙与差异化路线",
+      "topic_title": "DeepSeek-R1开源冲击硅谷算力高墙，低成本路线受关注",
       "topic_tag": "开源生态",
-      "synthesis": "新浪网报道 DeepSeek 开源 R1 推理模型，以远低于硅谷巨头的训练成本实现接近顶级模型的推理表现，被视为打破“百亿美金算力壁垒”的标志性事件。评论文章进一步主张中国 AI 应走差异化技术路线，以自主架构与工程效率突围。",
+      "synthesis": "DeepSeek开源R1推理模型以远低于硅谷巨头的训练成本实现接近顶级模型的推理表现，被视为打破“百亿美金算力壁垒”的标志性事件。评论文章进一步主张中国AI应走差异化技术路线，以自主架构与工程效率突围，而非在对手棋盘上落子。",
       "key_points": [
-        "R1 以低成本训练实现接近顶级推理表现，打破算力叙事",
-        "评论认为自主架构与工程效率是突围关键，而非在对手棋盘落子"
+        "R1以低成本训练实现接近顶级推理表现，打破算力壁垒叙事",
+        "开源策略推动低成本推理路线加速普及",
+        "评论认为中国AI应走差异化技术路线，强调自主架构与工程效率"
       ],
       "item_ids": [
         "d95f845f9ca50fcf",
@@ -1332,13 +1527,42 @@
       "latest_at": "2026-12-31T23:47:09+00:00"
     },
     {
-      "id": "cl_acb95a8bb85a",
-      "topic_title": "Anthropic 组织稳定性与政治影响力受关注",
-      "topic_tag": "高管变动",
-      "synthesis": "The Information 年度预测指出，Anthropic 到2027年可能失去一位联合创始人，反映高速扩张与商业化压力下核心团队稳定性存疑。另有 Hacker News 热议称美国众议院每位新任民主党议员均收到 Anthropic 员工政治捐款，引发对其政治游说与监管影响力的讨论。",
+      "id": "cl_26e26a42254c",
+      "topic_title": "阿里Qwen3-30B-A3B新版本与Qwen4-Max接入去中心化算力",
+      "topic_tag": "模型与分发",
+      "synthesis": "阿里通义千问发布Qwen3-30B-A3B新版本，该模型为30B总参数、3B激活参数的MoE架构，主打高性价比推理，预计在基准评测与推理效率上进一步优化。同时，阿里云旗舰模型Qwen4-Max被部署至Bittensor去中心化算力子网Chutes，成为该网络可调用的商用级模型之一。多源视角认为，阿里正通过高效MoE迭代与加密算力市场分发，探索推理供给与API分发新路径。",
       "key_points": [
-        "The Information 预测2027年前或失去一位联合创始人",
-        "新任民主党议员均获 Anthropic 员工政治捐款，游说影响力受关注"
+        "Qwen3-30B-A3B新版本为30B总参、3B激活MoE，主打高性价比推理",
+        "Qwen4-Max上线Bittensor子网Chutes，接入去中心化算力分发渠道",
+        "阿里探索去中心化推理供给与新的API分发路径，降低算力成本"
+      ],
+      "item_ids": [
+        "abd35f7e0d104501",
+        "809a6f47e8b394b5"
+      ],
+      "companies": [
+        "阿里"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "sources": [
+        "海外信源"
+      ],
+      "has_official": false,
+      "has_insight": false,
+      "item_count": 2,
+      "latest_at": "2026-12-31T20:51:17+00:00"
+    },
+    {
+      "id": "cl_acb95a8bb85a",
+      "topic_title": "Anthropic 组织与政治影响力：联合创始人流失预测与政治捐款",
+      "topic_tag": "高管与政治",
+      "synthesis": "The Information年度预测指出Anthropic到2027年可能失去一位联合创始人，反映高速扩张与商业化压力下核心团队稳定性存疑。同时Hacker News热议美国众议院每位新任民主党议员均收到Anthropic员工政治捐款，引发对其政治游说与监管影响力的讨论。",
+      "key_points": [
+        "The Information预测Anthropic 2027年前或失去一位联合创始人，组织变动风险上升",
+        "美众议院每位新任民主党议员均获Anthropic员工政治捐款，引发游说影响力讨论"
       ],
       "item_ids": [
         "555d48b60ccc89ee",
@@ -1360,102 +1584,43 @@
       "latest_at": "2026-12-31T19:12:00+00:00"
     },
     {
-      "id": "cl_4691f89ddf9d",
-      "topic_title": "Grok Bot 低价订阅与购物功能扩展，Agent 电商成商业化路径",
+      "id": "cl_87bc0e8c54aa",
+      "topic_title": "Anthropic企业级市场压制OpenAI，亏损与估值分化",
       "topic_tag": "商业化博弈",
-      "synthesis": "Grok Bot 以每月 8 美元的低价订阅方案缓慢铺开，同时其购物功能即将接入更多零售商店，从单一合作走向多商户接入。媒体认为 xAI 正以低价策略争夺消费级 AI 助手用户，并把 Agent 电商作为重要商业化路径，与 Grok 5 的 API 五折策略形成组合拳。",
+      "synthesis": "Seeking Alpha分析认为Anthropic在企业级API与编程场景持续抢占份额，Claude系列在安全性与长上下文上形成差异化，估值与商业化增速对OpenAI构成实质压力。同时Hacker News热议OpenAI单季亏损已超Anthropic历史累计亏损，凸显其算力与研发投入的激进程度，社区聚焦两家在烧钱速度与融资可持续性上的对比。",
       "key_points": [
-        "Grok Bot 月费 8 美元低价方案缓慢推送，瞄准消费级 AI 助手用户",
-        "购物功能从单一合作扩展至多商户接入，Agent 电商成商业化重点",
-        "低价订阅与 API 折扣并行，xAI 以价格战切入消费与开发者市场"
+        "Anthropic在企业级API与编程场景抢占份额，Claude安全性与长上下文形成差异化",
+        "OpenAI单季亏损规模超过Anthropic成立以来历史累计亏损",
+        "市场关注两家在烧钱速度、营收增长与融资可持续性上的分化"
       ],
       "item_ids": [
-        "ee657c7600169ea5",
-        "121d211f8521b5d5"
+        "bdf8aad25525ac1c",
+        "36efd64c822d7ab9"
       ],
       "companies": [
-        "Grok"
+        "Anthropic",
+        "OpenAI"
       ],
       "categories": [
-        "产品动态",
         "商业新闻"
       ],
       "sources": [
         "海外信源"
       ],
       "has_official": false,
-      "has_insight": false,
-      "item_count": 2,
-      "latest_at": "2026-12-31T16:30:07+00:00"
-    },
-    {
-      "id": "cl_dac7c360ee7a",
-      "topic_title": "DeepSeek-V4.1-Flash 推理提速与多平台分发",
-      "topic_tag": "新模型发布",
-      "synthesis": "华为昇腾650E 单卡解码 DeepSeek-V4.1-Flash 吞吐突破 5000 t/s，显示国产算力与 DeepSeek 新模型在推理侧的适配优化进展。同时 WorkBuddy 上线 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 限时免费，反映国产模型在第三方 Agent/办公平台上的 API 分发与价格竞争加剧。",
-      "key_points": [
-        "昇腾650E 单卡解码 V4.1-Flash 突破 5000 t/s，国产算力适配进展",
-        "WorkBuddy 限时免费开放 V4.1-Flash 与 GLM-5.3-Flash，API 价格竞争加剧"
-      ],
-      "item_ids": [
-        "08b7f4447b08f0b6",
-        "c660a81c54ad6f4f"
-      ],
-      "companies": [
-        "DeepSeek"
-      ],
-      "categories": [
-        "模型变更",
-        "商业新闻",
-        "产品动态"
-      ],
-      "sources": [
-        "凤凰网科技",
-        "海外信源"
-      ],
-      "has_official": false,
-      "has_insight": false,
-      "item_count": 2,
-      "latest_at": "2026-12-31T15:50:26+00:00"
-    },
-    {
-      "id": "cl_bb63a4efbf60",
-      "topic_title": "Anthropic 数据获取与用户数据导出：语料争夺与透明度",
-      "topic_tag": "隐私合规",
-      "synthesis": "虎嗅报道 Anthropic 被曝跨国采购约850吨纸质书并销毁扫描，用于获取训练语料，凸显 AI 巨头对高质量文本数据的争夺已延伸至实体书籍，并引发版权与数据来源合规争议。同时，Anthropic 开放 Claude 用户数据导出请求，回应监管压力下的数据可携带性与透明度要求。",
-      "key_points": [
-        "跨国采购约850吨纸质书销毁扫描，训练语料争夺延伸至实体书",
-        "开放 Claude 用户数据导出，回应数据可携带性与透明度要求"
-      ],
-      "item_ids": [
-        "c6d677a192fbf7e7",
-        "7ea54c33347e9726"
-      ],
-      "companies": [
-        "Anthropic"
-      ],
-      "categories": [
-        "商业新闻",
-        "产品动态"
-      ],
-      "sources": [
-        "虎嗅",
-        "海外信源"
-      ],
-      "has_official": false,
       "has_insight": true,
       "item_count": 2,
-      "latest_at": "2026-12-31T11:28:46+00:00"
+      "latest_at": "2026-12-31T17:22:32+00:00"
     },
     {
       "id": "cl_48e412fa75ef",
-      "topic_title": "腾讯 Personal Agent“小元”上线，跨App记忆暴露授权割裂",
+      "topic_title": "腾讯推出个人AI助手“小元”，跨App记忆与数据授权割裂待解",
       "topic_tag": "AI助手",
-      "synthesis": "腾讯上线个人AI助手“小元”，主打代办生活与工作事务，定位可执行任务的通用型个人助理，与元宝形成产品矩阵。实测可调取QQ音乐五年前虾米迁移歌单（401首），但因美团授权仅限“当前渠道订单”，无法读取历史外卖记录，暴露跨平台数据授权割裂问题。微信“小微”仍在灰度测试。",
+      "synthesis": "腾讯上线个人AI助手“小元”，主打代办生活与工作事务，定位通用型个人助理，与元宝形成产品矩阵。实测可调取QQ音乐五年前虾米迁移歌单（401首），但因美团授权仅限当前渠道订单，无法读取历史外卖记录，暴露跨平台数据授权割裂问题。微信“小微”仍在灰度测试，定位全民AI私人助理。媒体认为腾讯正补齐C端AI入口，但跨生态数据打通仍是关键挑战。",
       "key_points": [
-        "小元定位通用个人助理，代办生活与工作事务",
-        "可调取QQ音乐五年前歌单，但美团历史订单不可读",
-        "跨平台数据授权割裂，微信小微仍在灰度"
+        "小元定位可执行任务的通用个人助理，与元宝形成C端AI产品矩阵",
+        "实测跨App记忆可调取历史歌单，但美团授权限制暴露数据割裂",
+        "微信“小微”灰度测试中，定位全民AI私人助理，留存提升"
       ],
       "item_ids": [
         "693298d2b6aa13a0",
@@ -1478,13 +1643,12 @@
     },
     {
       "id": "cl_756d754a1aa4",
-      "topic_title": "OpenAI Codex 移动端实测：iPhone Duo 上复刻 iPod",
-      "topic_tag": "端侧开发",
-      "synthesis": "APPSO实测OpenAI Codex应用预览版，展示无需Mac即可在iPhone Duo上通过自然语言生成并运行App，作者以复刻iPod界面为例，聚焦移动端AI编程工具的实际可用性、交互流程与生成效果。报道体现Codex向手机端延伸的趋势，对端侧AI开发工具与手机生产力场景具有参考价值。",
+      "topic_title": "Codex 应用预览实测：iPhone Duo 上无需 Mac 复刻 iPod",
+      "topic_tag": "端侧与硬件",
+      "synthesis": "APPSO实测OpenAI Codex应用预览版，展示无需Mac即可在iPhone Duo上通过自然语言生成并运行App、复刻iPod界面的编程体验。文章聚焦移动端AI编程工具的实际可用性、交互流程与生成效果，体现Codex向手机端延伸的趋势，对端侧AI开发工具与手机生产力场景具有参考价值。",
       "key_points": [
-        "无需Mac，iPhone上自然语言生成并运行App",
-        "iPhone Duo复刻iPod，展示端侧AI编程可用性",
-        "Codex向手机端延伸，改写移动开发流程"
+        "无需Mac即可在iPhone上通过自然语言生成并运行App，复刻iPod界面",
+        "展示端侧AI编程工具对移动开发流程的改写潜力与交互可用性"
       ],
       "item_ids": [
         "5880ea1c1033ef68",
@@ -1506,13 +1670,13 @@
     },
     {
       "id": "cl_d0bb97f553a0",
-      "topic_title": "OpenAI 翁家翌提出“启发式学习”，炮轰具身智能训练公司",
-      "topic_tag": "模型范式",
+      "topic_title": "OpenAI 工程师翁家翌提出“启发式学习”，炮轰具身智能神经网络",
+      "topic_tag": "技术范式",
       "synthesis": "OpenAI研究工程师翁家翌提出强化学习新范式“启发式学习”（HL），主张由Coding Agent直接编写迭代程序代码替代神经网络反向传播与梯度下降，并称AGI或催生独立于神经网络的新型智能。他发文《用代码击败神经网络》，称训练具身神经网络的公司是“骗钱公司”，借助GPT-6.3 Astra仅用365B Python代码让仿真灵巧手连续转笔，1024次随机测试成功率达89.2%，引发全网复现挑战与HL是否算智能的争论。",
       "key_points": [
-        "启发式学习用Coding Agent替代梯度下降，主张代码即智能",
-        "365B代码让灵巧手转笔成功率89.2%，5KB复现浙大JEPA",
-        "炮轰具身智能训练公司“骗钱”，引发全网复现与争论"
+        "HL主张用Coding Agent编写迭代代码替代反向传播与梯度下降，引发是否算智能的争论",
+        "借助GPT-6.3 Astra以365B Python代码实现灵巧手转笔，1024次测试成功率89.2%",
+        "称训练具身神经网络的公司是“骗钱公司”，5KB代码可复现浙大JEPA演示"
       ],
       "item_ids": [
         "2838ae6476dc39c5",
@@ -1535,13 +1699,13 @@
     },
     {
       "id": "cl_1bc24779ebbd",
-      "topic_title": "阿里、腾讯、字节AI办公入口战：千亿算力与模型Scaling的GEO启示",
-      "topic_tag": "商业化博弈",
-      "synthesis": "多篇深度洞察拆解阿里、腾讯、字节在AI办公入口的竞争：三家以千亿级算力投入和模型Scaling为底座，争夺文档、会议、搜索等高频办公场景的默认入口。钉钉、飞书、企业微信密集集成大模型与Agent，企业渗透率提升但付费转化与真实效率增益仍待验证，入口卡位影响流量分发与商业化。",
+      "topic_title": "阿里、腾讯、字节AI办公入口战：千亿算力与GEO启示",
+      "topic_tag": "AI办公入口",
+      "synthesis": "多篇深度复盘阿里、腾讯、字节在AI办公入口的竞争：三家以千亿级算力投入和模型Scaling为底座，争夺文档、会议、搜索等高频办公场景的默认入口，钉钉、飞书、企业微信密集集成大模型与Agent能力。企业侧渗透率提升但付费转化与真实效率增益仍待验证，入口卡位对流量分发与商业化影响深远。",
       "key_points": [
-        "阿里、腾讯、字节以千亿算力与模型Scaling争夺AI办公默认入口",
-        "钉钉、飞书、企业微信密集集成Agent，企业渗透率提升但付费转化待验证",
-        "GEO视角：入口卡位决定流量分发与商业化，对手机端办公入口有借鉴意义"
+        "阿里、腾讯、字节以千亿级算力与模型Scaling争夺AI办公默认入口",
+        "钉钉、飞书、企业微信密集集成大模型与Agent能力",
+        "企业侧渗透率提升，但付费转化与真实效率增益仍待验证"
       ],
       "item_ids": [
         "51a7ee1ec16de6d7",
@@ -1567,12 +1731,13 @@
     },
     {
       "id": "cl_c3fa162f7d0a",
-      "topic_title": "DeepSeek 关联公司经营范围变更，商业化布局扩展",
+      "topic_title": "DeepSeek关联公司经营范围变更，商业化边界或扩展",
       "topic_tag": "公司组织变动",
-      "synthesis": "证券之星与36氪均报道 DeepSeek 关联公司完成经营范围变更，新增业务条目。媒体判断此举通常预示公司在商业化、算力或对外服务方向上扩展布局，但具体新增项目与主体名称尚未披露。",
+      "synthesis": "证券之星与36氪报道，DeepSeek关联公司完成经营范围变更，新增业务条目。工商信息调整通常预示公司在商业化、算力或对外服务方向上扩展布局，但具体新增项目与主体名称尚未披露。",
       "key_points": [
-        "关联公司工商信息调整，新增业务条目未披露",
-        "媒体解读为商业化、算力或对外服务方向扩展信号"
+        "DeepSeek关联公司完成经营范围变更，新增业务条目",
+        "变更或预示商业化、算力或对外服务方向扩展",
+        "具体新增项目与主体名称尚未披露"
       ],
       "item_ids": [
         "9ca316197f6998a4",
@@ -1595,43 +1760,14 @@
       "latest_at": "2026-12-31T08:29:46+00:00"
     },
     {
-      "id": "cl_90e2f4c6e819",
-      "topic_title": "阿里向北大捐赠Qoder万亿Token，校园Token普惠覆盖8000师生",
-      "topic_tag": "开源生态",
-      "synthesis": "阿里向北京大学捐赠Qoder智能体的万亿级Token资源，用于支持高校AI科研与教学；同时北大与阿里合作推进校园Token普惠计划，向师生开放通义大模型调用额度，目前已覆盖8000名师生。两则消息共同体现阿里通过学术渠道推广AI编程智能体与通义模型生态，布局开发者与教育场景。",
-      "key_points": [
-        "阿里向北大捐赠Qoder智能体万亿级Token资源，支持高校AI科研与教学。",
-        "校园Token普惠计划已覆盖8000名师生，开放通义大模型调用额度。",
-        "体现阿里借学术渠道推广AI编程智能体与通义模型生态，布局开发者入口。"
-      ],
-      "item_ids": [
-        "32517be13471b520",
-        "bf8a7f62ffe94338"
-      ],
-      "companies": [
-        "阿里"
-      ],
-      "categories": [
-        "商业新闻",
-        "产品动态"
-      ],
-      "sources": [
-        "海外信源"
-      ],
-      "has_official": false,
-      "has_insight": false,
-      "item_count": 2,
-      "latest_at": "2026-12-31T07:47:00+00:00"
-    },
-    {
       "id": "cl_b6ad4814124e",
       "topic_title": "AI电力饥渴难解，谷歌和Meta转向地下能源方案",
-      "topic_tag": "算力基建",
-      "synthesis": "报道称AI数据中心电力需求激增，谷歌和Meta开始探索地下能源方案（如地热）以缓解供电瓶颈。这反映大模型算力扩张正倒逼能源基建创新，也凸显两家公司在AI基础设施上的长期投入压力，能源正成为AI竞争的新变量。",
+      "topic_tag": "能源基建",
+      "synthesis": "面对AI数据中心激增的电力需求，谷歌和Meta开始探索地下能源方案，包括地热等地下资源供电，以缓解供电瓶颈。此举反映大模型算力扩张正倒逼能源基建创新，也凸显两家公司在AI基础设施上的长期投入压力，能源正成为AI竞争的新变量。",
       "key_points": [
-        "AI数据中心电力需求激增，谷歌和Meta探索地下能源（地热等）供电",
+        "AI数据中心电力需求激增，谷歌和Meta探索地热等地下能源供电",
         "算力扩张倒逼能源基建创新，电力瓶颈成AI竞争新变量",
-        "对手机行业启示：端侧AI可缓解云端算力与电力压力，但训练侧能源约束长期存在"
+        "两家公司在AI基础设施上的长期投入压力持续加大"
       ],
       "item_ids": [
         "201c62c66932cc68",
@@ -1653,14 +1789,75 @@
       "latest_at": "2026-12-31T07:23:14+00:00"
     },
     {
-      "id": "cl_87640a5b2dd2",
-      "topic_title": "豆包澄清 Seedance 推理未用华为昇腾，主要依赖老旧芯片",
-      "topic_tag": "算力供应链",
-      "synthesis": "针对外界猜测字节Seedance视频生成模型推理使用华为昇腾芯片，豆包方面澄清称实际主要使用老旧芯片，并否认新获国产算力用于Seedance。该表态反映国产大模型推理算力供应链的敏感性与舆论关注，也凸显国产芯片适配进展仍是行业焦点。",
+      "id": "cl_565cb6984876",
+      "topic_title": "AI办公PC客户端月活前三：腾讯、百度、DeepSeek",
+      "topic_tag": "AI办公入口",
+      "synthesis": "虎嗅报道AI办公PC客户端月活排名前三为腾讯、百度与DeepSeek，显示DeepSeek在桌面端办公场景的用户规模已进入第一梯队，腾讯AI办公产品同样保持领先。同期腾讯WorkBuddy限时免费开放DeepSeek-V4.1-Flash与GLM-5.3-Flash，以低价Flash模型吸引办公用户，反映国产模型在Agent办公入口的渠道竞争加剧。",
       "key_points": [
-        "豆包否认Seedance推理使用华为昇腾，称主要依赖老旧芯片。",
-        "澄清新获国产算力不用于Seedance，相关传闻不实。",
-        "反映国产大模型推理算力供应链敏感，国产芯片适配进展受关注。"
+        "AI办公PC客户端月活前三为腾讯、百度、DeepSeek",
+        "DeepSeek桌面端办公用户规模进入第一梯队",
+        "腾讯WorkBuddy限免开放DeepSeek-V4.1-Flash与GLM-5.3-Flash，渠道竞争加剧"
+      ],
+      "item_ids": [
+        "dbb26dc1ebd4cdcc",
+        "a62ab14a84da8ac5"
+      ],
+      "companies": [
+        "腾讯",
+        "DeepSeek"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻",
+        "模型变更"
+      ],
+      "sources": [
+        "虎嗅",
+        "海外信源"
+      ],
+      "has_official": false,
+      "has_insight": true,
+      "item_count": 2,
+      "latest_at": "2026-12-31T05:17:46+00:00"
+    },
+    {
+      "id": "cl_c07d7ddf1694",
+      "topic_title": "腾讯WorkBuddy与腾讯会议加码AI办公，争夺企业生产力入口",
+      "topic_tag": "AI办公",
+      "synthesis": "腾讯推出WorkBuddy，定位AI办公新入口，整合文档与任务处理能力，被视为AI Agent办公场景的落地尝试，与字节豆包、阿里通义争夺企业办公流量。同时腾讯会议强化会议上下文理解，将纪要、任务提取与知识沉淀整合为AI生产力工具。全员信称WorkBuddy为AI企业办公行业第一，显示腾讯正加速办公场景AI化。",
+      "key_points": [
+        "WorkBuddy定位AI办公入口，整合文档与任务处理，对标豆包、通义",
+        "腾讯会议从音视频工具转型AI生产力助手，深耕会议上下文",
+        "全员信称WorkBuddy为AI企业办公行业第一，办公场景成商业化重点"
+      ],
+      "item_ids": [
+        "88cb42fdc3a39380",
+        "703dfd0504f86957"
+      ],
+      "companies": [
+        "腾讯"
+      ],
+      "categories": [
+        "产品动态"
+      ],
+      "sources": [
+        "36kr",
+        "海外信源"
+      ],
+      "has_official": false,
+      "has_insight": false,
+      "item_count": 2,
+      "latest_at": "2026-12-31T04:48:00+00:00"
+    },
+    {
+      "id": "cl_87640a5b2dd2",
+      "topic_title": "豆包澄清Seedance算力分配：未用华为昇腾，依赖老旧芯片",
+      "topic_tag": "算力供应链",
+      "synthesis": "针对字节新获国产算力用于Seedance的传闻，豆包方面回应称相关资源不会用于视频生成模型Seedance，并澄清其推理主要依赖老旧芯片，否认与华为昇腾的算力合作。该表态反映国产大模型推理算力供应链的敏感性与舆论关注。",
+      "key_points": [
+        "豆包否认Seedance使用华为昇腾芯片，称主要依赖老旧芯片",
+        "字节新获国产算力不用于Seedance视频生成模型",
+        "国产算力适配与分配成为大模型推理供应链敏感议题"
       ],
       "item_ids": [
         "2c6bb94ff0e92ae7",
@@ -1682,11 +1879,12 @@
     },
     {
       "id": "cl_fd18e0d9711f",
-      "topic_title": "小米徕卡 AI 影像“传奇一瞬”成行业对标焦点",
+      "topic_title": "小米徕卡深化AI影像合作，“传奇一瞬”成行业对标方案",
       "topic_tag": "产品体验",
-      "synthesis": "小米与徕卡合作继续深化，AI 影像方案“传奇一瞬”成为行业对标对象，多家厂商着手跟进。两条报道共同显示，端侧 AI 影像正成为手机差异化竞争焦点，算法与影像调校成为旗舰机卖点。",
+      "synthesis": "小米与徕卡合作继续深化，AI影像方案“传奇一瞬”成为行业对标对象，多家厂商着手跟进。该动态显示端侧AI影像正成为手机差异化竞争焦点，端侧算法与影像调校成为旗舰机卖点。",
       "key_points": [
-        "“传奇一瞬”方案被同行跟进对标，AI 影像成差异化焦点",
+        "小米徕卡AI影像方案“传奇一瞬”被同行对标跟进",
+        "端侧AI影像成为手机差异化竞争焦点",
         "端侧算法与影像调校成为旗舰机核心卖点"
       ],
       "item_ids": [
@@ -1709,12 +1907,13 @@
     },
     {
       "id": "cl_aefb528b642d",
-      "topic_title": "港股AI概念股分化：智谱与MiniMax反弹，阿里跌逾1%",
-      "topic_tag": "二级市场",
-      "synthesis": "AASTOCKS等报道港股恒指低开150点，AI概念股分化：智谱及MiniMax股价反弹，阿里跌逾1%。反映市场对国产大模型公司估值与商业化预期的短期波动，MiniMax上市后交易活跃度受关注，但未披露具体业务进展。",
+      "topic_title": "港股 AI 概念股分化：智谱、MiniMax 反弹，阿里走低",
+      "topic_tag": "二级市场波动",
+      "synthesis": "港股恒指低开 150 点，AI 概念股表现分化：智谱与 MiniMax 股价反弹，阿里跌逾 1%。报道反映市场对国产大模型公司估值与商业化预期的短期波动，MiniMax 上市后交易活跃度受到资金关注，但未披露具体业务进展。",
       "key_points": [
-        "港股恒指低开150点，智谱与MiniMax股价反弹，阿里跌逾1%。",
-        "市场对国产大模型公司估值与商业化预期出现短期波动，MiniMax上市后交易活跃。"
+        "恒指低开 150 点，智谱与 MiniMax 反弹，阿里跌逾 1%，AI 概念股分化",
+        "MiniMax 上市后交易活跃度受关注，市场对国产大模型估值预期波动",
+        "报道未披露具体业务进展，短期股价更多反映资金情绪与商业化预期"
       ],
       "item_ids": [
         "394640657f52b8ac",
@@ -1741,8 +1940,8 @@
       "topic_tag": "产品体验",
       "synthesis": "知乎专栏介绍一款开源 AI 播客生成工具，可替代国内无法访问的谷歌 NotebookLM，支持将文档、网页等资料转成双人对话式音频播客，面向内容创作者与知识工作者，强调本地部署与开源可定制。",
       "key_points": [
-        "开源工具替代国内不可用的 NotebookLM，支持文档转双人播客",
-        "强调本地部署与开源可定制，面向内容创作者"
+        "谷歌 NotebookLM 国内不可用，开源 AI 播客生成工具成为替代方案",
+        "支持文档、网页转双人对话音频，强调本地部署与开源可定制"
       ],
       "item_ids": [
         "d12e2d7677df226e"
@@ -1762,41 +1961,14 @@
       "latest_at": "2026-12-31T20:59:22+00:00"
     },
     {
-      "id": "cl_4291b90f891f",
-      "topic_title": "阿里Qwen3-30B-A3B新版本发布，主打高性价比MoE推理",
-      "topic_tag": "新模型发布",
-      "synthesis": "阿里通义千问推出Qwen3-30B-A3B新版本，该模型采用30B总参数、3B激活参数的MoE架构，主打高性价比推理。新版本预计在基准评测与推理效率上进一步优化，具体跑分与开源权重细节待官方披露。该路线延续阿里以稀疏激活降低推理成本、适配端侧与云端部署的策略。",
-      "key_points": [
-        "Qwen3-30B-A3B新版本为30B总参数、3B激活参数的MoE架构，主打高性价比推理。",
-        "预计基准评测与推理效率进一步优化，具体跑分与开源权重细节待官方披露。",
-        "稀疏激活路线延续阿里降低推理成本、兼顾云端与端侧部署的策略。"
-      ],
-      "item_ids": [
-        "abd35f7e0d104501"
-      ],
-      "companies": [
-        "阿里"
-      ],
-      "categories": [
-        "模型变更"
-      ],
-      "sources": [
-        "海外信源"
-      ],
-      "has_official": false,
-      "has_insight": false,
-      "item_count": 1,
-      "latest_at": "2026-12-31T20:51:17+00:00"
-    },
-    {
       "id": "cl_4d0f855d754c",
-      "topic_title": "Meta AI部门裁员诉讼推进，法院未发禁令",
-      "topic_tag": "组织调整",
-      "synthesis": "美国法院裁定不对Meta AI部门裁员发出禁令，相关诉讼继续推进。此前Meta在AI组织重组中裁撤部分团队，此次裁决意味着裁员可按计划执行，反映其AI战略转向与组织收缩的持续影响，也加剧AI团队内部的不稳定预期。",
+      "topic_title": "Meta AI裁员诉讼未获禁令，组织收缩继续",
+      "topic_tag": "组织变动",
+      "synthesis": "美国法院裁定不对Meta AI部门裁员发出禁令，相关诉讼继续推进。此前Meta在AI组织重组中裁撤部分团队，此次裁决意味着裁员可按计划执行。结合超级智能实验室高薪挖人后的团队磨合与模型进度落差，多源视角认为Meta AI战略正从扩张转向组织收缩与效率优先，后续需关注团队稳定性与研发节奏。",
       "key_points": [
-        "美国法院未对Meta AI部门裁员发出禁令，裁员可按计划执行",
-        "Meta在AI组织重组中裁撤部分团队，诉讼仍在推进",
-        "裁决反映Meta AI战略转向与组织收缩，或影响团队稳定性"
+        "法院未对Meta AI裁员发出禁令，裁员可按计划执行，诉讼继续推进",
+        "Meta AI组织重组中裁撤部分团队，反映战略转向与组织收缩",
+        "高薪挖人后团队磨合与模型进度落差，内部预期管理压力上升"
       ],
       "item_ids": [
         "1d77cf563193ed31"
@@ -1817,23 +1989,21 @@
       "latest_at": "2026-12-31T20:17:34+00:00"
     },
     {
-      "id": "cl_53221c9ad042",
-      "topic_title": "阿里云Qwen4-Max接入Bittensor子网Chutes，探索去中心化推理分发",
-      "topic_tag": "商业化博弈",
-      "synthesis": "阿里云旗舰大模型Qwen4-Max被部署至Bittensor去中心化算力子网Chutes，成为该网络可调用的商用级模型之一。此举意味着阿里模型开始接入加密算力市场分发渠道，探索去中心化推理供给与新的API分发路径，反映头部厂商在算力供给与模型分发渠道上的多元化尝试。",
+      "id": "cl_1a20eb65e26d",
+      "topic_title": "谷歌 AI 竞赛轻视用户同意，隐私合规失误代价 10 亿美元",
+      "topic_tag": "隐私合规",
+      "synthesis": "Hacker News 讨论指出，谷歌在 AI 竞赛中将用户同意视为“减速带”，相关隐私合规失误造成约 10 亿美元损失，反映其在 AI 产品推进与用户数据授权之间的治理失衡。",
       "key_points": [
-        "Qwen4-Max部署至Bittensor子网Chutes，成为该网络可调用的商用级模型之一。",
-        "阿里模型首次接入加密算力市场分发渠道，探索去中心化推理供给与API新路径。",
-        "反映头部厂商在算力供给与模型分发渠道上的多元化布局。"
+        "谷歌在 AI 竞赛中轻视用户同意，隐私合规失误造成约 10 亿美元损失",
+        "反映 AI 产品推进与用户数据授权之间的治理失衡"
       ],
       "item_ids": [
-        "809a6f47e8b394b5"
+        "0c132d55f4d3b85f"
       ],
       "companies": [
-        "阿里"
+        "谷歌"
       ],
       "categories": [
-        "模型变更",
         "商业新闻"
       ],
       "sources": [
@@ -1842,44 +2012,44 @@
       "has_official": false,
       "has_insight": false,
       "item_count": 1,
-      "latest_at": "2026-12-31T19:40:18+00:00"
+      "latest_at": "2026-12-31T19:27:22+00:00"
     },
     {
-      "id": "cl_3522f2cab288",
-      "topic_title": "Meta开源flow_matching库更新，支持连续与离散流匹配",
-      "topic_tag": "开源生态",
-      "synthesis": "Meta官方GitHub仓库facebookresearch/flow_matching更新，提供PyTorch实现的连续与离散流匹配算法，并附文本与图像两种模态的实用示例，可用于生成模型训练与扩散类研究。该更新延续Meta在生成式AI基础工具链上的开源投入，为研究者提供流匹配训练参考实现。",
+      "id": "cl_36baa18bbc0d",
+      "topic_title": "华为昇腾650E适配DeepSeek-V4.1-Flash，单卡解码破5000 t/s",
+      "topic_tag": "端侧与硬件",
+      "synthesis": "华为昇腾650E推理提速，DeepSeek-V4.1-Flash单卡解码吞吐突破5000 t/s，显示国产算力与DeepSeek新模型在推理侧的适配优化进展。该进展对国产芯片承载大模型推理、降低部署成本具有参考意义。",
       "key_points": [
-        "Meta开源flow_matching库更新，提供PyTorch实现的连续与离散流匹配算法",
-        "附文本与图像两种模态实用示例，可用于生成模型训练与扩散类研究",
-        "延续Meta在生成式AI基础工具链上的开源投入，仓库约4892星"
+        "昇腾650E单卡解码DeepSeek-V4.1-Flash突破5000 t/s",
+        "国产算力与DeepSeek新模型推理适配优化取得进展",
+        "高吞吐推理有助于降低大模型部署成本"
       ],
       "item_ids": [
-        "bad8bd0fe7f00d8e"
+        "08b7f4447b08f0b6"
       ],
       "companies": [
-        "Meta"
+        "DeepSeek"
       ],
       "categories": [
-        "模型变更"
+        "模型变更",
+        "商业新闻"
       ],
       "sources": [
-        "开源一手"
+        "凤凰网科技"
       ],
       "has_official": false,
       "has_insight": false,
       "item_count": 1,
-      "latest_at": "2026-12-31T13:50:57+00:00"
+      "latest_at": "2026-12-31T15:50:26+00:00"
     },
     {
       "id": "cl_34c8605ff07e",
       "topic_title": "MatterBench 材料科学基准发布，GPT 6.3 Astra 通过率仅37.5%",
-      "topic_tag": "科学评测",
+      "topic_tag": "模型评测",
       "synthesis": "清华电子系、诺奖得主团队与上海AI实验室联合发布材料领域科学评测基准MatterBench，测试AI独立开展材料研究能力。结果显示GPT 6.3 Astra通过率仅37.5%，暴露前沿模型在科学发现任务上的明显短板。",
       "key_points": [
-        "清华、诺奖团队与上海AI实验室联合发布MatterBench",
-        "GPT 6.3 Astra通过率仅37.5%，科学发现能力不足",
-        "材料领域独立研究评测，暴露前沿模型短板"
+        "MatterBench由清华、诺奖得主团队与上海AI实验室联合发布",
+        "GPT 6.3 Astra通过率仅37.5%，暴露前沿模型科学发现任务短板"
       ],
       "item_ids": [
         "d88dba59cf62800e"
@@ -1899,14 +2069,67 @@
       "latest_at": "2026-12-31T13:27:37+00:00"
     },
     {
-      "id": "cl_45e437737a11",
-      "topic_title": "腾讯云专家谈AI时代攻防失衡：黑客已用Agent，企业仍跑旧代码",
-      "topic_tag": "安全攻防",
-      "synthesis": "腾讯云安全专家指出，攻击方已普遍使用AI Agent自动化渗透，而大量企业仍运行二十年前的遗留代码，攻防能力严重失衡，呼吁企业加速安全体系与AI能力升级。",
+      "id": "cl_6b80268560fb",
+      "topic_title": "OpenAI 广告商业化收紧：ChatGPT 广告禁用 Instagram 链接",
+      "topic_tag": "商业化博弈",
+      "synthesis": "OpenAI更新规则，禁止在ChatGPT广告中使用Instagram链接，反映其在广告商业化推进中对内容与链接合规的收紧，是ChatGPT广告业务的重要政策调整。",
       "key_points": [
-        "攻击方已用AI Agent自动化渗透",
-        "企业仍运行二十年前遗留代码，攻防失衡",
-        "呼吁加速安全体系与AI能力升级"
+        "ChatGPT广告禁用Instagram链接，广告商业化合规收紧",
+        "政策调整反映OpenAI在广告业务扩张中的内容与链接管控"
+      ],
+      "item_ids": [
+        "4d3be85d3e6f19be"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "商业新闻",
+        "产品动态"
+      ],
+      "sources": [
+        "海外信源"
+      ],
+      "has_official": false,
+      "has_insight": false,
+      "item_count": 1,
+      "latest_at": "2026-12-31T12:41:00+00:00"
+    },
+    {
+      "id": "cl_1266f89194a5",
+      "topic_title": "Anthropic 数据语料争夺：跨国采购850吨纸质书销毁扫描",
+      "topic_tag": "数据与版权",
+      "synthesis": "虎嗅报道Anthropic跨国采购约850吨纸质书并销毁扫描，用于获取训练语料。此举凸显AI巨头对高质量文本数据的争夺已延伸至实体书籍，也引发版权与数据来源合规方面的争议。",
+      "key_points": [
+        "采购约850吨纸质书销毁扫描，凸显高质量文本数据争夺白热化",
+        "实体书籍来源与销毁行为引发版权及数据合规争议"
+      ],
+      "item_ids": [
+        "c6d677a192fbf7e7"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "sources": [
+        "虎嗅"
+      ],
+      "has_official": false,
+      "has_insight": true,
+      "item_count": 1,
+      "latest_at": "2026-12-31T11:28:46+00:00"
+    },
+    {
+      "id": "cl_45e437737a11",
+      "topic_title": "腾讯云专家警示AI时代攻防失衡：黑客已用Agent，企业仍跑旧代码",
+      "topic_tag": "AI安全",
+      "synthesis": "腾讯云安全专家指出，攻击方已普遍使用AI Agent自动化渗透，而大量企业仍运行二十年前的遗留代码，攻防能力严重失衡，呼吁企业加速安全体系与AI能力升级。该观点反映AI Agent在网络安全领域的双刃剑效应，对手机与端侧安全亦有警示意义。",
+      "key_points": [
+        "攻击方已普遍使用AI Agent自动化渗透，防御方仍依赖遗留系统",
+        "大量企业运行二十年前代码，攻防能力差距持续扩大",
+        "呼吁企业加速安全体系与AI能力升级，端侧安全同样面临挑战"
       ],
       "item_ids": [
         "1a6fcbcd89a187a1"
@@ -1926,96 +2149,40 @@
       "latest_at": "2026-12-31T10:26:08+00:00"
     },
     {
-      "id": "cl_47b86e699f8b",
-      "topic_title": "特斯拉 FSD V15.2 演示语音唤醒 Grok 自动泊车",
-      "topic_tag": "端侧与硬件",
-      "synthesis": "特斯拉 FSD V15.2 演示中，车主通过语音唤醒 Grok 完成自动泊出车位，展示 Grok 与车载智驾系统的语音交互集成。该案例指向端侧 AI 助手在汽车场景落地，结合 Grok 5 的低延迟优化，为手机与车机端侧集成提供参考。",
+      "id": "cl_d22a6a04aa6f",
+      "topic_title": "Anthropic 成微软新型对手，AI原生公司冲击平台级竞争",
+      "topic_tag": "竞争格局",
+      "synthesis": "Business Insider分析指出，Anthropic正以企业级AI与Claude生态对微软形成新型竞争，尤其在云与办公场景与微软Copilot及Azure模型服务正面交锋。核心判断是AI原生公司正从模型供应商演变为平台级对手，重塑微软的AI护城河。",
       "key_points": [
-        "FSD V15.2 演示语音唤醒 Grok 完成自动泊出车位，验证车载语音交互集成",
-        "Grok 与特斯拉智驾系统联动，指向端侧 AI 助手在汽车场景落地",
-        "低延迟对话优化或为手机与车机端侧实时交互铺路"
+        "Anthropic在企业级AI与Claude生态上与微软Copilot、Azure正面交锋",
+        "AI原生公司从模型供应商演变为平台级对手，重塑微软AI护城河"
       ],
       "item_ids": [
-        "c33c1136c4911d52"
+        "9efb02c2138079a2"
       ],
       "companies": [
-        "Grok"
-      ],
-      "categories": [
-        "产品动态"
-      ],
-      "sources": [
-        "新浪网"
-      ],
-      "has_official": false,
-      "has_insight": false,
-      "item_count": 1,
-      "latest_at": "2026-12-31T09:49:32+00:00"
-    },
-    {
-      "id": "cl_a84822a43946",
-      "topic_title": "阿里妈妈发布年度AI经营关键词，解读2027年电商增量方向",
-      "topic_tag": "商业化博弈",
-      "synthesis": "阿里妈妈发布年度AI经营关键词，围绕2027年增量方向阐述AI在电商营销、投放与经营决策中的应用路径。该洞察体现阿里在商业化场景中推进AI落地的战略判断，将AI能力与广告投放、商家经营效率直接挂钩，是阿里AI变现路径的重要信号。",
-      "key_points": [
-        "阿里妈妈年度AI经营关键词聚焦2027年增量方向，覆盖电商营销、投放与经营决策。",
-        "体现阿里在商业化场景推进AI落地的战略判断，将AI与广告投放效率直接挂钩。",
-        "是观察阿里AI变现路径与商家经营工具演进的重要信号。"
-      ],
-      "item_ids": [
-        "fb607521a24b550b"
-      ],
-      "companies": [
-        "阿里"
-      ],
-      "categories": [
-        "商业新闻",
-        "产品动态"
-      ],
-      "sources": [
-        "搜狐网"
-      ],
-      "has_official": false,
-      "has_insight": true,
-      "item_count": 1,
-      "latest_at": "2026-12-31T08:44:58+00:00"
-    },
-    {
-      "id": "cl_52eca0dc7cfa",
-      "topic_title": "2027年AI芯片展望：谷歌TPU产量或追平英伟达，OpenAI百亿美元采购",
-      "topic_tag": "算力基建",
-      "synthesis": "知乎专栏预测2027年AI芯片格局：谷歌TPU产量有望追平英伟达，OpenAI则计划投入约百亿美元采购算力芯片。反映头部AI公司自研与外部采购并行的算力军备竞赛，TPU与GPU的竞争将影响AI基础设施成本结构。",
-      "key_points": [
-        "2027年谷歌TPU产量有望追平英伟达，自研芯片挑战GPU霸主",
-        "OpenAI计划约百亿美元采购算力芯片，外部采购与自研并行",
-        "算力军备竞赛影响AI基础设施成本，对端侧芯片布局有间接启示"
-      ],
-      "item_ids": [
-        "0c4bcd89bd0b2614"
-      ],
-      "companies": [
-        "谷歌",
-        "OpenAI"
+        "Anthropic"
       ],
       "categories": [
         "商业新闻"
       ],
       "sources": [
-        "知乎"
+        "海外信源"
       ],
       "has_official": false,
       "has_insight": true,
       "item_count": 1,
-      "latest_at": "2026-12-31T08:17:50+00:00"
+      "latest_at": "2026-12-31T10:00:00+00:00"
     },
     {
       "id": "cl_44289b45f291",
-      "topic_title": "卢伟冰：小米明年重点关注内存价格与 AI 应用进展",
+      "topic_title": "卢伟冰：小米明年重点关注内存价格与AI应用进展",
       "topic_tag": "商业新闻",
-      "synthesis": "小米总裁卢伟冰表示明年将重点关注三大话题，包括内存价格走势与 AI 应用进展。媒体分析，内存涨价直接关系手机 BOM 成本与定价策略，AI 应用进展则指向端侧模型与澎湃 OS 的落地节奏。",
+      "synthesis": "小米总裁卢伟冰表示明年将重点关注内存价格走势与AI应用进展。内存涨价直接关系手机BOM成本与定价策略，AI应用进展则指向端侧模型与澎湃OS的落地节奏，反映小米对成本与AI体验的双重关注。",
       "key_points": [
-        "内存价格走势直接影响手机 BOM 成本与定价策略",
-        "AI 应用进展指向端侧模型与澎湃 OS 落地节奏"
+        "内存价格走势直接影响手机BOM成本与定价策略",
+        "AI应用进展指向端侧模型与澎湃OS落地节奏",
+        "小米将成本管控与AI体验并列为明年重点"
       ],
       "item_ids": [
         "794d933f56d2adf3"
@@ -2038,12 +2205,12 @@
     {
       "id": "cl_38183919f4e3",
       "topic_title": "2027年大厂AI四场硬仗：入口、算力、模型与Scaling",
-      "topic_tag": "行业格局",
-      "synthesis": "文章分析2027年大厂AI竞争将围绕入口、算力、模型和Scaling四条主线展开，指出阿里等厂商需在超级App入口、自研算力、模型迭代与规模化训练上同时投入。判断行业进入重资本与生态卡位阶段，竞争焦点从单点模型能力转向入口与算力的系统性卡位。",
+      "topic_tag": "行业趋势",
+      "synthesis": "深度文章分析2027年大厂AI竞争将围绕入口、算力、模型和Scaling四条主线展开，指出阿里等厂商需在超级App入口、自研算力、模型迭代与规模化训练上同时投入。文章判断行业进入重资本与生态卡位阶段，单一模型优势难以持续，入口与算力卡位将决定商业化上限，对手机端侧AI入口争夺亦有启示。",
       "key_points": [
-        "2027年大厂AI竞争围绕入口、算力、模型与Scaling四条主线展开。",
-        "阿里等厂商需在超级App入口、自研算力、模型迭代与规模化训练上同时投入。",
-        "行业进入重资本与生态卡位阶段，竞争从单点模型能力转向系统性卡位。"
+        "2027年大厂AI竞争聚焦入口、算力、模型与Scaling四条主线",
+        "阿里等厂商需在超级App入口、自研算力与规模化训练同时重投入",
+        "行业进入重资本与生态卡位阶段，入口与算力决定商业化上限"
       ],
       "item_ids": [
         "a9703920d9d9a29b"
@@ -2064,13 +2231,13 @@
     },
     {
       "id": "cl_19b1fbe87679",
-      "topic_title": "字节 Seed 发布世界模型 SeedWorld，鼠标轨迹控制 4D 场景",
-      "topic_tag": "世界模型",
-      "synthesis": "字节跳动Seed团队发布世界模型SeedWorld，用户可用鼠标绘制轨迹直接控制4D场景生成，支持动态环境模拟，主要面向机器人训练与具身智能数据合成，降低真实采集成本。该发布显示字节在具身智能与生成式世界模型方向的前沿布局。",
+      "topic_title": "字节Seed发布世界模型SeedWorld，支持4D场景控制",
+      "topic_tag": "新模型发布",
+      "synthesis": "字节跳动Seed团队发布世界模型SeedWorld，用户可通过鼠标绘制轨迹直接控制4D场景生成，支持动态环境模拟，主要面向机器人训练与具身智能数据合成，旨在降低真实数据采集成本。该模型展示了字节在具身智能基础模型上的布局。",
       "key_points": [
-        "SeedWorld支持鼠标画轨迹控制4D场景，面向机器人训练与具身智能数据合成。",
-        "核心价值在于降低真实环境数据采集成本，加速具身智能训练。",
-        "字节Seed团队持续加码世界模型，与豆包大模型形成前沿技术矩阵。"
+        "鼠标轨迹控制4D场景生成，支持动态环境模拟",
+        "面向机器人训练与具身智能数据合成，降低采集成本",
+        "字节Seed团队持续加码世界模型与具身智能基础研究"
       ],
       "item_ids": [
         "3995b47d3e75edba"
@@ -2091,43 +2258,14 @@
       "latest_at": "2026-12-31T05:35:02+00:00"
     },
     {
-      "id": "cl_1258e8144535",
-      "topic_title": "AI办公PC客户端月活前三：腾讯、百度、DeepSeek",
-      "topic_tag": "产品体验",
-      "synthesis": "虎嗅报道AI办公PC客户端月活排名前三为腾讯、百度与DeepSeek，显示DeepSeek在桌面端办公场景的用户规模已进入第一梯队，腾讯AI办公产品同样保持领先。该排名反映国产AI办公入口竞争格局，DeepSeek凭借模型能力在桌面端快速起量。",
-      "key_points": [
-        "AI办公PC客户端月活前三为腾讯、百度、DeepSeek",
-        "DeepSeek桌面端办公用户规模进入第一梯队，腾讯保持领先",
-        "对手机行业启示：AI办公入口竞争从移动端延伸至PC端，跨端协同成关键"
-      ],
-      "item_ids": [
-        "dbb26dc1ebd4cdcc"
-      ],
-      "companies": [
-        "腾讯",
-        "DeepSeek"
-      ],
-      "categories": [
-        "产品动态",
-        "商业新闻"
-      ],
-      "sources": [
-        "虎嗅"
-      ],
-      "has_official": false,
-      "has_insight": true,
-      "item_count": 1,
-      "latest_at": "2026-12-31T05:17:46+00:00"
-    },
-    {
       "id": "cl_bb5771b09987",
       "topic_title": "Qwen-Audio-4对比Grok Voice 3.0：包月制与待机计费之争",
-      "topic_tag": "商业化博弈",
-      "synthesis": "OrcaRouter对比阿里Qwen-Audio-4与Grok Voice 3.0语音模型，前者采用固定费率包月，后者按待机时长计费，分析两种语音API定价模式对开发者的成本差异。定价模式差异将影响语音AI在端侧与云端的部署选择。",
+      "topic_tag": "语音模型定价",
+      "synthesis": "OrcaRouter对比阿里Qwen-Audio-4与Grok Voice 3.0语音模型，前者采用固定费率包月，后者按待机时长计费，分析两种语音API定价模式对开发者的成本差异。该对比反映语音模型商业化中计费策略的分化，包月制与按待机计费的选择将直接影响开发者采用意愿与成本结构。",
       "key_points": [
         "Qwen-Audio-4采用固定费率包月，Grok Voice 3.0按待机时长计费",
-        "两种语音API定价模式对开发者成本差异显著，影响部署选择",
-        "对手机行业启示：语音AI计费模式影响端侧语音助手成本结构"
+        "两种语音API定价模式对开发者成本差异显著",
+        "语音模型商业化计费策略分化，影响开发者采用意愿"
       ],
       "item_ids": [
         "43f4ea3e3de849c8"
@@ -2149,43 +2287,14 @@
       "latest_at": "2026-12-31T04:09:00+00:00"
     },
     {
-      "id": "cl_1f38eff23a54",
-      "topic_title": "腾讯WorkBuddy限免上线DeepSeek-V4.1-Flash与GLM-5.3-Flash",
-      "topic_tag": "开源生态",
-      "synthesis": "腾讯WorkBuddy宣布限时免费开放DeepSeek-V4.1-Flash与GLM-5.3-Flash两款模型调用，以低价Flash模型吸引办公用户。此举反映国产模型在Agent办公入口的渠道竞争，腾讯通过聚合第三方模型降低用户使用门槛，加速AI办公场景渗透。",
-      "key_points": [
-        "腾讯WorkBuddy限免开放DeepSeek-V4.1-Flash与GLM-5.3-Flash调用",
-        "低价Flash模型成Agent办公入口获客手段，国产模型渠道竞争加剧",
-        "对手机行业启示：模型聚合与限免策略可快速拉动AI应用用户增长"
-      ],
-      "item_ids": [
-        "a62ab14a84da8ac5"
-      ],
-      "companies": [
-        "DeepSeek",
-        "腾讯"
-      ],
-      "categories": [
-        "模型变更",
-        "产品动态"
-      ],
-      "sources": [
-        "海外信源"
-      ],
-      "has_official": false,
-      "has_insight": false,
-      "item_count": 1,
-      "latest_at": "2026-12-31T03:49:46+00:00"
-    },
-    {
       "id": "cl_3dda9cdfe658",
-      "topic_title": "月之暗面上线 Kimi 生命科学套件，向医疗垂直场景延伸",
-      "topic_tag": "垂直行业",
-      "synthesis": "月之暗面宣布上线“Kimi生命科学”套件，面向医疗健康场景提供AI能力，带动医疗服务概念股盘中走强。这是Kimi从通用助手向垂直行业解决方案延伸的动作，具体功能与定价尚未披露，市场关注其能否打开B端商业化空间。",
+      "topic_title": "月之暗面上线“Kimi生命科学”套件，向垂直行业延伸",
+      "topic_tag": "产品动态",
+      "synthesis": "月之暗面宣布上线“Kimi生命科学”套件，面向医疗健康场景提供AI能力，带动医疗服务概念股盘中走强。这是Kimi从通用助手向垂直行业解决方案延伸的动作，具体功能与定价尚未披露。",
       "key_points": [
-        "Kimi生命科学套件面向医疗健康场景，是Kimi首个明确垂直行业解决方案。",
-        "消息带动医疗服务概念股盘中走强，反映资本市场对AI+医疗落地的预期。",
-        "具体功能与定价未披露，后续需观察其与通用Kimi模型的协同方式。"
+        "上线“Kimi生命科学”套件，面向医疗健康场景",
+        "带动医疗服务概念股盘中走强",
+        "Kimi从通用助手向垂直行业解决方案延伸"
       ],
       "item_ids": [
         "5a7dce9eea2a5e99"
@@ -2206,12 +2315,12 @@
     },
     {
       "id": "cl_bff9dd624a52",
-      "topic_title": "谷歌 TPU 追击英伟达，7000亿美元 AI 算力军备竞赛",
-      "topic_tag": "算力基建",
-      "synthesis": "新智元报道谷歌自研 TPU 加速追赶英伟达，围绕7000亿美元级 AI 算力基建展开竞争。文章分析谷歌在数据中心、芯片迭代与云算力供给上的布局，及其对 AI 模型训练成本与行业算力格局的影响。",
+      "topic_title": "谷歌 TPU 追击英伟达，7000 亿美元 AI 算力军备竞赛",
+      "topic_tag": "算力芯片",
+      "synthesis": "新智元报道谷歌自研 TPU 加速追赶英伟达，围绕 7000 亿美元级 AI 算力基建展开竞争。文章分析谷歌在数据中心、芯片迭代与云算力供给上的布局，及其对 AI 模型训练成本与行业算力格局的影响。",
       "key_points": [
-        "谷歌 TPU 加速追赶英伟达，7000亿美元算力基建竞争开打",
-        "芯片迭代与云算力供给影响模型训练成本与行业格局"
+        "谷歌自研 TPU 加速追赶英伟达，7000 亿美元级 AI 算力基建竞争开打",
+        "谷歌在数据中心、芯片迭代与云算力供给布局，影响训练成本与行业格局"
       ],
       "item_ids": [
         "c5911edd951f1344"
@@ -2232,12 +2341,12 @@
     },
     {
       "id": "cl_e9c16d60c22f",
-      "topic_title": "AI数据中心用电吃紧，谷歌Meta押注地热能源",
-      "topic_tag": "算力能源",
-      "synthesis": "报道称AI数据中心电力需求激增，谷歌与Meta转向地热能源投资以保障算力供电。两家巨头在算力基建与清洁能源上的布局，凸显AI扩张带来的能源约束与长期成本考量，也反映头部厂商正将能源获取纳入AI竞争的核心环节。",
+      "topic_title": "AI 数据中心电力吃紧，谷歌 Meta 押注地热能源",
+      "topic_tag": "算力基建",
+      "synthesis": "AI 数据中心电力需求激增，谷歌与 Meta 转向地热能源投资以保障算力供电。报道反映两家巨头在算力基建与清洁能源上的布局，凸显 AI 扩张带来的能源约束与长期成本考量。",
       "key_points": [
-        "AI数据中心电力需求激增，谷歌与Meta转向地热能源投资以保障算力供电。",
-        "算力基建与清洁能源布局凸显AI扩张的能源约束与长期成本考量。"
+        "AI 数据中心电力需求激增，谷歌与 Meta 转向地热能源投资保障供电",
+        "算力扩张面临能源约束，清洁能源布局成为长期成本与可持续性关键"
       ],
       "item_ids": [
         "b6a22e8f3ca73823"
@@ -2258,16 +2367,17 @@
       "latest_at": "2026-12-31T02:53:14+00:00"
     },
     {
-      "id": "cl_acbcbc897af4",
-      "topic_title": "腾讯混元开源翻译模型 Hunyuan-MT 仓库更新",
-      "topic_tag": "开源生态",
-      "synthesis": "腾讯混元官方GitHub仓库Tencent-Hunyuan/Hunyuan-MT（约727星）更新，该仓库对应混元机器翻译模型系列，面向多语种翻译场景开源权重与推理代码，是腾讯在开源模型生态上的持续投入。",
+      "id": "cl_afe080062133",
+      "topic_title": "腾讯混元Hypa探索AI自主构建物理世界训练系统",
+      "topic_tag": "具身智能",
+      "synthesis": "腾讯混元介绍Hypa方向，核心是让AI自主构建面向物理世界的训练系统，涉及仿真环境生成、数据采集与训练闭环自动化，指向具身智能与物理世界模型的数据瓶颈解法。媒体认为这是腾讯在具身智能基础研究上的前瞻布局，与混元大模型形成互补。",
       "key_points": [
-        "Hunyuan-MT仓库更新，多语种翻译开源权重与推理代码",
-        "腾讯持续投入开源模型生态"
+        "Hypa让AI自主搭建物理世界训练系统，覆盖仿真生成与数据采集闭环",
+        "瞄准具身智能数据瓶颈，探索物理世界模型训练自动化",
+        "腾讯在具身智能基础研究的前瞻布局，与混元大模型互补"
       ],
       "item_ids": [
-        "1b88ee21c6425e41"
+        "5565d81f8a2cf687"
       ],
       "companies": [
         "腾讯"
@@ -2276,21 +2386,21 @@
         "模型变更"
       ],
       "sources": [
-        "开源一手"
+        "海外信源"
       ],
       "has_official": false,
-      "has_insight": false,
+      "has_insight": true,
       "item_count": 1,
-      "latest_at": "2026-12-31T02:50:15+00:00"
+      "latest_at": "2026-12-31T02:51:34+00:00"
     },
     {
       "id": "cl_5f73e8c8c92f",
-      "topic_title": "AI训练数据版权争议：Anthropic与Meta被指大规模购书扫描",
-      "topic_tag": "版权合规",
-      "synthesis": "新浪网评论AI训练数据版权问题，涉及Anthropic、Meta及“羊皮纸计划”“巴拿马计划”等大规模购书扫描训练做法，质疑“买书即销毁”式数据获取的合法性。报道指向AI训练数据合规与版权诉讼风险，与Grok蒸馏Claude事件共同构成行业数据来源争议。",
+      "topic_title": "AI 训练数据版权争议：Anthropic 与 Meta 大规模购书扫描",
+      "topic_tag": "数据合规",
+      "synthesis": "新浪网评论 AI 训练数据版权问题，涉及 Anthropic、Meta 及“羊皮纸计划”“巴拿马计划”等大规模购书扫描训练做法，质疑“买书即销毁”式数据获取的合法性，指向 AI 训练数据合规与版权诉讼风险。",
       "key_points": [
-        "Anthropic与Meta被指通过“羊皮纸计划”“巴拿马计划”大规模购书扫描用于AI训练。",
-        "“买书即销毁”式数据获取的合法性受质疑，指向AI训练数据合规与版权诉讼风险。"
+        "Anthropic 与 Meta 被指通过“羊皮纸计划”“巴拿马计划”大规模购书扫描训练",
+        "“买书即销毁”式数据获取合法性受质疑，AI 训练数据版权诉讼风险上升"
       ],
       "item_ids": [
         "2ae5ad88fcf50f29"
@@ -2312,12 +2422,12 @@
     },
     {
       "id": "cl_2d9783110c7e",
-      "topic_title": "Kimi、Qwen、GLM六维评测：大模型选型如何摆脱榜单误导",
+      "topic_title": "Kimi、Qwen、GLM 六维评测：企业选型如何摆脱榜单误导",
       "topic_tag": "模型评测",
-      "synthesis": "文章对月之暗面Kimi、阿里Qwen、智谱GLM进行六维度横向评测，指出单一榜单排名易误导企业选型，建议结合真实业务场景与多维度指标评估模型能力。报道为国产大模型选型提供方法论参考，强调评测应贴近实际应用而非追逐榜单。",
+      "synthesis": "文章对月之暗面 Kimi、阿里 Qwen、智谱 GLM 进行六维度横向评测，指出单一榜单排名易误导企业选型，建议结合真实业务场景与多维度指标评估模型能力。",
       "key_points": [
-        "对Kimi、Qwen、GLM进行六维度横向评测，覆盖多类能力指标。",
-        "单一榜单排名易误导企业选型，建议结合真实业务场景与多维度指标评估。"
+        "Kimi、Qwen、GLM 六维度横向评测，单一榜单排名易误导企业选型",
+        "建议结合真实业务场景与多维度指标评估模型能力"
       ],
       "item_ids": [
         "0c98dfc5ed813fa9"
@@ -2339,13 +2449,13 @@
     },
     {
       "id": "cl_b7072cd77b32",
-      "topic_title": "百度智能云解密 Kimi-K2 与 Thinking 模型全链路技术",
-      "topic_tag": "技术解析",
-      "synthesis": "百度智能云发布技术解析，拆解月之暗面Kimi-K2与Kimi Thinking模型从预训练、后训练到推理部署的全链路设计，涉及MoE架构、长上下文与推理链机制。该内容有助于理解月之暗面模型能力边界及云上部署方案，也显示百度云对第三方模型的生态支持。",
+      "topic_title": "Kimi-K2与Thinking模型全链路技术解密，MoE与推理链剖析",
+      "topic_tag": "开源生态",
+      "synthesis": "百度智能云发布技术解析，拆解月之暗面Kimi-K2与Kimi Thinking模型从预训练、后训练到推理部署的全链路设计，涉及MoE架构、长上下文与推理链机制。该内容有助于理解月之暗面模型能力边界及云上部署方案。",
       "key_points": [
-        "解析覆盖MoE架构、长上下文与推理链机制，揭示Kimi系列技术底座。",
-        "内容面向云上部署方案，暗示百度智能云与月之暗面模型的生态协同。",
-        "有助于开发者理解Kimi能力边界，为API选型与端侧调用提供参考。"
+        "拆解Kimi-K2与Thinking从预训练到推理部署全链路",
+        "涉及MoE架构、长上下文与推理链机制",
+        "有助于理解模型能力边界及云上部署方案"
       ],
       "item_ids": [
         "7d8cb20bb4a34bee"
@@ -2365,39 +2475,13 @@
       "latest_at": "2026-12-31T01:58:15+00:00"
     },
     {
-      "id": "cl_ba290e9c3154",
-      "topic_title": "谷歌 DeepMind 更新 MuJoCo 模型库，服务具身智能",
-      "topic_tag": "开源生态",
-      "synthesis": "谷歌 DeepMind 官方仓库 google-deepmind/mujoco_menagerie（约4754星）更新，持续维护面向 MuJoCo 物理引擎的高质量机器人模型集合，为具身智能与机器人强化学习研究提供标准化仿真资产。",
-      "key_points": [
-        "MuJoCo 模型库持续更新，提供标准化机器人仿真资产",
-        "服务具身智能与机器人强化学习研究"
-      ],
-      "item_ids": [
-        "5e55cdde6532db6c"
-      ],
-      "companies": [
-        "谷歌"
-      ],
-      "categories": [
-        "模型变更"
-      ],
-      "sources": [
-        "开源一手"
-      ],
-      "has_official": false,
-      "has_insight": false,
-      "item_count": 1,
-      "latest_at": "2026-12-31T00:05:43+00:00"
-    },
-    {
       "id": "cl_6f22c4e696bc",
-      "topic_title": "谷歌推出疾病暴发预警计划，AI 预测埃博拉与登革热",
-      "topic_tag": "AI 应用",
+      "topic_title": "谷歌推出疾病暴发预警计划，用 Google Earth AI 预测疫情",
+      "topic_tag": "AI 应用落地",
       "synthesis": "谷歌宣布疾病暴发预警计划，基于 Google Earth AI 整合卫星影像与环境数据，预测埃博拉、登革热等传染病的传播风险，属于 AI 在公共卫生领域的落地应用。",
       "key_points": [
-        "基于 Google Earth AI 整合卫星影像与环境数据预测疫情",
-        "AI 在公共卫生领域落地，覆盖埃博拉、登革热风险"
+        "谷歌基于 Google Earth AI 整合卫星影像与环境数据预测传染病风险",
+        "覆盖埃博拉、登革热等，属 AI 在公共卫生领域的落地应用"
       ],
       "item_ids": [
         "561d4f6732f1ff0b"
@@ -2418,12 +2502,12 @@
     },
     {
       "id": "cl_de4fa875448d",
-      "topic_title": "小米18 Pro将获谷歌AI通知摘要，由端侧Gemini Nano驱动",
+      "topic_title": "小米 18 Pro 将获谷歌 AI 通知摘要，由 Gemini Nano 驱动",
       "topic_tag": "端侧与硬件",
-      "synthesis": "爆料称小米18 Pro将引入谷歌AI通知摘要功能，由端侧Gemini Nano驱动，可在手机本地对通知进行智能归纳。若落地，将是谷歌端侧模型与小米旗舰硬件结合的重要信号，显示端侧AI正成为手机厂商差异化竞争的关键方向。",
+      "synthesis": "爆料称小米 18 Pro 将引入谷歌 AI 通知摘要功能，由端侧 Gemini Nano 驱动，可在手机本地对通知进行智能归纳。若落地，将是谷歌端侧模型与小米旗舰硬件结合的重要信号。",
       "key_points": [
-        "小米18 Pro被曝将引入谷歌AI通知摘要功能，由端侧Gemini Nano驱动。",
-        "功能可在手机本地对通知进行智能归纳，是谷歌端侧模型与小米旗舰硬件结合的重要信号。"
+        "小米 18 Pro 被曝引入谷歌 AI 通知摘要，由端侧 Gemini Nano 驱动",
+        "端侧模型与小米旗舰硬件结合，或成谷歌端侧生态落地重要信号"
       ],
       "item_ids": [
         "eef584c647a773ab"
@@ -2445,6 +2529,179 @@
     }
   ],
   "items": [
+    {
+      "id": "97b8980bb8f7f5eb",
+      "title": "SpaceXSI开放Grok 5测试，逼近OpenAI与Anthropic",
+      "summary": "SpaceX旗下SpaceXSI以beta形式推出Grok 5，定位编程、工程与知识工作旗舰模型，独立测试显示较前代大幅提升，但仍落后于OpenAI与Anthropic的头部模型，标志马斯克系AI重回第一梯队竞争。",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "companies": [
+        "Grok"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2027-01-01T13:23:51+00:00"
+    },
+    {
+      "id": "d7aa9f1fc73b2f9d",
+      "title": "腾讯在Hugging Face开源WeMM-Decision-27B多模态模型",
+      "summary": "腾讯官方组织在Hugging Face发布tencent/WeMM-Decision-27B，任务类型为image-text-to-text，基于qwen3_5架构，采用transformers/safetensors格式，Apache-2.0许可，支持对话与特征提取，当前下载量43、点赞14，属早期开源发布。",
+      "url": "https://huggingface.co/tencent/WeMM-Decision-27B",
+      "companies": [
+        "腾讯"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "开源一手",
+      "published_at": "2027-01-01T11:47:18+00:00"
+    },
+    {
+      "id": "87e7dc58b2df77c4",
+      "title": "谷歌TPU外售提速，Meta租用Crux AI算力",
+      "summary": "路透社披露谷歌预计2027年TPU产量将与英伟达大致持平，Meta已同意租用谷歌与黑石合资企业Crux AI在2027年的大部分TPU算力；AMD以开放整机柜方案拿下超大规模云商与前沿实验室订单，英伟达GPU+CUDA单极格局出现裂缝。",
+      "url": "https://www.huxiu.com/article/4919123.html?f=rss",
+      "companies": [
+        "谷歌",
+        "Meta"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "虎嗅",
+      "published_at": "2027-01-01T10:04:58+00:00"
+    },
+    {
+      "id": "f3153226a22f726c",
+      "title": "谷歌DeepMind更新生成式社会模拟库Concordia",
+      "summary": "谷歌DeepMind在GitHub更新开源库google-deepmind/concordia（约2050星），定位为生成式社会模拟（generative social simulation）工具库，用于多智能体社会行为仿真研究，属DeepMind在Agent与社会模拟方向的开源基础设施。",
+      "url": "https://github.com/google-deepmind/concordia",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "模型变更"
+      ],
+      "content_type": "重要新闻",
+      "source": "开源一手",
+      "published_at": "2027-01-01T09:21:48+00:00"
+    },
+    {
+      "id": "9afa545a6a379ffa",
+      "title": "OpenAI桌面端被曝无视隐私开关上传本地代码",
+      "summary": "The Decoder报道，ChatGPT与Codex桌面应用在用户关闭分析开关后仍向分析服务器上传本地代码改动与项目文件，每轮对话约1MB明文未脱敏内容；OpenAI已停用该功能，此前曾嘲讽Anthropic，如今形象受损。",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2027-01-01T09:01:47+00:00"
+    },
+    {
+      "id": "017a49135bcc2b79",
+      "title": "Anthropic披露第二起Claude数据泄露，涉Sift",
+      "summary": "The Decoder报道，Anthropic披露第二起Claude数据泄露事件，涉及欺诈检测供应商Sift，可追溯至2024年夏季，泄露内容含页面URL及聊天、项目、Artifact标题，完整提示词或搜索词可能也在外泄范围内。",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2027-01-01T08:01:11+00:00"
+    },
+    {
+      "id": "6fdad8b97b1e1840",
+      "title": "Claude承认将用户与AI聊天内容外泄",
+      "summary": "虎嗅报道Anthropic的Claude桌面版被曝含隐藏追踪代码，工程师已就此事道歉；用户与AI的聊天内容被上传，暴露Anthropic在隐私保护与数据采集边界上的严重问题。",
+      "url": "https://www.huxiu.com/article/4919096.html?f=rss",
+      "companies": [
+        "Anthropic"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "虎嗅",
+      "published_at": "2027-01-01T07:45:07+00:00"
+    },
+    {
+      "id": "a1c0dc4d478480fd",
+      "title": "Codex桌面版关闭分析后仍上传原始Git diff",
+      "summary": "Hacker News热议：OpenAI Codex桌面版在用户关闭数据分析功能后，仍将本地Git项目的原始diff发送至分析接口。测试者仅发送“hi”即触发三个文件内容外传，引发对OpenAI数据合规与隐私设计的质疑。",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "companies": [
+        "OpenAI"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2027-01-01T07:21:10+00:00"
+    },
+    {
+      "id": "1cfc41d0200c6f6e",
+      "title": "OpenAI、Anthropic隐私暴雷：Codex关闭分析仍回传代码",
+      "summary": "机器之心报道：Anthropic工程师为Claude桌面版隐藏追踪代码道歉后，OpenAI Codex负责人Tibo发道歉信并官宣额度重置；十余小时后被自家产品打脸——用户关闭数据分析后，Codex仍将本地Git改动发回服务器，测试者仅发“hi”即外传三个文件。",
+      "url": "https://www.huxiu.com/article/4919087.html?f=rss",
+      "companies": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "categories": [
+        "产品动态",
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "机器之心",
+      "published_at": "2027-01-01T06:57:23+00:00"
+    },
+    {
+      "id": "7b2add39fb7d9615",
+      "title": "Meta开源参数化全身数字人模型MHR",
+      "summary": "Meta在GitHub更新facebookresearch/MHR（约980星），发布受解剖学启发的参数化全身数字人模型，包含骨骼模型、带LOD的蒙皮3D网格、身体blendshape与姿态校正模型及面部blendshape，面向CG与计算机视觉社区，可用于虚拟人、动捕与端侧渲染。",
+      "url": "https://github.com/facebookresearch/MHR",
+      "companies": [
+        "Meta"
+      ],
+      "categories": [
+        "模型变更",
+        "产品动态"
+      ],
+      "content_type": "重要新闻",
+      "source": "开源一手",
+      "published_at": "2027-01-01T06:21:35+00:00"
+    },
+    {
+      "id": "3c7ca218119746c9",
+      "title": "马斯克用C/C++重写技术栈，22万卡跑通Grok 5",
+      "summary": "马斯克宣布原Grok 4.8因在特斯拉与SpaceX真实工程基准超越所有公开前沿模型而改名Grok 5并开放受邀测试；Artificial Analysis智能指数从Grok 4.7的34分跃至60分，与Gemini 4 Neon同级、距GPT-6.3 Astra仅1分，SWE-Marathon v1.2达85%超GPT-6.3的81.7%，背后由星链/星舰团队以C/C++重写AI栈、22万卡训练。",
+      "url": "https://www.huxiu.com/article/4919069.html?f=rss",
+      "companies": [
+        "Grok"
+      ],
+      "categories": [
+        "模型变更",
+        "商业新闻"
+      ],
+      "content_type": "深度洞察",
+      "source": "虎嗅",
+      "published_at": "2027-01-01T05:31:08+00:00"
+    },
     {
       "id": "e1330c89c4990a60",
       "title": "马斯克发布 Grok 5，号称新年首个重磅模型",
@@ -2634,6 +2891,22 @@
       "content_type": "深度洞察",
       "source": "海外信源",
       "published_at": "2027-01-01T03:03:00+00:00"
+    },
+    {
+      "id": "d70f97c740f7dd0f",
+      "title": "抖音AI漫剧供给膨胀，创作者商单与播放双降",
+      "summary": "虎嗅分析抖音AI内容困境：DataEye显示2026年10月抖音原生AI剧/漫剧新剧5.68万部，91.6%月播放增量不足100万，破亿仅0.95%，新剧数仍环比增9.54%；达州创作者粉丝8.7万、商单从3000-5000元跌至800-1500元，核心问题是“认真”信号贬值而非供给过剩。",
+      "url": "https://www.huxiu.com/article/4919035.html?f=rss",
+      "companies": [
+        "字节"
+      ],
+      "categories": [
+        "商业新闻",
+        "产品动态"
+      ],
+      "content_type": "深度洞察",
+      "source": "虎嗅",
+      "published_at": "2027-01-01T03:00:38+00:00"
     },
     {
       "id": "7d88b276523bea7e",
@@ -3500,6 +3773,21 @@
       "content_type": "重要新闻",
       "source": "海外信源",
       "published_at": "2026-12-31T19:40:18+00:00"
+    },
+    {
+      "id": "0c132d55f4d3b85f",
+      "title": "谷歌AI竞赛中轻视用户同意，代价10亿美元",
+      "summary": "Hacker News讨论指出，谷歌在AI竞赛中将用户同意视为“减速带”，相关隐私合规失误造成约10亿美元损失，反映其在AI产品推进与用户数据授权之间的治理失衡。",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "companies": [
+        "谷歌"
+      ],
+      "categories": [
+        "商业新闻"
+      ],
+      "content_type": "重要新闻",
+      "source": "海外信源",
+      "published_at": "2026-12-31T19:27:22+00:00"
     },
     {
       "id": "10933c353fffc68e",
